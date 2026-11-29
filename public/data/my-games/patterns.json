@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-11-28T21:05:13+11:00",
+  "generated_melbourne": "2026-11-29T21:12:19+11:00",
   "player": "brandonneillthegreat",
   "count": 10,
   "recurring_count": 10,
@@ -9,7 +9,7 @@
       "theme": "mate-in-1",
       "title": "Missed mate in one",
       "description": "You had a mate in one and played something else. Before you move, scan every check \u2014 if they can't stop it, that's the game.",
-      "count": 35,
+      "count": 42,
       "recurring": true,
       "puzzle_ids": [
         "p-184699983008-63",
@@ -46,7 +46,14 @@
         "p-187958787258-53",
         "p-187958787258-55",
         "p-187958787258-67",
-        "p-188030530786-76"
+        "p-188030530786-76",
+        "p-188264155748-80",
+        "p-188264155748-82",
+        "p-188264155748-84",
+        "p-188271866044-65",
+        "p-188271866044-67",
+        "p-188271866044-69",
+        "p-188271961776-40"
       ]
     },
     {
@@ -54,7 +61,7 @@
       "theme": "mate-in-2",
       "title": "Missed mate in two",
       "description": "You had a forced mate in two and let it go. Look for a check that leaves them only bad replies, then deliver the mate.",
-      "count": 20,
+      "count": 26,
       "recurring": true,
       "puzzle_ids": [
         "p-184699877176-88",
@@ -76,7 +83,13 @@
         "p-187745051152-25",
         "p-187745051152-69",
         "p-187946119074-37",
-        "p-187958787258-49"
+        "p-187958787258-49",
+        "p-188205030754-33",
+        "p-188271961776-74",
+        "p-188271961776-78",
+        "p-188271961776-80",
+        "p-188271961776-82",
+        "p-188271961776-84"
       ]
     },
     {
@@ -125,7 +138,7 @@
       "theme": "hanging-queen",
       "title": "Queen left hanging",
       "description": "After the move you played, your queen could be taken and was not properly defended. Check whether she is safe before you let go of the piece.",
-      "count": 12,
+      "count": 13,
       "recurring": true,
       "puzzle_ids": [
         "p-184728914822-41",
@@ -139,7 +152,8 @@
         "p-186765223276-30",
         "p-186887710508-49",
         "p-188189374024-16",
-        "p-188200560420-10"
+        "p-188200560420-10",
+        "p-188205101964-15"
       ]
     },
     {
@@ -163,7 +177,7 @@
       "theme": "fork",
       "title": "Forks",
       "description": "You missed a fork: one move attacked two valuable targets at once (often the king and a piece) and won one of them.",
-      "count": 18,
+      "count": 23,
       "recurring": true,
       "puzzle_ids": [
         "p-184884786508-57",
@@ -183,7 +197,12 @@
         "p-188188902146-14",
         "p-188199547082-9",
         "p-188199846970-35",
-        "p-188201230038-58"
+        "p-188201230038-58",
+        "p-188253596114-6",
+        "p-188253799822-12",
+        "p-188264024984-35",
+        "p-188264155748-44",
+        "p-188272938852-28"
       ]
     },
     {
@@ -191,7 +210,7 @@
       "theme": "loose-piece",
       "title": "Loose / unprotected piece",
       "description": "A piece that wasn't the queen was left unguarded and could be taken, or you missed taking one of theirs. Do a quick 'unprotected pieces' scan before every move.",
-      "count": 118,
+      "count": 126,
       "recurring": true,
       "puzzle_ids": [
         "p-184699877176-42",
@@ -311,7 +330,15 @@
         "p-188199846970-39",
         "p-188201120734-29",
         "p-188201331842-29",
-        "p-188201722080-28"
+        "p-188201722080-28",
+        "p-188205147130-16",
+        "p-188259239324-31",
+        "p-188263592558-18",
+        "p-188271961776-42",
+        "p-188271961776-54",
+        "p-188272100768-27",
+        "p-188272100768-35",
+        "p-188274693098-16"
       ]
     },
     {
@@ -319,7 +346,7 @@
       "theme": "trapped-piece",
       "title": "Trapped piece",
       "description": "A piece had no safe square left, and that was the tactic. Sometimes it was yours; sometimes you could have trapped one of theirs.",
-      "count": 10,
+      "count": 12,
       "recurring": true,
       "puzzle_ids": [
         "p-184699877176-50",
@@ -331,7 +358,9 @@
         "p-186835826516-37",
         "p-187745267996-69",
         "p-187828275584-23",
-        "p-188184468464-69"
+        "p-188184468464-69",
+        "p-188205273510-79",
+        "p-188264071556-27"
       ]
     },
     {
