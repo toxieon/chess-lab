@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-11-29T21:12:19+11:00",
+  "generated_melbourne": "2026-12-01T20:57:07+11:00",
   "player": "brandonneillthegreat",
   "count": 10,
   "recurring_count": 10,
@@ -9,7 +9,7 @@
       "theme": "mate-in-1",
       "title": "Missed mate in one",
       "description": "You had a mate in one and played something else. Before you move, scan every check \u2014 if they can't stop it, that's the game.",
-      "count": 42,
+      "count": 48,
       "recurring": true,
       "puzzle_ids": [
         "p-184699983008-63",
@@ -53,7 +53,13 @@
         "p-188271866044-65",
         "p-188271866044-67",
         "p-188271866044-69",
-        "p-188271961776-40"
+        "p-188271961776-40",
+        "p-188405565118-44",
+        "p-188405565118-46",
+        "p-188405565118-48",
+        "p-188405565118-50",
+        "p-188438371678-97",
+        "p-188438371678-99"
       ]
     },
     {
@@ -61,7 +67,7 @@
       "theme": "mate-in-2",
       "title": "Missed mate in two",
       "description": "You had a forced mate in two and let it go. Look for a check that leaves them only bad replies, then deliver the mate.",
-      "count": 26,
+      "count": 28,
       "recurring": true,
       "puzzle_ids": [
         "p-184699877176-88",
@@ -89,7 +95,9 @@
         "p-188271961776-78",
         "p-188271961776-80",
         "p-188271961776-82",
-        "p-188271961776-84"
+        "p-188271961776-84",
+        "p-188438371678-93",
+        "p-188438371678-95"
       ]
     },
     {
@@ -138,7 +146,7 @@
       "theme": "hanging-queen",
       "title": "Queen left hanging",
       "description": "After the move you played, your queen could be taken and was not properly defended. Check whether she is safe before you let go of the piece.",
-      "count": 13,
+      "count": 14,
       "recurring": true,
       "puzzle_ids": [
         "p-184728914822-41",
@@ -153,7 +161,8 @@
         "p-186887710508-49",
         "p-188189374024-16",
         "p-188200560420-10",
-        "p-188205101964-15"
+        "p-188205101964-15",
+        "p-188404684734-27"
       ]
     },
     {
@@ -177,7 +186,7 @@
       "theme": "fork",
       "title": "Forks",
       "description": "You missed a fork: one move attacked two valuable targets at once (often the king and a piece) and won one of them.",
-      "count": 23,
+      "count": 24,
       "recurring": true,
       "puzzle_ids": [
         "p-184884786508-57",
@@ -202,7 +211,8 @@
         "p-188253799822-12",
         "p-188264024984-35",
         "p-188264155748-44",
-        "p-188272938852-28"
+        "p-188272938852-28",
+        "p-188406318418-6"
       ]
     },
     {
@@ -210,7 +220,7 @@
       "theme": "loose-piece",
       "title": "Loose / unprotected piece",
       "description": "A piece that wasn't the queen was left unguarded and could be taken, or you missed taking one of theirs. Do a quick 'unprotected pieces' scan before every move.",
-      "count": 126,
+      "count": 127,
       "recurring": true,
       "puzzle_ids": [
         "p-184699877176-42",
@@ -338,7 +348,8 @@
         "p-188271961776-54",
         "p-188272100768-27",
         "p-188272100768-35",
-        "p-188274693098-16"
+        "p-188274693098-16",
+        "p-188438371678-19"
       ]
     },
     {
@@ -368,7 +379,7 @@
       "theme": "winning-tactic",
       "title": "Winning tactic",
       "description": "There was a short, unique tactic that wins material, but it didn't fall into a narrower box like a fork or a hanging queen. Look at every capture and every check.",
-      "count": 8,
+      "count": 9,
       "recurring": true,
       "puzzle_ids": [
         "p-184799356992-57",
@@ -378,7 +389,8 @@
         "p-185944106346-29",
         "p-186271900518-29",
         "p-187674306214-18",
-        "p-187677761540-37"
+        "p-187677761540-37",
+        "p-188413629428-35"
       ]
     }
   ]
