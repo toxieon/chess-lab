@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-01T20:57:07+11:00",
+  "generated_melbourne": "2026-12-02T20:57:15+11:00",
   "player": "brandonneillthegreat",
   "count": 10,
   "recurring_count": 10,
@@ -9,7 +9,7 @@
       "theme": "mate-in-1",
       "title": "Missed mate in one",
       "description": "You had a mate in one and played something else. Before you move, scan every check \u2014 if they can't stop it, that's the game.",
-      "count": 48,
+      "count": 50,
       "recurring": true,
       "puzzle_ids": [
         "p-184699983008-63",
@@ -59,7 +59,9 @@
         "p-188405565118-48",
         "p-188405565118-50",
         "p-188438371678-97",
-        "p-188438371678-99"
+        "p-188438371678-99",
+        "p-188497699396-46",
+        "p-188497699396-48"
       ]
     },
     {
@@ -105,7 +107,7 @@
       "theme": "mate-in-3",
       "title": "Missed mate in three",
       "description": "You had a forced mate in three. When the king is boxed in, keep looking at checks until the mate is actually on the board.",
-      "count": 10,
+      "count": 11,
       "recurring": true,
       "puzzle_ids": [
         "p-184840260408-79",
@@ -117,7 +119,8 @@
         "p-186074032768-64",
         "p-187677857006-82",
         "p-187946119074-61",
-        "p-187958787258-57"
+        "p-187958787258-57",
+        "p-188497699396-50"
       ]
     },
     {
@@ -220,7 +223,7 @@
       "theme": "loose-piece",
       "title": "Loose / unprotected piece",
       "description": "A piece that wasn't the queen was left unguarded and could be taken, or you missed taking one of theirs. Do a quick 'unprotected pieces' scan before every move.",
-      "count": 127,
+      "count": 128,
       "recurring": true,
       "puzzle_ids": [
         "p-184699877176-42",
@@ -349,7 +352,8 @@
         "p-188272100768-27",
         "p-188272100768-35",
         "p-188274693098-16",
-        "p-188438371678-19"
+        "p-188438371678-19",
+        "p-188438787450-14"
       ]
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-01T20:57:07+11:00",
+  "generated_melbourne": "2026-12-02T20:57:15+11:00",
   "player": "brandonneillthegreat",
   "as_white": [
     {
@@ -9,12 +9,18 @@
       "eco_url": "https://www.chess.com/openings/Reti-Opening",
       "colour": "white",
       "moves": "1.Nf3 e5 2.Nxe5 Nc6 3.Nxc6 bxc6 4.d4 Nf6 5.Nc3 d5",
-      "games": 32,
-      "win": 15,
+      "games": 33,
+      "win": 16,
       "draw": 0,
       "loss": 17,
-      "score_pct": 46.9,
+      "score_pct": 48.5,
       "example_games": [
+        {
+          "id": "188438919520",
+          "url": "https://www.chess.com/game/live/188438919520",
+          "result": "win",
+          "date": "2026-12-01T20:55:18+11:00"
+        },
         {
           "id": "188438371678",
           "url": "https://www.chess.com/game/live/188438371678",
@@ -26,12 +32,6 @@
           "url": "https://www.chess.com/game/live/188414922382",
           "result": "loss",
           "date": "2026-12-01T11:34:01+11:00"
-        },
-        {
-          "id": "188264024984",
-          "url": "https://www.chess.com/game/live/188264024984",
-          "result": "win",
-          "date": "2026-11-29T13:53:22+11:00"
         }
       ],
       "explanation": "The R\u00e9ti Opening starts with 1.Nf3. White develops a knight first instead of pushing a centre pawn, keeps options open, and often follows with g3, Bg2 and castling \u2014 a King's Indian Attack setup \u2014 or transposes into a Queen's Pawn game with a later d4. The idea is to pressure the centre from the flank rather than occupy it immediately.",
@@ -39,11 +39,11 @@
         {
           "name": "R\u00e9ti Opening",
           "eco": "A04",
-          "games": 32,
-          "win": 15,
+          "games": 33,
+          "win": 16,
           "draw": 0,
           "loss": 17,
-          "score_pct": 46.9,
+          "score_pct": 48.5,
           "moves": "1.Nf3 e5 2.Nxe5 Nc6 3.Nxc6 bxc6 4.d4 Nf6 5.Nc3 d5"
         }
       ]
@@ -2249,6 +2249,72 @@
       ]
     },
     {
+      "name": "Scotch Game",
+      "variation": "Scotch Game: 3...exd4 4.Nxd4 Nxd4 5.Qxd4",
+      "eco": "C45",
+      "eco_url": "https://www.chess.com/openings/Scotch-Game-3...exd4-4.Nxd4-Nxd4-5.Qxd4",
+      "colour": "black",
+      "moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Nxd4 5.Qxd4 Nf6",
+      "games": 12,
+      "win": 6,
+      "draw": 0,
+      "loss": 6,
+      "score_pct": 50.0,
+      "example_games": [
+        {
+          "id": "188497699396",
+          "url": "https://www.chess.com/game/live/188497699396",
+          "result": "win",
+          "date": "2026-12-02T11:51:27+11:00"
+        },
+        {
+          "id": "188438933166",
+          "url": "https://www.chess.com/game/live/188438933166",
+          "result": "win",
+          "date": "2026-12-01T20:55:32+11:00"
+        },
+        {
+          "id": "188272046860",
+          "url": "https://www.chess.com/game/live/188272046860",
+          "result": "loss",
+          "date": "2026-11-29T17:19:23+11:00"
+        }
+      ],
+      "explanation": "The Scotch is 1.e4 e5 2.Nf3 Nc6 3.d4. White opens the centre immediately. After 3\u2026exd4 4.Nxd4 the position is open and both sides' pieces get active early. Black can trade on d4 or keep the knight and play \u2026Nf6 / \u2026Bc5.",
+      "variations": [
+        {
+          "name": "Scotch Game: 3...exd4 4.Nxd4 Nxd4 5.Qxd4",
+          "eco": "C45",
+          "games": 8,
+          "win": 3,
+          "draw": 0,
+          "loss": 5,
+          "score_pct": 37.5,
+          "moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Nxd4 5.Qxd4 Nf6"
+        },
+        {
+          "name": "Scotch Game",
+          "eco": "C45",
+          "games": 3,
+          "win": 2,
+          "draw": 0,
+          "loss": 1,
+          "score_pct": 66.7,
+          "moves": "1.e4 e5 2.Nf3 Nc6 3.d4 Nf6"
+        },
+        {
+          "name": "Scotch Game: 3...exd4",
+          "eco": "C45",
+          "games": 1,
+          "win": 1,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Ng5 Nh6 5.Bb5 a6"
+        }
+      ]
+    },
+    {
       "name": "Three Knights Opening",
       "variation": null,
       "eco": "C46",
@@ -2377,62 +2443,6 @@
           "loss": 1,
           "score_pct": 0.0,
           "moves": "1.e4 e5 2.Bc4 Nc6 3.d3 Nh6 4.Nf3 f5 5.O-O fxe4"
-        }
-      ]
-    },
-    {
-      "name": "Scotch Game",
-      "variation": "Scotch Game: 3...exd4 4.Nxd4 Nxd4 5.Qxd4",
-      "eco": "C45",
-      "eco_url": "https://www.chess.com/openings/Scotch-Game-3...exd4-4.Nxd4-Nxd4-5.Qxd4",
-      "colour": "black",
-      "moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Nxd4 5.Qxd4",
-      "games": 10,
-      "win": 4,
-      "draw": 0,
-      "loss": 6,
-      "score_pct": 40.0,
-      "example_games": [
-        {
-          "id": "188272046860",
-          "url": "https://www.chess.com/game/live/188272046860",
-          "result": "loss",
-          "date": "2026-11-29T17:19:23+11:00"
-        },
-        {
-          "id": "188204938530",
-          "url": "https://www.chess.com/game/live/188204938530",
-          "result": "loss",
-          "date": "2026-11-28T21:03:35+11:00"
-        },
-        {
-          "id": "188201722080",
-          "url": "https://www.chess.com/game/live/188201722080",
-          "result": "win",
-          "date": "2026-11-28T20:02:54+11:00"
-        }
-      ],
-      "explanation": "The Scotch is 1.e4 e5 2.Nf3 Nc6 3.d4. White opens the centre immediately. After 3\u2026exd4 4.Nxd4 the position is open and both sides' pieces get active early. Black can trade on d4 or keep the knight and play \u2026Nf6 / \u2026Bc5.",
-      "variations": [
-        {
-          "name": "Scotch Game: 3...exd4 4.Nxd4 Nxd4 5.Qxd4",
-          "eco": "C45",
-          "games": 7,
-          "win": 2,
-          "draw": 0,
-          "loss": 5,
-          "score_pct": 28.6,
-          "moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Nxd4 5.Qxd4 Nf6"
-        },
-        {
-          "name": "Scotch Game",
-          "eco": "C45",
-          "games": 3,
-          "win": 2,
-          "draw": 0,
-          "loss": 1,
-          "score_pct": 66.7,
-          "moves": "1.e4 e5 2.Nf3 Nc6 3.d4 Nf6"
         }
       ]
     },
@@ -3719,6 +3729,72 @@
       ]
     },
     {
+      "name": "Scotch Game: Scotch Gambit, Dubois-R\u00e9ti Advance Variation",
+      "variation": "Scotch Game: Scotch Gambit, Dubois-R\u00e9ti Advance Variation, 5...Ne4",
+      "eco": "C45",
+      "eco_url": "https://www.chess.com/openings/Scotch-Game-Scotch-Gambit-Dubois-Reti-Advance-Variation-5...Ne4",
+      "colour": "black",
+      "moves": "1.e4 Nc6 2.Nf3 e5 3.d4 exd4 4.Bc4 Nf6 5.e5",
+      "games": 3,
+      "win": 2,
+      "draw": 1,
+      "loss": 0,
+      "score_pct": 83.3,
+      "example_games": [
+        {
+          "id": "188438787450",
+          "url": "https://www.chess.com/game/live/188438787450",
+          "result": "win",
+          "date": "2026-12-01T20:52:56+11:00"
+        },
+        {
+          "id": "185807958132",
+          "url": "https://www.chess.com/game/live/185807958132",
+          "result": "win",
+          "date": "2026-10-24T00:20:08+11:00"
+        },
+        {
+          "id": "185522179644",
+          "url": "https://www.chess.com/game/live/185522179644",
+          "result": "draw",
+          "date": "2026-10-18T22:02:18+11:00"
+        }
+      ],
+      "explanation": "The Scotch is 1.e4 e5 2.Nf3 Nc6 3.d4. White opens the centre immediately. After 3\u2026exd4 4.Nxd4 the position is open and both sides' pieces get active early. Black can trade on d4 or keep the knight and play \u2026Nf6 / \u2026Bc5.",
+      "variations": [
+        {
+          "name": "Scotch Game: Scotch Gambit, Dubois-R\u00e9ti Advance Variation, 5...Ne4",
+          "eco": "C45",
+          "games": 1,
+          "win": 0,
+          "draw": 1,
+          "loss": 0,
+          "score_pct": 50.0,
+          "moves": "1.e4 Nc6 2.Nf3 e5 3.d4 exd4 4.Bc4 Nf6 5.e5 Ne4"
+        },
+        {
+          "name": "Scotch Game: Scotch Gambit, Dubois-R\u00e9ti Advance Variation",
+          "eco": "C45",
+          "games": 1,
+          "win": 1,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.e4 Nc6 2.Nf3 e5 3.d4 exd4 4.Bc4 Nf6 5.e5 Nxe5"
+        },
+        {
+          "name": "Scotch Game: Scotch Gambit, Dubois-R\u00e9ti Advance Variation, 5...Ne4 6.O O",
+          "eco": "C55",
+          "games": 1,
+          "win": 1,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Bc4 Nf6 5.e5 Ne4"
+        }
+      ]
+    },
+    {
       "name": "Four Knights Game: Double Spanish Variation",
       "variation": "Four Knights Game: Double Spanish Variation, 5.O O",
       "eco": "C49",
@@ -4025,56 +4101,6 @@
           "loss": 1,
           "score_pct": 0.0,
           "moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Nf6 5.Nxc6 dxc6"
-        }
-      ]
-    },
-    {
-      "name": "Scotch Game: Scotch Gambit, Dubois-R\u00e9ti Advance Variation",
-      "variation": "Scotch Game: Scotch Gambit, Dubois-R\u00e9ti Advance Variation, 5...Ne4",
-      "eco": "C45",
-      "eco_url": "https://www.chess.com/openings/Scotch-Game-Scotch-Gambit-Dubois-Reti-Advance-Variation-5...Ne4",
-      "colour": "black",
-      "moves": "1.e4 Nc6 2.Nf3 e5 3.d4 exd4 4.Bc4 Nf6 5.e5",
-      "games": 2,
-      "win": 1,
-      "draw": 1,
-      "loss": 0,
-      "score_pct": 75.0,
-      "example_games": [
-        {
-          "id": "185807958132",
-          "url": "https://www.chess.com/game/live/185807958132",
-          "result": "win",
-          "date": "2026-10-24T00:20:08+11:00"
-        },
-        {
-          "id": "185522179644",
-          "url": "https://www.chess.com/game/live/185522179644",
-          "result": "draw",
-          "date": "2026-10-18T22:02:18+11:00"
-        }
-      ],
-      "explanation": "The Scotch is 1.e4 e5 2.Nf3 Nc6 3.d4. White opens the centre immediately. After 3\u2026exd4 4.Nxd4 the position is open and both sides' pieces get active early. Black can trade on d4 or keep the knight and play \u2026Nf6 / \u2026Bc5.",
-      "variations": [
-        {
-          "name": "Scotch Game: Scotch Gambit, Dubois-R\u00e9ti Advance Variation, 5...Ne4",
-          "eco": "C45",
-          "games": 1,
-          "win": 0,
-          "draw": 1,
-          "loss": 0,
-          "score_pct": 50.0,
-          "moves": "1.e4 Nc6 2.Nf3 e5 3.d4 exd4 4.Bc4 Nf6 5.e5 Ne4"
-        },
-        {
-          "name": "Scotch Game: Scotch Gambit, Dubois-R\u00e9ti Advance Variation",
-          "eco": "C45",
-          "games": 1,
-          "win": 1,
-          "draw": 0,
-          "loss": 0,
-          "score_pct": 100.0,
-          "moves": "1.e4 Nc6 2.Nf3 e5 3.d4 exd4 4.Bc4 Nf6 5.e5 Nxe5"
         }
       ]
     },
@@ -4449,6 +4475,40 @@
           "loss": 0,
           "score_pct": 100.0,
           "moves": "1.e4 e5 2.Nc3 Nc6 3.Nf3 Nf6 4.d4 Bb4 5.dxe5 Bxc3+"
+        }
+      ]
+    },
+    {
+      "name": "Four Knights Game: Scotch Variation, Accepted",
+      "variation": "Four Knights Game: Scotch Variation, Accepted, 5.Nxd4 Bb4 6.Nxc6",
+      "eco": "C47",
+      "eco_url": "https://www.chess.com/openings/Four-Knights-Game-Scotch-Variation-Accepted-5.Nxd4-Bb4-6.Nxc6",
+      "colour": "black",
+      "moves": "1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6 4.d4 exd4 5.Nxd4 Bb4",
+      "games": 1,
+      "win": 1,
+      "draw": 0,
+      "loss": 0,
+      "score_pct": 100.0,
+      "example_games": [
+        {
+          "id": "188513205122",
+          "url": "https://www.chess.com/game/live/188513205122",
+          "result": "win",
+          "date": "2026-12-02T18:16:00+11:00"
+        }
+      ],
+      "explanation": "White punches the centre with d4 in a Four Knights, the same idea as the Scotch Game. Pieces come off, the position opens, and accuracy with the queen and knights matters once the d-file opens.",
+      "variations": [
+        {
+          "name": "Four Knights Game: Scotch Variation, Accepted, 5.Nxd4 Bb4 6.Nxc6",
+          "eco": "C47",
+          "games": 1,
+          "win": 1,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6 4.d4 exd4 5.Nxd4 Bb4"
         }
       ]
     },

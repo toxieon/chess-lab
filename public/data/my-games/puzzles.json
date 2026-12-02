@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-01T20:57:07+11:00",
+  "generated_melbourne": "2026-12-02T20:57:15+11:00",
   "player": "brandonneillthegreat",
   "engine": {
     "name": "Stockfish 17.1",
@@ -7,7 +7,7 @@
     "multipv": 2,
     "notes": "Puzzle solutions at depth 16. Mate puzzles are forced mates in 1\u20134 with a complete line to checkmate, unique at each of the player's moves (MultiPV 2). Non-mate puzzles stop when the material gain is on the board (max 5 plies), and each of his moves in the line is the only clearly-best move (gap \u2265 150cp). Evals and PVs are engine output only."
   },
-  "count": 289,
+  "count": 293,
   "puzzles": [
     {
       "id": "p-184699877176-42",
@@ -12761,6 +12761,182 @@
       "hint": "You have a mate in one. Look at every check before you move.",
       "goal": "Mate in 1",
       "mate_in": 1,
+      "depth": 16
+    },
+    {
+      "id": "p-188438787450-14",
+      "source": {
+        "game_id": "188438787450",
+        "url": "https://www.chess.com/game/live/188438787450",
+        "move_number": 7,
+        "ply": 14,
+        "colour": "black",
+        "opponent": "Fikrieri",
+        "date": "2026-12-01T20:52:56+11:00"
+      },
+      "fen": "r1b1kb1r/ppppqppp/2n5/4P3/2BQn3/5N2/PPP2PPP/RNB2RK1 b kq - 0 7",
+      "side_to_move": "black",
+      "played": {
+        "san": "Ng5",
+        "uci": "e4g5"
+      },
+      "solution": {
+        "san": [
+          "Nxd4"
+        ],
+        "uci": [
+          "c6d4"
+        ]
+      },
+      "eval_before": {
+        "cp": 580
+      },
+      "eval_after": {
+        "cp": -42
+      },
+      "eval_best": {
+        "cp": 580
+      },
+      "loss_cp": 622,
+      "gap_cp": 583,
+      "theme": "loose-piece",
+      "hint": "A piece is left unprotected. Look for a capture, or move the loose piece to safety.",
+      "goal": "Win the queen",
+      "mate_in": null,
+      "depth": 16
+    },
+    {
+      "id": "p-188497699396-46",
+      "source": {
+        "game_id": "188497699396",
+        "url": "https://www.chess.com/game/live/188497699396",
+        "move_number": 23,
+        "ply": 46,
+        "colour": "black",
+        "opponent": "Vigen_jan",
+        "date": "2026-12-02T11:51:27+11:00"
+      },
+      "fen": "2k1r3/1pp3pp/p1p2p2/5n2/1P4K1/P2p1Q1P/R1b2PP1/2q1r3 b - - 5 23",
+      "side_to_move": "black",
+      "played": {
+        "san": "R8e5",
+        "uci": "e8e5"
+      },
+      "solution": {
+        "san": [
+          "Qg5#"
+        ],
+        "uci": [
+          "c1g5"
+        ]
+      },
+      "eval_before": {
+        "mate": 1
+      },
+      "eval_after": {
+        "mate": 4
+      },
+      "eval_best": {
+        "mate": 1
+      },
+      "loss_cp": 0,
+      "gap_cp": 0,
+      "theme": "mate-in-1",
+      "hint": "You have a mate in one. Look at every check before you move.",
+      "goal": "Mate in 1",
+      "mate_in": 1,
+      "depth": 16
+    },
+    {
+      "id": "p-188497699396-48",
+      "source": {
+        "game_id": "188497699396",
+        "url": "https://www.chess.com/game/live/188497699396",
+        "move_number": 24,
+        "ply": 48,
+        "colour": "black",
+        "opponent": "Vigen_jan",
+        "date": "2026-12-02T11:51:27+11:00"
+      },
+      "fen": "2k5/1pp3pp/p1p2p2/4rn2/1P4K1/P2p1Q1P/2R2PP1/2q1r3 b - - 0 24",
+      "side_to_move": "black",
+      "played": {
+        "san": "dxc2",
+        "uci": "d3c2"
+      },
+      "solution": {
+        "san": [
+          "Qg5#"
+        ],
+        "uci": [
+          "c1g5"
+        ]
+      },
+      "eval_before": {
+        "mate": 1
+      },
+      "eval_after": {
+        "mate": 4
+      },
+      "eval_best": {
+        "mate": 1
+      },
+      "loss_cp": 0,
+      "gap_cp": 0,
+      "theme": "mate-in-1",
+      "hint": "You have a mate in one. Look at every check before you move.",
+      "goal": "Mate in 1",
+      "mate_in": 1,
+      "depth": 16
+    },
+    {
+      "id": "p-188497699396-50",
+      "source": {
+        "game_id": "188497699396",
+        "url": "https://www.chess.com/game/live/188497699396",
+        "move_number": 25,
+        "ply": 50,
+        "colour": "black",
+        "opponent": "Vigen_jan",
+        "date": "2026-12-02T11:51:27+11:00"
+      },
+      "fen": "2k5/1pp3pp/p1p2p2/4rn2/1P4KP/P4Q2/2p2PP1/2q1r3 b - - 0 25",
+      "side_to_move": "black",
+      "played": {
+        "san": "Qxa3",
+        "uci": "c1a3"
+      },
+      "solution": {
+        "san": [
+          "h5+",
+          "Kxh5",
+          "Qh6+",
+          "Kg4",
+          "Qxh4#"
+        ],
+        "uci": [
+          "h7h5",
+          "g4h5",
+          "c1h6",
+          "h5g4",
+          "h6h4"
+        ]
+      },
+      "eval_before": {
+        "mate": 3
+      },
+      "eval_after": {
+        "cp": 1074
+      },
+      "eval_best": {
+        "mate": 3
+      },
+      "loss_cp": 426,
+      "gap_cp": 0,
+      "theme": "mate-in-3",
+      "hint": "You have a forced mate in three. Keep checking until the king has no escape.",
+      "goal": "Mate in 3",
+      "mate_in": 3,
       "depth": 16
     }
   ]
