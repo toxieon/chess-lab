@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-02T20:57:15+11:00",
+  "generated_melbourne": "2026-12-03T20:56:07+11:00",
   "player": "brandonneillthegreat",
   "count": 10,
   "recurring_count": 10,
@@ -69,7 +69,7 @@
       "theme": "mate-in-2",
       "title": "Missed mate in two",
       "description": "You had a forced mate in two and let it go. Look for a check that leaves them only bad replies, then deliver the mate.",
-      "count": 28,
+      "count": 29,
       "recurring": true,
       "puzzle_ids": [
         "p-184699877176-88",
@@ -99,7 +99,8 @@
         "p-188271961776-82",
         "p-188271961776-84",
         "p-188438371678-93",
-        "p-188438371678-95"
+        "p-188438371678-95",
+        "p-188580393416-45"
       ]
     },
     {
@@ -223,7 +224,7 @@
       "theme": "loose-piece",
       "title": "Loose / unprotected piece",
       "description": "A piece that wasn't the queen was left unguarded and could be taken, or you missed taking one of theirs. Do a quick 'unprotected pieces' scan before every move.",
-      "count": 128,
+      "count": 132,
       "recurring": true,
       "puzzle_ids": [
         "p-184699877176-42",
@@ -353,7 +354,11 @@
         "p-188272100768-35",
         "p-188274693098-16",
         "p-188438371678-19",
-        "p-188438787450-14"
+        "p-188438787450-14",
+        "p-188580393416-17",
+        "p-188580393416-25",
+        "p-188580487420-39",
+        "p-188580487420-57"
       ]
     },
     {

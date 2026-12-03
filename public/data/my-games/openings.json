@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-02T20:57:15+11:00",
+  "generated_melbourne": "2026-12-03T20:56:07+11:00",
   "player": "brandonneillthegreat",
   "as_white": [
     {
@@ -55,12 +55,18 @@
       "eco_url": "https://www.chess.com/openings/Queens-Pawn-Opening-Zukertort-Variation-2...e6",
       "colour": "white",
       "moves": "1.Nf3 e6 2.d4 d5 3.Nc3 c5 4.Bf4 Nc6 5.dxc5 Bxc5",
-      "games": 30,
+      "games": 31,
       "win": 16,
       "draw": 2,
-      "loss": 12,
-      "score_pct": 56.7,
+      "loss": 13,
+      "score_pct": 54.8,
       "example_games": [
+        {
+          "id": "188597540220",
+          "url": "https://www.chess.com/game/live/188597540220",
+          "result": "loss",
+          "date": "2026-12-03T18:35:36+11:00"
+        },
         {
           "id": "188189601028",
           "url": "https://www.chess.com/game/live/188189601028",
@@ -74,18 +80,6 @@
           "date": "2026-11-28T15:08:26+11:00"
         },
         {
-          "id": "188188877478",
-          "url": "https://www.chess.com/game/live/188188877478",
-          "result": "win",
-          "date": "2026-11-28T14:57:18+11:00"
-        },
-        {
-          "id": "188055475956",
-          "url": "https://www.chess.com/game/live/188055475956",
-          "result": "loss",
-          "date": "2026-11-26T22:27:06+11:00"
-        },
-        {
           "id": "186562570872",
           "url": "https://www.chess.com/game/live/186562570872",
           "result": "draw",
@@ -97,12 +91,12 @@
         {
           "name": "Queen's Pawn Opening: Zukertort Variation, 2...e6",
           "eco": "D02",
-          "games": 14,
+          "games": 15,
           "win": 8,
           "draw": 0,
-          "loss": 6,
-          "score_pct": 57.1,
-          "moves": "1.Nf3 e6 2.d4 d5 3.Nc3"
+          "loss": 7,
+          "score_pct": 53.3,
+          "moves": "1.Nf3 e6 2.d4 d5 3.Nc3 c5 4.Bf4 Nc6 5.dxc5 Bxc5"
         },
         {
           "name": "Queen's Pawn Opening: Zukertort Variation, 2...c6",
@@ -389,6 +383,52 @@
       ]
     },
     {
+      "name": "Queen's Pawn Opening: Chigorin Variation",
+      "variation": "Queen's Pawn Opening: Chigorin Variation, 2...Nf6 3.Nf3",
+      "eco": "D00",
+      "eco_url": "https://www.chess.com/openings/Queens-Pawn-Opening-Chigorin-Variation-2...Nf6-3.Nf3",
+      "colour": "white",
+      "moves": "1.Nf3 d5 2.d4 Nf6 3.Nc3 Nc6 4.Bg5",
+      "games": 7,
+      "win": 5,
+      "draw": 0,
+      "loss": 2,
+      "score_pct": 71.4,
+      "example_games": [
+        {
+          "id": "188580393416",
+          "url": "https://www.chess.com/game/live/188580393416",
+          "result": "loss",
+          "date": "2026-12-03T11:36:36+11:00"
+        },
+        {
+          "id": "188204839818",
+          "url": "https://www.chess.com/game/live/188204839818",
+          "result": "win",
+          "date": "2026-11-28T21:01:46+11:00"
+        },
+        {
+          "id": "188188381352",
+          "url": "https://www.chess.com/game/live/188188381352",
+          "result": "win",
+          "date": "2026-11-28T14:44:10+11:00"
+        }
+      ],
+      "explanation": "Black develops the knight to c6 against 1.d4 d5, putting early pressure on d4. The position is more piece-based than a normal Queen's Gambit and can open quickly if the d-pawn is exchanged.",
+      "variations": [
+        {
+          "name": "Queen's Pawn Opening: Chigorin Variation, 2...Nf6 3.Nf3",
+          "eco": "D00",
+          "games": 7,
+          "win": 5,
+          "draw": 0,
+          "loss": 2,
+          "score_pct": 71.4,
+          "moves": "1.Nf3 d5 2.d4 Nf6 3.Nc3 Nc6 4.Bg5"
+        }
+      ]
+    },
+    {
       "name": "R\u00e9ti Opening: Queenside Fianchetto Variation",
       "variation": "R\u00e9ti Opening: Queenside Fianchetto Variation, 2.d4 Bb7",
       "eco": "A04",
@@ -509,58 +549,6 @@
           "loss": 0,
           "score_pct": 83.3,
           "moves": "1.d4 d5 2.Nf3 e6 3.Nc3 Nf6 4.Bg5 Bd6 5.Bxf6 Qxf6"
-        }
-      ]
-    },
-    {
-      "name": "Queen's Pawn Opening: Chigorin Variation",
-      "variation": "Queen's Pawn Opening: Chigorin Variation, 2...Nf6 3.Nf3",
-      "eco": "D00",
-      "eco_url": "https://www.chess.com/openings/Queens-Pawn-Opening-Chigorin-Variation-2...Nf6-3.Nf3",
-      "colour": "white",
-      "moves": "1.Nf3 d5 2.d4 Nf6 3.Nc3 Nc6 4.Bg5",
-      "games": 6,
-      "win": 5,
-      "draw": 0,
-      "loss": 1,
-      "score_pct": 83.3,
-      "example_games": [
-        {
-          "id": "188204839818",
-          "url": "https://www.chess.com/game/live/188204839818",
-          "result": "win",
-          "date": "2026-11-28T21:01:46+11:00"
-        },
-        {
-          "id": "188188381352",
-          "url": "https://www.chess.com/game/live/188188381352",
-          "result": "win",
-          "date": "2026-11-28T14:44:10+11:00"
-        },
-        {
-          "id": "187474062552",
-          "url": "https://www.chess.com/game/live/187474062552",
-          "result": "win",
-          "date": "2026-11-18T23:49:16+11:00"
-        },
-        {
-          "id": "186887452952",
-          "url": "https://www.chess.com/game/live/186887452952",
-          "result": "loss",
-          "date": "2026-11-10T14:08:00+11:00"
-        }
-      ],
-      "explanation": "Black develops the knight to c6 against 1.d4 d5, putting early pressure on d4. The position is more piece-based than a normal Queen's Gambit and can open quickly if the d-pawn is exchanged.",
-      "variations": [
-        {
-          "name": "Queen's Pawn Opening: Chigorin Variation, 2...Nf6 3.Nf3",
-          "eco": "D00",
-          "games": 6,
-          "win": 5,
-          "draw": 0,
-          "loss": 1,
-          "score_pct": 83.3,
-          "moves": "1.Nf3 d5 2.d4 Nf6 3.Nc3 Nc6 4.Bg5"
         }
       ]
     },
@@ -1507,6 +1495,40 @@
           "loss": 0,
           "score_pct": 100.0,
           "moves": "1.d4 Nf6 2.c4 Nc6 3.Nf3 e5 4.dxe5 Nxe5 5.Nxe5 Qe7"
+        }
+      ]
+    },
+    {
+      "name": "Indian Game: Tartakower Defense",
+      "variation": "Indian Game: Tartakower Defense, 3.Nc3",
+      "eco": "A46",
+      "eco_url": "https://www.chess.com/openings/Indian-Game-Tartakower-Defense-3.Nc3",
+      "colour": "white",
+      "moves": "1.Nf3 d6 2.d4 Nf6 3.Nc3 c6 4.Bg5 Qb6 5.Bxf6 Qxb2",
+      "games": 1,
+      "win": 1,
+      "draw": 0,
+      "loss": 0,
+      "score_pct": 100.0,
+      "example_games": [
+        {
+          "id": "188580487420",
+          "url": "https://www.chess.com/game/live/188580487420",
+          "result": "win",
+          "date": "2026-12-03T11:38:58+11:00"
+        }
+      ],
+      "explanation": "A broad family that starts 1.d4 Nf6. Black stops White from playing e4 for free and can steer into a King's Indian, a Nimzo-Indian, a Queen's Indian or other 'Indian' defences depending on the next few moves.",
+      "variations": [
+        {
+          "name": "Indian Game: Tartakower Defense, 3.Nc3",
+          "eco": "A46",
+          "games": 1,
+          "win": 1,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.Nf3 d6 2.d4 Nf6 3.Nc3 c6 4.Bg5 Qb6 5.Bxf6 Qxb2"
         }
       ]
     },
@@ -2539,6 +2561,68 @@
       ]
     },
     {
+      "name": "Englund Gambit",
+      "variation": null,
+      "eco": "A40",
+      "eco_url": "https://www.chess.com/openings/Englund-Gambit",
+      "colour": "black",
+      "moves": "1.d4 e5 2.c4 exd4 3.Qxd4 Nc6 4.Qd1 Nf6 5.Nc3 Bb4",
+      "games": 8,
+      "win": 4,
+      "draw": 0,
+      "loss": 4,
+      "score_pct": 50.0,
+      "example_games": [
+        {
+          "id": "188597624444",
+          "url": "https://www.chess.com/game/live/188597624444",
+          "result": "loss",
+          "date": "2026-12-03T18:37:20+11:00"
+        },
+        {
+          "id": "188259320110",
+          "url": "https://www.chess.com/game/live/188259320110",
+          "result": "loss",
+          "date": "2026-11-29T11:50:18+11:00"
+        },
+        {
+          "id": "188182850856",
+          "url": "https://www.chess.com/game/live/188182850856",
+          "result": "loss",
+          "date": "2026-11-28T12:16:28+11:00"
+        },
+        {
+          "id": "187887671956",
+          "url": "https://www.chess.com/game/live/187887671956",
+          "result": "win",
+          "date": "2026-11-24T16:37:09+11:00"
+        }
+      ],
+      "explanation": "Black meets 1.d4 with the immediate 1\u2026e5, offering a pawn to yank White out of normal queen's-pawn theory. If White takes (2.dxe5), Black hunts the pawn with \u2026Nc6 and sometimes \u2026Qe7 or \u2026d6. It is sharp and risky: White can keep the pawn or give it back for a lead in development.",
+      "variations": [
+        {
+          "name": "Englund Gambit",
+          "eco": "A40",
+          "games": 6,
+          "win": 3,
+          "draw": 0,
+          "loss": 3,
+          "score_pct": 50.0,
+          "moves": "1.d4 e5 2.c4 exd4 3.Qxd4 Nc6"
+        },
+        {
+          "name": "Englund Gambit: 2.dxe5",
+          "eco": "A40",
+          "games": 2,
+          "win": 1,
+          "draw": 0,
+          "loss": 1,
+          "score_pct": 50.0,
+          "moves": "1.d4 e5 2.dxe5 Qe7 3.Nf3 d5"
+        }
+      ]
+    },
+    {
       "name": "Four Knights Game: Italian Variation",
       "variation": null,
       "eco": "C47",
@@ -2709,62 +2793,6 @@
           "loss": 1,
           "score_pct": 0.0,
           "moves": "1.e3 Nc6 2.g3 e5 3.Bg2 Nf6 4.h3 d6 5.Ne2 Bf5"
-        }
-      ]
-    },
-    {
-      "name": "Englund Gambit",
-      "variation": null,
-      "eco": "A40",
-      "eco_url": "https://www.chess.com/openings/Englund-Gambit",
-      "colour": "black",
-      "moves": "1.d4 e5 2.c4 exd4 3.Qxd4 Nc6",
-      "games": 7,
-      "win": 4,
-      "draw": 0,
-      "loss": 3,
-      "score_pct": 57.1,
-      "example_games": [
-        {
-          "id": "188259320110",
-          "url": "https://www.chess.com/game/live/188259320110",
-          "result": "loss",
-          "date": "2026-11-29T11:50:18+11:00"
-        },
-        {
-          "id": "188182850856",
-          "url": "https://www.chess.com/game/live/188182850856",
-          "result": "loss",
-          "date": "2026-11-28T12:16:28+11:00"
-        },
-        {
-          "id": "187887671956",
-          "url": "https://www.chess.com/game/live/187887671956",
-          "result": "win",
-          "date": "2026-11-24T16:37:09+11:00"
-        }
-      ],
-      "explanation": "Black meets 1.d4 with the immediate 1\u2026e5, offering a pawn to yank White out of normal queen's-pawn theory. If White takes (2.dxe5), Black hunts the pawn with \u2026Nc6 and sometimes \u2026Qe7 or \u2026d6. It is sharp and risky: White can keep the pawn or give it back for a lead in development.",
-      "variations": [
-        {
-          "name": "Englund Gambit",
-          "eco": "A40",
-          "games": 5,
-          "win": 3,
-          "draw": 0,
-          "loss": 2,
-          "score_pct": 60.0,
-          "moves": "1.d4 e5 2.c4 exd4 3.Qxd4 Nc6"
-        },
-        {
-          "name": "Englund Gambit: 2.dxe5",
-          "eco": "A40",
-          "games": 2,
-          "win": 1,
-          "draw": 0,
-          "loss": 1,
-          "score_pct": 50.0,
-          "moves": "1.d4 e5 2.dxe5 Qe7 3.Nf3 d5"
         }
       ]
     },
