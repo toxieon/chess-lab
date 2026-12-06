@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-05T20:55:40+11:00",
+  "generated_melbourne": "2026-12-06T21:00:29+11:00",
   "player": "brandonneillthegreat",
   "as_white": [
     {
@@ -9,29 +9,35 @@
       "eco_url": "https://www.chess.com/openings/Reti-Opening",
       "colour": "white",
       "moves": "1.Nf3 e5 2.Nxe5 Nc6 3.Nxc6 bxc6 4.d4 Nf6 5.Nc3 d5",
-      "games": 31,
-      "win": 14,
+      "games": 38,
+      "win": 17,
       "draw": 0,
-      "loss": 17,
-      "score_pct": 45.2,
+      "loss": 21,
+      "score_pct": 44.7,
       "example_games": [
         {
-          "id": "188414922382",
-          "url": "https://www.chess.com/game/live/188414922382",
+          "id": "188839437038",
+          "url": "https://www.chess.com/game/live/188839437038",
           "result": "loss",
-          "date": "2026-12-01T11:34:01+11:00"
+          "date": "2026-12-06T13:25:48+11:00"
         },
         {
-          "id": "188264024984",
-          "url": "https://www.chess.com/game/live/188264024984",
+          "id": "188839193304",
+          "url": "https://www.chess.com/game/live/188839193304",
+          "result": "loss",
+          "date": "2026-12-06T13:19:55+11:00"
+        },
+        {
+          "id": "188816675972",
+          "url": "https://www.chess.com/game/live/188816675972",
+          "result": "loss",
+          "date": "2026-12-06T06:26:00+11:00"
+        },
+        {
+          "id": "188765652192",
+          "url": "https://www.chess.com/game/live/188765652192",
           "result": "win",
-          "date": "2026-11-29T13:53:22+11:00"
-        },
-        {
-          "id": "188259381634",
-          "url": "https://www.chess.com/game/live/188259381634",
-          "result": "loss",
-          "date": "2026-11-29T11:51:52+11:00"
+          "date": "2026-12-05T17:28:22+11:00"
         }
       ],
       "explanation": "The R\u00e9ti Opening starts with 1.Nf3. White develops a knight first instead of pushing a centre pawn, keeps options open, and often follows with g3, Bg2 and castling \u2014 a King's Indian Attack setup \u2014 or transposes into a Queen's Pawn game with a later d4. The idea is to pressure the centre from the flank rather than occupy it immediately.",
@@ -39,11 +45,11 @@
         {
           "name": "R\u00e9ti Opening",
           "eco": "A04",
-          "games": 31,
-          "win": 14,
+          "games": 38,
+          "win": 17,
           "draw": 0,
-          "loss": 17,
-          "score_pct": 45.2,
+          "loss": 21,
+          "score_pct": 44.7,
           "moves": "1.Nf3 e5 2.Nxe5 Nc6 3.Nxc6 bxc6 4.d4 Nf6 5.Nc3 d5"
         }
       ]
@@ -55,35 +61,29 @@
       "eco_url": "https://www.chess.com/openings/Queens-Pawn-Opening-Zukertort-Variation-2...e6",
       "colour": "white",
       "moves": "1.Nf3 e6 2.d4 d5 3.Nc3 c5 4.Bf4 Nc6 5.dxc5 Bxc5",
-      "games": 30,
-      "win": 16,
+      "games": 35,
+      "win": 18,
       "draw": 2,
-      "loss": 12,
-      "score_pct": 56.7,
+      "loss": 15,
+      "score_pct": 54.3,
       "example_games": [
         {
-          "id": "188189601028",
-          "url": "https://www.chess.com/game/live/188189601028",
-          "result": "win",
-          "date": "2026-11-28T15:16:32+11:00"
-        },
-        {
-          "id": "188189297104",
-          "url": "https://www.chess.com/game/live/188189297104",
-          "result": "win",
-          "date": "2026-11-28T15:08:26+11:00"
-        },
-        {
-          "id": "188188877478",
-          "url": "https://www.chess.com/game/live/188188877478",
-          "result": "win",
-          "date": "2026-11-28T14:57:18+11:00"
-        },
-        {
-          "id": "188055475956",
-          "url": "https://www.chess.com/game/live/188055475956",
+          "id": "188856250418",
+          "url": "https://www.chess.com/game/live/188856250418",
           "result": "loss",
-          "date": "2026-11-26T22:27:06+11:00"
+          "date": "2026-12-06T19:43:07+11:00"
+        },
+        {
+          "id": "188747889500",
+          "url": "https://www.chess.com/game/live/188747889500",
+          "result": "loss",
+          "date": "2026-12-05T10:27:29+11:00"
+        },
+        {
+          "id": "188684576004",
+          "url": "https://www.chess.com/game/live/188684576004",
+          "result": "win",
+          "date": "2026-12-04T19:27:12+11:00"
         },
         {
           "id": "186562570872",
@@ -97,21 +97,21 @@
         {
           "name": "Queen's Pawn Opening: Zukertort Variation, 2...e6",
           "eco": "D02",
-          "games": 14,
+          "games": 17,
           "win": 8,
           "draw": 0,
-          "loss": 6,
-          "score_pct": 57.1,
-          "moves": "1.Nf3 e6 2.d4 d5 3.Nc3"
+          "loss": 9,
+          "score_pct": 47.1,
+          "moves": "1.Nf3 d5 2.d4 e6 3.Nc3"
         },
         {
           "name": "Queen's Pawn Opening: Zukertort Variation, 2...c6",
           "eco": "D02",
-          "games": 7,
-          "win": 3,
+          "games": 9,
+          "win": 5,
           "draw": 1,
           "loss": 3,
-          "score_pct": 50.0,
+          "score_pct": 61.1,
           "moves": "1.Nf3 c6 2.d4 d5 3.Nc3 Bg4"
         },
         {
@@ -163,12 +163,18 @@
       "eco_url": "https://www.chess.com/openings/Queens-Pawn-Opening-Zukertort-Chigorin-Variation",
       "colour": "white",
       "moves": "1.Nf3 d5 2.d4 Nc6 3.Nc3",
-      "games": 21,
-      "win": 13,
+      "games": 22,
+      "win": 14,
       "draw": 1,
       "loss": 7,
-      "score_pct": 64.3,
+      "score_pct": 65.9,
       "example_games": [
+        {
+          "id": "188754509742",
+          "url": "https://www.chess.com/game/live/188754509742",
+          "result": "win",
+          "date": "2026-12-05T13:01:27+11:00"
+        },
         {
           "id": "188272996638",
           "url": "https://www.chess.com/game/live/188272996638",
@@ -180,12 +186,6 @@
           "url": "https://www.chess.com/game/live/188259426138",
           "result": "win",
           "date": "2026-11-29T11:53:00+11:00"
-        },
-        {
-          "id": "188205404344",
-          "url": "https://www.chess.com/game/live/188205404344",
-          "result": "win",
-          "date": "2026-11-28T21:12:00+11:00"
         },
         {
           "id": "187302882340",
@@ -205,11 +205,11 @@
         {
           "name": "Queen's Pawn Opening: Zukertort-Chigorin Variation",
           "eco": "D02",
-          "games": 19,
-          "win": 13,
+          "games": 20,
+          "win": 14,
           "draw": 0,
           "loss": 6,
-          "score_pct": 68.4,
+          "score_pct": 70.0,
           "moves": "1.Nf3 d5 2.d4 Nc6 3.Nc3"
         },
         {
@@ -313,6 +313,52 @@
           "loss": 1,
           "score_pct": 50.0,
           "moves": "1.d4 e5 2.Nf3 Nc6 3.dxe5 Qe7 4.Nc3 Nxe5 5.Nxe5 Qxe5"
+        }
+      ]
+    },
+    {
+      "name": "Queen's Pawn Opening: Chigorin Variation",
+      "variation": "Queen's Pawn Opening: Chigorin Variation, 2...Nf6 3.Nf3",
+      "eco": "D00",
+      "eco_url": "https://www.chess.com/openings/Queens-Pawn-Opening-Chigorin-Variation-2...Nf6-3.Nf3",
+      "colour": "white",
+      "moves": "1.Nf3 d5 2.d4 Nf6 3.Nc3 Nc6 4.Bg5",
+      "games": 9,
+      "win": 6,
+      "draw": 0,
+      "loss": 3,
+      "score_pct": 66.7,
+      "example_games": [
+        {
+          "id": "188823420516",
+          "url": "https://www.chess.com/game/live/188823420516",
+          "result": "loss",
+          "date": "2026-12-06T08:03:46+11:00"
+        },
+        {
+          "id": "188685952900",
+          "url": "https://www.chess.com/game/live/188685952900",
+          "result": "win",
+          "date": "2026-12-04T19:53:29+11:00"
+        },
+        {
+          "id": "188580393416",
+          "url": "https://www.chess.com/game/live/188580393416",
+          "result": "loss",
+          "date": "2026-12-03T11:36:36+11:00"
+        }
+      ],
+      "explanation": "Black develops the knight to c6 against 1.d4 d5, putting early pressure on d4. The position is more piece-based than a normal Queen's Gambit and can open quickly if the d-pawn is exchanged.",
+      "variations": [
+        {
+          "name": "Queen's Pawn Opening: Chigorin Variation, 2...Nf6 3.Nf3",
+          "eco": "D00",
+          "games": 9,
+          "win": 6,
+          "draw": 0,
+          "loss": 3,
+          "score_pct": 66.7,
+          "moves": "1.Nf3 d5 2.d4 Nf6 3.Nc3 Nc6 4.Bg5"
         }
       ]
     },
@@ -513,54 +559,68 @@
       ]
     },
     {
-      "name": "Queen's Pawn Opening: Chigorin Variation",
-      "variation": "Queen's Pawn Opening: Chigorin Variation, 2...Nf6 3.Nf3",
-      "eco": "D00",
-      "eco_url": "https://www.chess.com/openings/Queens-Pawn-Opening-Chigorin-Variation-2...Nf6-3.Nf3",
+      "name": "Modern Defense: with 1.d4",
+      "variation": "Modern Defense: with 1.d4, 2.Nf3 Bg7",
+      "eco": "A40",
+      "eco_url": "https://www.chess.com/openings/Modern-Defense-with-1-d4-2.Nf3-Bg7",
       "colour": "white",
-      "moves": "1.Nf3 d5 2.d4 Nf6 3.Nc3 Nc6 4.Bg5",
+      "moves": "1.Nf3 g6 2.d4 Bg7 3.Nc3 e6",
       "games": 6,
-      "win": 5,
+      "win": 3,
       "draw": 0,
-      "loss": 1,
-      "score_pct": 83.3,
+      "loss": 3,
+      "score_pct": 50.0,
       "example_games": [
         {
-          "id": "188204839818",
-          "url": "https://www.chess.com/game/live/188204839818",
+          "id": "188748037186",
+          "url": "https://www.chess.com/game/live/188748037186",
           "result": "win",
-          "date": "2026-11-28T21:01:46+11:00"
+          "date": "2026-12-05T10:30:35+11:00"
         },
         {
-          "id": "188188381352",
-          "url": "https://www.chess.com/game/live/188188381352",
-          "result": "win",
-          "date": "2026-11-28T14:44:10+11:00"
-        },
-        {
-          "id": "187474062552",
-          "url": "https://www.chess.com/game/live/187474062552",
-          "result": "win",
-          "date": "2026-11-18T23:49:16+11:00"
-        },
-        {
-          "id": "186887452952",
-          "url": "https://www.chess.com/game/live/186887452952",
+          "id": "188272100768",
+          "url": "https://www.chess.com/game/live/188272100768",
           "result": "loss",
-          "date": "2026-11-10T14:08:00+11:00"
+          "date": "2026-11-29T17:20:42+11:00"
+        },
+        {
+          "id": "187674394796",
+          "url": "https://www.chess.com/game/live/187674394796",
+          "result": "loss",
+          "date": "2026-11-21T17:37:40+11:00"
         }
       ],
-      "explanation": "Black develops the knight to c6 against 1.d4 d5, putting early pressure on d4. The position is more piece-based than a normal Queen's Gambit and can open quickly if the d-pawn is exchanged.",
+      "explanation": "Black starts with \u2026g6 and \u2026Bg7, often delaying \u2026Nf6. White is invited to build a large pawn centre. Black will later strike with \u2026d6, \u2026c5 or \u2026e5. It is flexible, but you can get squeezed if you wait too long to challenge the centre.",
       "variations": [
         {
-          "name": "Queen's Pawn Opening: Chigorin Variation, 2...Nf6 3.Nf3",
-          "eco": "D00",
-          "games": 6,
-          "win": 5,
+          "name": "Modern Defense: with 1.d4, 2.Nf3 Bg7",
+          "eco": "A40",
+          "games": 3,
+          "win": 2,
           "draw": 0,
           "loss": 1,
-          "score_pct": 83.3,
-          "moves": "1.Nf3 d5 2.d4 Nf6 3.Nc3 Nc6 4.Bg5"
+          "score_pct": 66.7,
+          "moves": "1.Nf3 g6 2.d4 Bg7 3.Nc3 e6"
+        },
+        {
+          "name": "Modern Defense: with 1.d4, 2.Nf3",
+          "eco": "A40",
+          "games": 2,
+          "win": 1,
+          "draw": 0,
+          "loss": 1,
+          "score_pct": 50.0,
+          "moves": "1.d4 g6 2.Nf3"
+        },
+        {
+          "name": "Modern Defense: with 1.d4, 2.Nc3 Bg7",
+          "eco": "A40",
+          "games": 1,
+          "win": 0,
+          "draw": 0,
+          "loss": 1,
+          "score_pct": 0.0,
+          "moves": "1.Nc3 g6 2.d4 Bg7 3.d5 e6 4.dxe6 fxe6 5.Nf3 Ne7"
         }
       ]
     },
@@ -749,68 +809,68 @@
       ]
     },
     {
-      "name": "Modern Defense: with 1.d4",
-      "variation": "Modern Defense: with 1.d4, 2.Nf3",
-      "eco": "A40",
-      "eco_url": "https://www.chess.com/openings/Modern-Defense-with-1-d4-2.Nf3",
+      "name": "Queen's Pawn Opening: Krause Variation",
+      "variation": "Queen's Pawn Opening: Krause Variation, 3.c4",
+      "eco": "D02",
+      "eco_url": "https://www.chess.com/openings/Queens-Pawn-Opening-Krause-Variation-3.c4",
       "colour": "white",
-      "moves": "1.Nf3 g6 2.d4 Bg7 3.Nc3 e6",
+      "moves": "1.d4 d5 2.Nf3 c5 3.c4 Nc6",
       "games": 5,
-      "win": 2,
+      "win": 3,
       "draw": 0,
-      "loss": 3,
-      "score_pct": 40.0,
+      "loss": 2,
+      "score_pct": 60.0,
       "example_games": [
         {
-          "id": "188272100768",
-          "url": "https://www.chess.com/game/live/188272100768",
+          "id": "188839279434",
+          "url": "https://www.chess.com/game/live/188839279434",
           "result": "loss",
-          "date": "2026-11-29T17:20:42+11:00"
+          "date": "2026-12-06T13:22:00+11:00"
         },
         {
-          "id": "187674394796",
-          "url": "https://www.chess.com/game/live/187674394796",
-          "result": "loss",
-          "date": "2026-11-21T17:37:40+11:00"
-        },
-        {
-          "id": "185893436272",
-          "url": "https://www.chess.com/game/live/185893436272",
+          "id": "188405694062",
+          "url": "https://www.chess.com/game/live/188405694062",
           "result": "win",
-          "date": "2026-10-25T10:36:58+11:00"
+          "date": "2026-12-01T08:22:56+11:00"
+        },
+        {
+          "id": "185614632442",
+          "url": "https://www.chess.com/game/live/185614632442",
+          "result": "loss",
+          "date": "2026-10-20T13:35:56+11:00"
         }
       ],
-      "explanation": "Black starts with \u2026g6 and \u2026Bg7, often delaying \u2026Nf6. White is invited to build a large pawn centre. Black will later strike with \u2026d6, \u2026c5 or \u2026e5. It is flexible, but you can get squeezed if you wait too long to challenge the centre.",
+      "explanation": "A Zukertort branch where c4 arrives early and the c-pawn puts immediate pressure on d5. It can look like a Queen's Gambit with Nf3 already developed.",
       "variations": [
         {
-          "name": "Modern Defense: with 1.d4, 2.Nf3",
-          "eco": "A40",
+          "name": "Queen's Pawn Opening: Krause Variation, 3.c4",
+          "eco": "D02",
+          "games": 2,
+          "win": 2,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.d4 d5 2.Nf3 c5 3.c4 Nc6"
+        },
+        {
+          "name": "Queen's Pawn Opening: Krause Variation",
+          "eco": "D02",
           "games": 2,
           "win": 1,
           "draw": 0,
           "loss": 1,
           "score_pct": 50.0,
-          "moves": "1.d4 g6 2.Nf3"
+          "moves": "1.Nf3 d5 2.d4 c5 3.Nc3"
         },
         {
-          "name": "Modern Defense: with 1.d4, 2.Nf3 Bg7",
-          "eco": "A40",
-          "games": 2,
-          "win": 1,
-          "draw": 0,
-          "loss": 1,
-          "score_pct": 50.0,
-          "moves": "1.Nf3 g6 2.d4 Bg7 3.Nc3 e6"
-        },
-        {
-          "name": "Modern Defense: with 1.d4, 2.Nc3 Bg7",
-          "eco": "A40",
+          "name": "Queen's Pawn Opening: Krause Variation, 3.dxc5",
+          "eco": "D02",
           "games": 1,
           "win": 0,
           "draw": 0,
           "loss": 1,
           "score_pct": 0.0,
-          "moves": "1.Nc3 g6 2.d4 Bg7 3.d5 e6 4.dxe6 fxe6 5.Nf3 Ne7"
+          "moves": "1.Nf3 d5 2.d4 c5 3.dxc5 Nc6 4.Nc3 d4 5.Nxd4 Nxd4"
         }
       ]
     },
@@ -933,72 +993,6 @@
           "loss": 0,
           "score_pct": 100.0,
           "moves": "1.d4 d5 2.c4 Nc6 3.b3 dxc4 4.bxc4 Nf6 5.d5 Nb8"
-        }
-      ]
-    },
-    {
-      "name": "Queen's Pawn Opening: Krause Variation",
-      "variation": "Queen's Pawn Opening: Krause Variation, 3.c4",
-      "eco": "D02",
-      "eco_url": "https://www.chess.com/openings/Queens-Pawn-Opening-Krause-Variation-3.c4",
-      "colour": "white",
-      "moves": "1.d4 d5 2.Nf3 c5 3.c4 Nc6",
-      "games": 4,
-      "win": 3,
-      "draw": 0,
-      "loss": 1,
-      "score_pct": 75.0,
-      "example_games": [
-        {
-          "id": "188405694062",
-          "url": "https://www.chess.com/game/live/188405694062",
-          "result": "win",
-          "date": "2026-12-01T08:22:56+11:00"
-        },
-        {
-          "id": "185614632442",
-          "url": "https://www.chess.com/game/live/185614632442",
-          "result": "loss",
-          "date": "2026-10-20T13:35:56+11:00"
-        },
-        {
-          "id": "185409577294",
-          "url": "https://www.chess.com/game/live/185409577294",
-          "result": "win",
-          "date": "2026-10-16T19:04:25+11:00"
-        }
-      ],
-      "explanation": "A Zukertort branch where c4 arrives early and the c-pawn puts immediate pressure on d5. It can look like a Queen's Gambit with Nf3 already developed.",
-      "variations": [
-        {
-          "name": "Queen's Pawn Opening: Krause Variation, 3.c4",
-          "eco": "D02",
-          "games": 2,
-          "win": 2,
-          "draw": 0,
-          "loss": 0,
-          "score_pct": 100.0,
-          "moves": "1.d4 d5 2.Nf3 c5 3.c4 Nc6"
-        },
-        {
-          "name": "Queen's Pawn Opening: Krause Variation, 3.dxc5",
-          "eco": "D02",
-          "games": 1,
-          "win": 0,
-          "draw": 0,
-          "loss": 1,
-          "score_pct": 0.0,
-          "moves": "1.Nf3 d5 2.d4 c5 3.dxc5 Nc6 4.Nc3 d4 5.Nxd4 Nxd4"
-        },
-        {
-          "name": "Queen's Pawn Opening: Krause Variation",
-          "eco": "D02",
-          "games": 1,
-          "win": 1,
-          "draw": 0,
-          "loss": 0,
-          "score_pct": 100.0,
-          "moves": "1.Nf3 d5 2.d4 c5 3.Nc3 e6 4.dxc5 Bxc5 5.Bf4 Nc6"
         }
       ]
     },
@@ -1145,6 +1139,46 @@
           "loss": 0,
           "score_pct": 100.0,
           "moves": "1.d4 d5 2.c4 Nf6 3.cxd5 Nxd5 4.e4 Nb6 5.Nf3 Nc6"
+        }
+      ]
+    },
+    {
+      "name": "Queen's Pawn Opening: Anti Torre Attack",
+      "variation": null,
+      "eco": "D02",
+      "eco_url": "https://www.chess.com/openings/Queens-Pawn-Opening-Anti-Torre-Attack",
+      "colour": "white",
+      "moves": "1.Nf3 d5 2.d4 Bg4 3.Nc3 Bxf3 4.exf3",
+      "games": 2,
+      "win": 0,
+      "draw": 0,
+      "loss": 2,
+      "score_pct": 0.0,
+      "example_games": [
+        {
+          "id": "188839015734",
+          "url": "https://www.chess.com/game/live/188839015734",
+          "result": "loss",
+          "date": "2026-12-06T13:15:38+11:00"
+        },
+        {
+          "id": "188181475182",
+          "url": "https://www.chess.com/game/live/188181475182",
+          "result": "loss",
+          "date": "2026-11-28T11:40:10+11:00"
+        }
+      ],
+      "explanation": "White opens with 1.d4, claiming the centre and freeing the dark-squared bishop. Unlike 1.e4, the d-pawn is protected by the queen, so the game is often slower and more about pawn structure than early king hunts.",
+      "variations": [
+        {
+          "name": "Queen's Pawn Opening: Anti Torre Attack",
+          "eco": "D02",
+          "games": 2,
+          "win": 0,
+          "draw": 0,
+          "loss": 2,
+          "score_pct": 0.0,
+          "moves": "1.Nf3 d5 2.d4 Bg4 3.Nc3 Bxf3 4.exf3"
         }
       ]
     },
@@ -1507,6 +1541,40 @@
           "loss": 0,
           "score_pct": 100.0,
           "moves": "1.d4 Nf6 2.c4 Nc6 3.Nf3 e5 4.dxe5 Nxe5 5.Nxe5 Qe7"
+        }
+      ]
+    },
+    {
+      "name": "Indian Game: Tartakower Defense",
+      "variation": "Indian Game: Tartakower Defense, 3.Nc3",
+      "eco": "A46",
+      "eco_url": "https://www.chess.com/openings/Indian-Game-Tartakower-Defense-3.Nc3",
+      "colour": "white",
+      "moves": "1.Nf3 d6 2.d4 Nf6 3.Nc3 c6 4.Bg5 Qb6 5.Bxf6 Qxb2",
+      "games": 1,
+      "win": 1,
+      "draw": 0,
+      "loss": 0,
+      "score_pct": 100.0,
+      "example_games": [
+        {
+          "id": "188580487420",
+          "url": "https://www.chess.com/game/live/188580487420",
+          "result": "win",
+          "date": "2026-12-03T11:38:58+11:00"
+        }
+      ],
+      "explanation": "A broad family that starts 1.d4 Nf6. Black stops White from playing e4 for free and can steer into a King's Indian, a Nimzo-Indian, a Queen's Indian or other 'Indian' defences depending on the next few moves.",
+      "variations": [
+        {
+          "name": "Indian Game: Tartakower Defense, 3.Nc3",
+          "eco": "A46",
+          "games": 1,
+          "win": 1,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.Nf3 d6 2.d4 Nf6 3.Nc3 c6 4.Bg5 Qb6 5.Bxf6 Qxb2"
         }
       ]
     },
@@ -1885,40 +1953,6 @@
       ]
     },
     {
-      "name": "Queen's Pawn Opening: Anti Torre Attack",
-      "variation": null,
-      "eco": "D02",
-      "eco_url": "https://www.chess.com/openings/Queens-Pawn-Opening-Anti-Torre-Attack",
-      "colour": "white",
-      "moves": "1.Nf3 d5 2.d4 Bg4 3.Nc3 Bxf3 4.exf3 Nc6 5.Bf4 Nf6",
-      "games": 1,
-      "win": 0,
-      "draw": 0,
-      "loss": 1,
-      "score_pct": 0.0,
-      "example_games": [
-        {
-          "id": "188181475182",
-          "url": "https://www.chess.com/game/live/188181475182",
-          "result": "loss",
-          "date": "2026-11-28T11:40:10+11:00"
-        }
-      ],
-      "explanation": "White opens with 1.d4, claiming the centre and freeing the dark-squared bishop. Unlike 1.e4, the d-pawn is protected by the queen, so the game is often slower and more about pawn structure than early king hunts.",
-      "variations": [
-        {
-          "name": "Queen's Pawn Opening: Anti Torre Attack",
-          "eco": "D02",
-          "games": 1,
-          "win": 0,
-          "draw": 0,
-          "loss": 1,
-          "score_pct": 0.0,
-          "moves": "1.Nf3 d5 2.d4 Bg4 3.Nc3 Bxf3 4.exf3 Nc6 5.Bf4 Nf6"
-        }
-      ]
-    },
-    {
       "name": "Queen's Pawn Opening: Blackmar Gambit",
       "variation": "Queen's Pawn Opening: Blackmar Gambit, 2...dxe4",
       "eco": "D00",
@@ -2189,9 +2223,181 @@
           "moves": "1.d4 g6 2.Nf3 Bg7 3.Bg5 Nf6 4.Bxf6 Bxf6 5.Nc3 Bg7"
         }
       ]
+    },
+    {
+      "name": "Van Geet Opening: Sicilian Two Knights Variation",
+      "variation": null,
+      "eco": "A00",
+      "eco_url": "https://www.chess.com/openings/Van-Geet-Opening-Sicilian-Two-Knights-Variation",
+      "colour": "white",
+      "moves": "1.Nf3 c5 2.d4 Nc6 3.Nc3 cxd4 4.Nxd4 e6 5.Nxc6 bxc6",
+      "games": 1,
+      "win": 1,
+      "draw": 0,
+      "loss": 0,
+      "score_pct": 100.0,
+      "example_games": [
+        {
+          "id": "188670905418",
+          "url": "https://www.chess.com/game/live/188670905418",
+          "result": "win",
+          "date": "2026-12-04T14:16:11+11:00"
+        }
+      ],
+      "explanation": "The Van Geet Opening: Sicilian Two Knights Variation (ECO A00) is the name Chess.com gives this opening. It showed up in your games after 1.Nf3 c5 2.d4 Nc6 3.Nc3 cxd4 4.Nxd4 e6 5.Nxc6 bxc6. Develop your pieces, castle early, and watch the f2 and f7 pawns \u2014 those are the usual soft spots in this kind of position.",
+      "variations": [
+        {
+          "name": "Van Geet Opening: Sicilian Two Knights Variation",
+          "eco": "A00",
+          "games": 1,
+          "win": 1,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.Nf3 c5 2.d4 Nc6 3.Nc3 cxd4 4.Nxd4 e6 5.Nxc6 bxc6"
+        }
+      ]
     }
   ],
   "as_black": [
+    {
+      "name": "Scotch Game",
+      "variation": "Scotch Game: 3...exd4 4.Nxd4 Nxd4 5.Qxd4",
+      "eco": "C45",
+      "eco_url": "https://www.chess.com/openings/Scotch-Game-3...exd4-4.Nxd4-Nxd4-5.Qxd4",
+      "colour": "black",
+      "moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Nxd4 5.Qxd4 Nf6",
+      "games": 13,
+      "win": 7,
+      "draw": 0,
+      "loss": 6,
+      "score_pct": 53.8,
+      "example_games": [
+        {
+          "id": "188816627394",
+          "url": "https://www.chess.com/game/live/188816627394",
+          "result": "win",
+          "date": "2026-12-06T06:25:17+11:00"
+        },
+        {
+          "id": "188497699396",
+          "url": "https://www.chess.com/game/live/188497699396",
+          "result": "win",
+          "date": "2026-12-02T11:51:27+11:00"
+        },
+        {
+          "id": "188438933166",
+          "url": "https://www.chess.com/game/live/188438933166",
+          "result": "win",
+          "date": "2026-12-01T20:55:32+11:00"
+        },
+        {
+          "id": "188272046860",
+          "url": "https://www.chess.com/game/live/188272046860",
+          "result": "loss",
+          "date": "2026-11-29T17:19:23+11:00"
+        }
+      ],
+      "explanation": "The Scotch is 1.e4 e5 2.Nf3 Nc6 3.d4. White opens the centre immediately. After 3\u2026exd4 4.Nxd4 the position is open and both sides' pieces get active early. Black can trade on d4 or keep the knight and play \u2026Nf6 / \u2026Bc5.",
+      "variations": [
+        {
+          "name": "Scotch Game: 3...exd4 4.Nxd4 Nxd4 5.Qxd4",
+          "eco": "C45",
+          "games": 9,
+          "win": 4,
+          "draw": 0,
+          "loss": 5,
+          "score_pct": 44.4,
+          "moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Nxd4 5.Qxd4 Nf6"
+        },
+        {
+          "name": "Scotch Game",
+          "eco": "C45",
+          "games": 3,
+          "win": 2,
+          "draw": 0,
+          "loss": 1,
+          "score_pct": 66.7,
+          "moves": "1.e4 e5 2.Nf3 Nc6 3.d4 Nf6"
+        },
+        {
+          "name": "Scotch Game: 3...exd4",
+          "eco": "C45",
+          "games": 1,
+          "win": 1,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Ng5 Nh6 5.Bb5 a6"
+        }
+      ]
+    },
+    {
+      "name": "Bishop's Opening",
+      "variation": "Bishop's Opening: 2...Nc6",
+      "eco": "C23",
+      "eco_url": "https://www.chess.com/openings/Bishops-Opening-2...Nc6",
+      "colour": "black",
+      "moves": "1.e4 e5 2.Bc4 Nc6 3.Qf3",
+      "games": 12,
+      "win": 6,
+      "draw": 0,
+      "loss": 6,
+      "score_pct": 50.0,
+      "example_games": [
+        {
+          "id": "188686042418",
+          "url": "https://www.chess.com/game/live/188686042418",
+          "result": "win",
+          "date": "2026-12-04T19:55:09+11:00"
+        },
+        {
+          "id": "188189374024",
+          "url": "https://www.chess.com/game/live/188189374024",
+          "result": "win",
+          "date": "2026-11-28T15:10:29+11:00"
+        },
+        {
+          "id": "188189134876",
+          "url": "https://www.chess.com/game/live/188189134876",
+          "result": "loss",
+          "date": "2026-11-28T15:04:09+11:00"
+        }
+      ],
+      "explanation": "White plays 1.e4 e5 2.Bc4, bringing the bishop out before the knight. It aims at f7 and can transpose into an Italian or a Vienna. Black usually develops with \u2026Nf6 or \u2026Nc6 and should remember that f7 and f2 are the soft spots.",
+      "variations": [
+        {
+          "name": "Bishop's Opening: 2...Nc6",
+          "eco": "C23",
+          "games": 9,
+          "win": 5,
+          "draw": 0,
+          "loss": 4,
+          "score_pct": 55.6,
+          "moves": "1.e4 e5 2.Bc4 Nc6 3.Qf3 Nh6"
+        },
+        {
+          "name": "Bishop's Opening",
+          "eco": "C23",
+          "games": 2,
+          "win": 1,
+          "draw": 0,
+          "loss": 1,
+          "score_pct": 50.0,
+          "moves": "1.e4 e5 2.Bc4 f5 3.exf5 Qg5 4.d4 exd4 5.Bxg5 Ne7"
+        },
+        {
+          "name": "Bishop's Opening: 2...Nc6 3.d3",
+          "eco": "C23",
+          "games": 1,
+          "win": 0,
+          "draw": 0,
+          "loss": 1,
+          "score_pct": 0.0,
+          "moves": "1.e4 e5 2.Bc4 Nc6 3.d3 Nh6 4.Nf3 f5 5.O-O fxe4"
+        }
+      ]
+    },
     {
       "name": "Italian Game",
       "variation": null,
@@ -2315,157 +2521,35 @@
       ]
     },
     {
-      "name": "Bishop's Opening",
-      "variation": "Bishop's Opening: 2...Nc6",
-      "eco": "C23",
-      "eco_url": "https://www.chess.com/openings/Bishops-Opening-2...Nc6",
-      "colour": "black",
-      "moves": "1.e4 e5 2.Bc4 Nc6 3.Qf3",
-      "games": 11,
-      "win": 5,
-      "draw": 0,
-      "loss": 6,
-      "score_pct": 45.5,
-      "example_games": [
-        {
-          "id": "188189374024",
-          "url": "https://www.chess.com/game/live/188189374024",
-          "result": "win",
-          "date": "2026-11-28T15:10:29+11:00"
-        },
-        {
-          "id": "188189134876",
-          "url": "https://www.chess.com/game/live/188189134876",
-          "result": "loss",
-          "date": "2026-11-28T15:04:09+11:00"
-        },
-        {
-          "id": "187946533184",
-          "url": "https://www.chess.com/game/live/187946533184",
-          "result": "win",
-          "date": "2026-11-25T09:09:52+11:00"
-        }
-      ],
-      "explanation": "White plays 1.e4 e5 2.Bc4, bringing the bishop out before the knight. It aims at f7 and can transpose into an Italian or a Vienna. Black usually develops with \u2026Nf6 or \u2026Nc6 and should remember that f7 and f2 are the soft spots.",
-      "variations": [
-        {
-          "name": "Bishop's Opening: 2...Nc6",
-          "eco": "C23",
-          "games": 8,
-          "win": 4,
-          "draw": 0,
-          "loss": 4,
-          "score_pct": 50.0,
-          "moves": "1.e4 e5 2.Bc4 Nc6 3.Qf3 Nh6"
-        },
-        {
-          "name": "Bishop's Opening",
-          "eco": "C23",
-          "games": 2,
-          "win": 1,
-          "draw": 0,
-          "loss": 1,
-          "score_pct": 50.0,
-          "moves": "1.e4 e5 2.Bc4 f5 3.exf5 Qg5 4.d4 exd4 5.Bxg5 Ne7"
-        },
-        {
-          "name": "Bishop's Opening: 2...Nc6 3.d3",
-          "eco": "C23",
-          "games": 1,
-          "win": 0,
-          "draw": 0,
-          "loss": 1,
-          "score_pct": 0.0,
-          "moves": "1.e4 e5 2.Bc4 Nc6 3.d3 Nh6 4.Nf3 f5 5.O-O fxe4"
-        }
-      ]
-    },
-    {
-      "name": "Scotch Game",
-      "variation": "Scotch Game: 3...exd4 4.Nxd4 Nxd4 5.Qxd4",
-      "eco": "C45",
-      "eco_url": "https://www.chess.com/openings/Scotch-Game-3...exd4-4.Nxd4-Nxd4-5.Qxd4",
-      "colour": "black",
-      "moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Nxd4 5.Qxd4",
-      "games": 10,
-      "win": 4,
-      "draw": 0,
-      "loss": 6,
-      "score_pct": 40.0,
-      "example_games": [
-        {
-          "id": "188272046860",
-          "url": "https://www.chess.com/game/live/188272046860",
-          "result": "loss",
-          "date": "2026-11-29T17:19:23+11:00"
-        },
-        {
-          "id": "188204938530",
-          "url": "https://www.chess.com/game/live/188204938530",
-          "result": "loss",
-          "date": "2026-11-28T21:03:35+11:00"
-        },
-        {
-          "id": "188201722080",
-          "url": "https://www.chess.com/game/live/188201722080",
-          "result": "win",
-          "date": "2026-11-28T20:02:54+11:00"
-        }
-      ],
-      "explanation": "The Scotch is 1.e4 e5 2.Nf3 Nc6 3.d4. White opens the centre immediately. After 3\u2026exd4 4.Nxd4 the position is open and both sides' pieces get active early. Black can trade on d4 or keep the knight and play \u2026Nf6 / \u2026Bc5.",
-      "variations": [
-        {
-          "name": "Scotch Game: 3...exd4 4.Nxd4 Nxd4 5.Qxd4",
-          "eco": "C45",
-          "games": 7,
-          "win": 2,
-          "draw": 0,
-          "loss": 5,
-          "score_pct": 28.6,
-          "moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Nxd4 5.Qxd4 Nf6"
-        },
-        {
-          "name": "Scotch Game",
-          "eco": "C45",
-          "games": 3,
-          "win": 2,
-          "draw": 0,
-          "loss": 1,
-          "score_pct": 66.7,
-          "moves": "1.e4 e5 2.Nf3 Nc6 3.d4 Nf6"
-        }
-      ]
-    },
-    {
       "name": "Queen's Pawn Opening: Zukertort-Chigorin Variation",
-      "variation": "Queen's Pawn Opening: Zukertort-Chigorin Variation, 3.Bf4 Nf6 4.e3",
+      "variation": "Queen's Pawn Opening: Zukertort-Chigorin Variation, 3.e3",
       "eco": "D02",
-      "eco_url": "https://www.chess.com/openings/Queens-Pawn-Opening-Zukertort-Chigorin-Variation-3.Bf4-Nf6-4.e3",
+      "eco_url": "https://www.chess.com/openings/Queens-Pawn-Opening-Zukertort-Chigorin-Variation-3.e3",
       "colour": "black",
       "moves": "1.d4 d5 2.Bf4 Nc6",
-      "games": 9,
-      "win": 6,
+      "games": 11,
+      "win": 8,
       "draw": 0,
       "loss": 3,
-      "score_pct": 66.7,
+      "score_pct": 72.7,
       "example_games": [
+        {
+          "id": "188839346088",
+          "url": "https://www.chess.com/game/live/188839346088",
+          "result": "win",
+          "date": "2026-12-06T13:23:37+11:00"
+        },
+        {
+          "id": "188765594134",
+          "url": "https://www.chess.com/game/live/188765594134",
+          "result": "win",
+          "date": "2026-12-05T17:27:02+11:00"
+        },
         {
           "id": "186762577072",
           "url": "https://www.chess.com/game/live/186762577072",
           "result": "win",
           "date": "2026-11-08T16:53:34+11:00"
-        },
-        {
-          "id": "186583017596",
-          "url": "https://www.chess.com/game/live/186583017596",
-          "result": "win",
-          "date": "2026-11-05T23:05:07+11:00"
-        },
-        {
-          "id": "186083862368",
-          "url": "https://www.chess.com/game/live/186083862368",
-          "result": "win",
-          "date": "2026-10-28T19:59:15+11:00"
         },
         {
           "id": "185889398200",
@@ -2477,6 +2561,16 @@
       "explanation": "This is the Zukertort (1.d4 d5 2.Nf3) meeting the Chigorin idea \u2026Nc6. Black puts pressure on d4 with the knight instead of supporting the centre with \u2026c6 or \u2026e6. The position gets piece-oriented and can turn tactical if the d-pawn is challenged.",
       "variations": [
         {
+          "name": "Queen's Pawn Opening: Zukertort-Chigorin Variation, 3.e3",
+          "eco": "D02",
+          "games": 3,
+          "win": 3,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.d4 d5 2.e3 Nc6 3.Nf3 Nf6"
+        },
+        {
           "name": "Queen's Pawn Opening: Zukertort-Chigorin Variation, 3.Bf4 Nf6 4.e3",
           "eco": "D02",
           "games": 3,
@@ -2487,14 +2581,14 @@
           "moves": "1.d4 d5 2.Bf4 Nc6 3.e3 Nf6 4.Nf3"
         },
         {
-          "name": "Queen's Pawn Opening: Zukertort-Chigorin Variation, 3.e3",
+          "name": "Queen's Pawn Opening: Zukertort-Chigorin Variation, 3.Bf4",
           "eco": "D02",
           "games": 2,
-          "win": 2,
+          "win": 1,
           "draw": 0,
-          "loss": 0,
-          "score_pct": 100.0,
-          "moves": "1.d4 d5 2.e3 Nc6 3.Nf3 Nf6 4.Be2 Ne4 5.Nbd2 e5"
+          "loss": 1,
+          "score_pct": 50.0,
+          "moves": "1.d4 d5 2.Bf4 Nc6 3.Nf3 Qd7 4.e3 Qf5 5.Bd3 Nxd4"
         },
         {
           "name": "Queen's Pawn Opening: Zukertort-Chigorin Variation, 3.g3",
@@ -2515,16 +2609,134 @@
           "loss": 0,
           "score_pct": 100.0,
           "moves": "1.d4 Nc6 2.Nf3 d5 3.Bf4 Nf6 4.Nbd2 Nh5 5.Bg3 Nxg3"
+        }
+      ]
+    },
+    {
+      "name": "Van't Kruijs Opening",
+      "variation": "Van't Kruijs Opening: 1...e5",
+      "eco": "A00",
+      "eco_url": "https://www.chess.com/openings/Van-t-Kruijs-Opening-1...e5",
+      "colour": "black",
+      "moves": "1.e3 e5 2.f3 Nc6 3.Be2 Nf6 4.f4 e4 5.d3 d5",
+      "games": 9,
+      "win": 1,
+      "draw": 0,
+      "loss": 8,
+      "score_pct": 11.1,
+      "example_games": [
+        {
+          "id": "188684804920",
+          "url": "https://www.chess.com/game/live/188684804920",
+          "result": "win",
+          "date": "2026-12-04T19:31:40+11:00"
         },
         {
-          "name": "Queen's Pawn Opening: Zukertort-Chigorin Variation, 3.Bf4",
-          "eco": "D02",
+          "id": "188420812182",
+          "url": "https://www.chess.com/game/live/188420812182",
+          "result": "loss",
+          "date": "2026-12-01T14:05:10+11:00"
+        },
+        {
+          "id": "188201230038",
+          "url": "https://www.chess.com/game/live/188201230038",
+          "result": "loss",
+          "date": "2026-11-28T19:53:06+11:00"
+        }
+      ],
+      "explanation": "White opens 1.e3, a modest move that prepares d4 or Nf3 and stays out of heavy theory. It is safe but hands Black an easy chance to take the centre with \u2026e5 or \u2026d5. Treat it like a reversed French or a quiet queen's pawn game.",
+      "variations": [
+        {
+          "name": "Van't Kruijs Opening: 1...e5",
+          "eco": "A00",
+          "games": 7,
+          "win": 1,
+          "draw": 0,
+          "loss": 6,
+          "score_pct": 14.3,
+          "moves": "1.e3 e5 2.d3 Nc6"
+        },
+        {
+          "name": "Van't Kruijs Opening: 1...d5",
+          "eco": "A00",
           "games": 1,
           "win": 0,
           "draw": 0,
           "loss": 1,
           "score_pct": 0.0,
-          "moves": "1.d4 d5 2.Bf4 Nc6 3.Nf3 Qd7 4.e3 Qf5 5.Bd3 Nxd4"
+          "moves": "1.e3 d5 2.Bc4 Nc6 3.Bb3 Nf6 4.d3 d4 5.c4 dxe3"
+        },
+        {
+          "name": "Van't Kruijs Opening",
+          "eco": "A00",
+          "games": 1,
+          "win": 0,
+          "draw": 0,
+          "loss": 1,
+          "score_pct": 0.0,
+          "moves": "1.e3 Nc6 2.g3 e5 3.Bg2 Nf6 4.h3 d6 5.Ne2 Bf5"
+        }
+      ]
+    },
+    {
+      "name": "Englund Gambit",
+      "variation": null,
+      "eco": "A40",
+      "eco_url": "https://www.chess.com/openings/Englund-Gambit",
+      "colour": "black",
+      "moves": "1.d4 e5 2.c4 exd4 3.Qxd4 Nc6 4.Qd1 Nf6 5.Nc3 Bb4",
+      "games": 8,
+      "win": 4,
+      "draw": 0,
+      "loss": 4,
+      "score_pct": 50.0,
+      "example_games": [
+        {
+          "id": "188597624444",
+          "url": "https://www.chess.com/game/live/188597624444",
+          "result": "loss",
+          "date": "2026-12-03T18:37:20+11:00"
+        },
+        {
+          "id": "188259320110",
+          "url": "https://www.chess.com/game/live/188259320110",
+          "result": "loss",
+          "date": "2026-11-29T11:50:18+11:00"
+        },
+        {
+          "id": "188182850856",
+          "url": "https://www.chess.com/game/live/188182850856",
+          "result": "loss",
+          "date": "2026-11-28T12:16:28+11:00"
+        },
+        {
+          "id": "187887671956",
+          "url": "https://www.chess.com/game/live/187887671956",
+          "result": "win",
+          "date": "2026-11-24T16:37:09+11:00"
+        }
+      ],
+      "explanation": "Black meets 1.d4 with the immediate 1\u2026e5, offering a pawn to yank White out of normal queen's-pawn theory. If White takes (2.dxe5), Black hunts the pawn with \u2026Nc6 and sometimes \u2026Qe7 or \u2026d6. It is sharp and risky: White can keep the pawn or give it back for a lead in development.",
+      "variations": [
+        {
+          "name": "Englund Gambit",
+          "eco": "A40",
+          "games": 6,
+          "win": 3,
+          "draw": 0,
+          "loss": 3,
+          "score_pct": 50.0,
+          "moves": "1.d4 e5 2.c4 exd4 3.Qxd4 Nc6"
+        },
+        {
+          "name": "Englund Gambit: 2.dxe5",
+          "eco": "A40",
+          "games": 2,
+          "win": 1,
+          "draw": 0,
+          "loss": 1,
+          "score_pct": 50.0,
+          "moves": "1.d4 e5 2.dxe5 Qe7 3.Nf3 d5"
         }
       ]
     },
@@ -2637,140 +2849,24 @@
       ]
     },
     {
-      "name": "Van't Kruijs Opening",
-      "variation": "Van't Kruijs Opening: 1...e5",
-      "eco": "A00",
-      "eco_url": "https://www.chess.com/openings/Van-t-Kruijs-Opening-1...e5",
-      "colour": "black",
-      "moves": "1.e3 e5 2.f3 Nc6 3.Be2 Nf6 4.f4 e4 5.d3 d5",
-      "games": 8,
-      "win": 0,
-      "draw": 0,
-      "loss": 8,
-      "score_pct": 0.0,
-      "example_games": [
-        {
-          "id": "188420812182",
-          "url": "https://www.chess.com/game/live/188420812182",
-          "result": "loss",
-          "date": "2026-12-01T14:05:10+11:00"
-        },
-        {
-          "id": "188201230038",
-          "url": "https://www.chess.com/game/live/188201230038",
-          "result": "loss",
-          "date": "2026-11-28T19:53:06+11:00"
-        },
-        {
-          "id": "188055358682",
-          "url": "https://www.chess.com/game/live/188055358682",
-          "result": "loss",
-          "date": "2026-11-26T22:25:05+11:00"
-        }
-      ],
-      "explanation": "White opens 1.e3, a modest move that prepares d4 or Nf3 and stays out of heavy theory. It is safe but hands Black an easy chance to take the centre with \u2026e5 or \u2026d5. Treat it like a reversed French or a quiet queen's pawn game.",
-      "variations": [
-        {
-          "name": "Van't Kruijs Opening: 1...e5",
-          "eco": "A00",
-          "games": 6,
-          "win": 0,
-          "draw": 0,
-          "loss": 6,
-          "score_pct": 0.0,
-          "moves": "1.e3 e5 2.d3 Nc6"
-        },
-        {
-          "name": "Van't Kruijs Opening: 1...d5",
-          "eco": "A00",
-          "games": 1,
-          "win": 0,
-          "draw": 0,
-          "loss": 1,
-          "score_pct": 0.0,
-          "moves": "1.e3 d5 2.Bc4 Nc6 3.Bb3 Nf6 4.d3 d4 5.c4 dxe3"
-        },
-        {
-          "name": "Van't Kruijs Opening",
-          "eco": "A00",
-          "games": 1,
-          "win": 0,
-          "draw": 0,
-          "loss": 1,
-          "score_pct": 0.0,
-          "moves": "1.e3 Nc6 2.g3 e5 3.Bg2 Nf6 4.h3 d6 5.Ne2 Bf5"
-        }
-      ]
-    },
-    {
-      "name": "Englund Gambit",
-      "variation": null,
-      "eco": "A40",
-      "eco_url": "https://www.chess.com/openings/Englund-Gambit",
-      "colour": "black",
-      "moves": "1.d4 e5 2.c4 exd4 3.Qxd4 Nc6",
-      "games": 7,
-      "win": 4,
-      "draw": 0,
-      "loss": 3,
-      "score_pct": 57.1,
-      "example_games": [
-        {
-          "id": "188259320110",
-          "url": "https://www.chess.com/game/live/188259320110",
-          "result": "loss",
-          "date": "2026-11-29T11:50:18+11:00"
-        },
-        {
-          "id": "188182850856",
-          "url": "https://www.chess.com/game/live/188182850856",
-          "result": "loss",
-          "date": "2026-11-28T12:16:28+11:00"
-        },
-        {
-          "id": "187887671956",
-          "url": "https://www.chess.com/game/live/187887671956",
-          "result": "win",
-          "date": "2026-11-24T16:37:09+11:00"
-        }
-      ],
-      "explanation": "Black meets 1.d4 with the immediate 1\u2026e5, offering a pawn to yank White out of normal queen's-pawn theory. If White takes (2.dxe5), Black hunts the pawn with \u2026Nc6 and sometimes \u2026Qe7 or \u2026d6. It is sharp and risky: White can keep the pawn or give it back for a lead in development.",
-      "variations": [
-        {
-          "name": "Englund Gambit",
-          "eco": "A40",
-          "games": 5,
-          "win": 3,
-          "draw": 0,
-          "loss": 2,
-          "score_pct": 60.0,
-          "moves": "1.d4 e5 2.c4 exd4 3.Qxd4 Nc6"
-        },
-        {
-          "name": "Englund Gambit: 2.dxe5",
-          "eco": "A40",
-          "games": 2,
-          "win": 1,
-          "draw": 0,
-          "loss": 1,
-          "score_pct": 50.0,
-          "moves": "1.d4 e5 2.dxe5 Qe7 3.Nf3 d5"
-        }
-      ]
-    },
-    {
       "name": "Vienna Game: Max Lange Defense",
-      "variation": "Vienna Game: Max Lange Defense, 3.Bc4",
+      "variation": null,
       "eco": "C25",
-      "eco_url": "https://www.chess.com/openings/Vienna-Game-Max-Lange-Defense-3.Bc4",
+      "eco_url": "https://www.chess.com/openings/Vienna-Game-Max-Lange-Defense",
       "colour": "black",
-      "moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4 Qe7",
-      "games": 7,
+      "moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4",
+      "games": 8,
       "win": 3,
       "draw": 0,
-      "loss": 4,
-      "score_pct": 42.9,
+      "loss": 5,
+      "score_pct": 37.5,
       "example_games": [
+        {
+          "id": "188856489768",
+          "url": "https://www.chess.com/game/live/188856489768",
+          "result": "loss",
+          "date": "2026-12-06T19:47:39+11:00"
+        },
         {
           "id": "188271961776",
           "url": "https://www.chess.com/game/live/188271961776",
@@ -2782,22 +2878,20 @@
           "url": "https://www.chess.com/game/live/188201421508",
           "result": "win",
           "date": "2026-11-28T19:56:56+11:00"
-        },
-        {
-          "id": "187316975928",
-          "url": "https://www.chess.com/game/live/187316975928",
-          "result": "win",
-          "date": "2026-11-16T19:46:40+11:00"
-        },
-        {
-          "id": "186248600204",
-          "url": "https://www.chess.com/game/live/186248600204",
-          "result": "loss",
-          "date": "2026-10-31T09:46:13+11:00"
         }
       ],
       "explanation": "A Vienna line with \u2026Nc6, sometimes meeting Bc4. Both sides develop toward the centre; watch the typical Italian-style shots on f2 and f7 if a bishop lands on c4 or c5.",
       "variations": [
+        {
+          "name": "Vienna Game: Max Lange Defense",
+          "eco": "C25",
+          "games": 4,
+          "win": 2,
+          "draw": 0,
+          "loss": 2,
+          "score_pct": 50.0,
+          "moves": "1.e4 e5 2.Nc3 Nc6"
+        },
         {
           "name": "Vienna Game: Max Lange Defense, 3.Bc4",
           "eco": "C25",
@@ -2807,16 +2901,58 @@
           "loss": 3,
           "score_pct": 25.0,
           "moves": "1.e4 e5 2.Nc3 Nc6 3.Bc4 Qe7"
+        }
+      ]
+    },
+    {
+      "name": "Italian Game: Knight Attack",
+      "variation": null,
+      "eco": "C57",
+      "eco_url": "https://www.chess.com/openings/Italian-Game-Knight-Attack",
+      "colour": "black",
+      "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Qe7",
+      "games": 7,
+      "win": 5,
+      "draw": 0,
+      "loss": 2,
+      "score_pct": 71.4,
+      "example_games": [
+        {
+          "id": "188838807628",
+          "url": "https://www.chess.com/game/live/188838807628",
+          "result": "win",
+          "date": "2026-12-06T13:10:35+11:00"
         },
         {
-          "name": "Vienna Game: Max Lange Defense",
-          "eco": "C25",
-          "games": 3,
-          "win": 2,
+          "id": "188188978438",
+          "url": "https://www.chess.com/game/live/188188978438",
+          "result": "win",
+          "date": "2026-11-28T14:59:59+11:00"
+        },
+        {
+          "id": "185609957448",
+          "url": "https://www.chess.com/game/live/185609957448",
+          "result": "win",
+          "date": "2026-10-20T10:37:52+11:00"
+        },
+        {
+          "id": "185470594882",
+          "url": "https://www.chess.com/game/live/185470594882",
+          "result": "loss",
+          "date": "2026-10-17T22:21:07+11:00"
+        }
+      ],
+      "explanation": "This is the Italian with 4.Ng5, going straight after f7 (the famous Fried Liver / Knight Attack). After 3\u2026Nf6 4.Ng5, the standard reply is 4\u2026d5 5.exd5 Na5, not 5\u2026Nxd5, which can get crushed. If you wander away from that, f7 usually collapses.",
+      "variations": [
+        {
+          "name": "Italian Game: Knight Attack",
+          "eco": "C57",
+          "games": 7,
+          "win": 5,
           "draw": 0,
-          "loss": 1,
-          "score_pct": 66.7,
-          "moves": "1.e4 e5 2.Nc3 Nc6"
+          "loss": 2,
+          "score_pct": 71.4,
+          "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Qe7"
         }
       ]
     },
@@ -2863,52 +2999,6 @@
           "loss": 4,
           "score_pct": 33.3,
           "moves": "1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6 4.Nxe5 Nxe5 5.d4"
-        }
-      ]
-    },
-    {
-      "name": "Italian Game: Knight Attack",
-      "variation": null,
-      "eco": "C57",
-      "eco_url": "https://www.chess.com/openings/Italian-Game-Knight-Attack",
-      "colour": "black",
-      "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Qe7",
-      "games": 6,
-      "win": 4,
-      "draw": 0,
-      "loss": 2,
-      "score_pct": 66.7,
-      "example_games": [
-        {
-          "id": "188188978438",
-          "url": "https://www.chess.com/game/live/188188978438",
-          "result": "win",
-          "date": "2026-11-28T14:59:59+11:00"
-        },
-        {
-          "id": "185609957448",
-          "url": "https://www.chess.com/game/live/185609957448",
-          "result": "win",
-          "date": "2026-10-20T10:37:52+11:00"
-        },
-        {
-          "id": "185470594882",
-          "url": "https://www.chess.com/game/live/185470594882",
-          "result": "loss",
-          "date": "2026-10-17T22:21:07+11:00"
-        }
-      ],
-      "explanation": "This is the Italian with 4.Ng5, going straight after f7 (the famous Fried Liver / Knight Attack). After 3\u2026Nf6 4.Ng5, the standard reply is 4\u2026d5 5.exd5 Na5, not 5\u2026Nxd5, which can get crushed. If you wander away from that, f7 usually collapses.",
-      "variations": [
-        {
-          "name": "Italian Game: Knight Attack",
-          "eco": "C57",
-          "games": 6,
-          "win": 4,
-          "draw": 0,
-          "loss": 2,
-          "score_pct": 66.7,
-          "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Qe7"
         }
       ]
     },
@@ -3337,6 +3427,52 @@
       ]
     },
     {
+      "name": "Ruy Lopez Opening: Berlin Defense",
+      "variation": "Ruy Lopez Opening: Berlin Defense, 4.Bxc6 dxc6",
+      "eco": "C65",
+      "eco_url": "https://www.chess.com/openings/Ruy-Lopez-Opening-Berlin-Defense-4.Bxc6-dxc6",
+      "colour": "black",
+      "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6 4.Bxc6 dxc6 5.Nxe5",
+      "games": 4,
+      "win": 0,
+      "draw": 0,
+      "loss": 4,
+      "score_pct": 0.0,
+      "example_games": [
+        {
+          "id": "188754349824",
+          "url": "https://www.chess.com/game/live/188754349824",
+          "result": "loss",
+          "date": "2026-12-05T12:57:34+11:00"
+        },
+        {
+          "id": "186978244962",
+          "url": "https://www.chess.com/game/live/186978244962",
+          "result": "loss",
+          "date": "2026-11-11T23:06:44+11:00"
+        },
+        {
+          "id": "185907468794",
+          "url": "https://www.chess.com/game/live/185907468794",
+          "result": "loss",
+          "date": "2026-10-25T18:45:16+11:00"
+        }
+      ],
+      "explanation": "The Berlin is 1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6. Black develops and is ready to meet Bxc6 by recapturing toward the centre. It is solid and well-known at every level; just finish development and castle (or be ready for a queenless Berlin endgame if White exchanges on c6 and on e5).",
+      "variations": [
+        {
+          "name": "Ruy Lopez Opening: Berlin Defense, 4.Bxc6 dxc6",
+          "eco": "C65",
+          "games": 4,
+          "win": 0,
+          "draw": 0,
+          "loss": 4,
+          "score_pct": 0.0,
+          "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6 4.Bxc6 dxc6 5.Nxe5"
+        }
+      ]
+    },
+    {
       "name": "King's Gambit Accepted: King's Knight Gambit",
       "variation": null,
       "eco": "C34",
@@ -3627,52 +3763,6 @@
       ]
     },
     {
-      "name": "Ruy Lopez Opening: Berlin Defense",
-      "variation": "Ruy Lopez Opening: Berlin Defense, 4.Bxc6 dxc6",
-      "eco": "C65",
-      "eco_url": "https://www.chess.com/openings/Ruy-Lopez-Opening-Berlin-Defense-4.Bxc6-dxc6",
-      "colour": "black",
-      "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6 4.Bxc6 dxc6",
-      "games": 3,
-      "win": 0,
-      "draw": 0,
-      "loss": 3,
-      "score_pct": 0.0,
-      "example_games": [
-        {
-          "id": "186978244962",
-          "url": "https://www.chess.com/game/live/186978244962",
-          "result": "loss",
-          "date": "2026-11-11T23:06:44+11:00"
-        },
-        {
-          "id": "185907468794",
-          "url": "https://www.chess.com/game/live/185907468794",
-          "result": "loss",
-          "date": "2026-10-25T18:45:16+11:00"
-        },
-        {
-          "id": "185523794320",
-          "url": "https://www.chess.com/game/live/185523794320",
-          "result": "loss",
-          "date": "2026-10-18T22:41:16+11:00"
-        }
-      ],
-      "explanation": "The Berlin is 1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6. Black develops and is ready to meet Bxc6 by recapturing toward the centre. It is solid and well-known at every level; just finish development and castle (or be ready for a queenless Berlin endgame if White exchanges on c6 and on e5).",
-      "variations": [
-        {
-          "name": "Ruy Lopez Opening: Berlin Defense, 4.Bxc6 dxc6",
-          "eco": "C65",
-          "games": 3,
-          "win": 0,
-          "draw": 0,
-          "loss": 3,
-          "score_pct": 0.0,
-          "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6 4.Bxc6 dxc6"
-        }
-      ]
-    },
-    {
       "name": "R\u00e9ti Opening",
       "variation": null,
       "eco": "A04",
@@ -3715,6 +3805,112 @@
           "loss": 3,
           "score_pct": 0.0,
           "moves": "1.Nf3 e5 2.Nxe5 Nc6 3.Nxc6 dxc6 4.e3 c5 5.d4 cxd4"
+        }
+      ]
+    },
+    {
+      "name": "Scotch Game: Scotch Gambit, Dubois-R\u00e9ti Advance Variation",
+      "variation": "Scotch Game: Scotch Gambit, Dubois-R\u00e9ti Advance Variation, 5...Ne4",
+      "eco": "C45",
+      "eco_url": "https://www.chess.com/openings/Scotch-Game-Scotch-Gambit-Dubois-Reti-Advance-Variation-5...Ne4",
+      "colour": "black",
+      "moves": "1.e4 Nc6 2.Nf3 e5 3.d4 exd4 4.Bc4 Nf6 5.e5",
+      "games": 3,
+      "win": 2,
+      "draw": 1,
+      "loss": 0,
+      "score_pct": 83.3,
+      "example_games": [
+        {
+          "id": "188438787450",
+          "url": "https://www.chess.com/game/live/188438787450",
+          "result": "win",
+          "date": "2026-12-01T20:52:56+11:00"
+        },
+        {
+          "id": "185807958132",
+          "url": "https://www.chess.com/game/live/185807958132",
+          "result": "win",
+          "date": "2026-10-24T00:20:08+11:00"
+        },
+        {
+          "id": "185522179644",
+          "url": "https://www.chess.com/game/live/185522179644",
+          "result": "draw",
+          "date": "2026-10-18T22:02:18+11:00"
+        }
+      ],
+      "explanation": "The Scotch is 1.e4 e5 2.Nf3 Nc6 3.d4. White opens the centre immediately. After 3\u2026exd4 4.Nxd4 the position is open and both sides' pieces get active early. Black can trade on d4 or keep the knight and play \u2026Nf6 / \u2026Bc5.",
+      "variations": [
+        {
+          "name": "Scotch Game: Scotch Gambit, Dubois-R\u00e9ti Advance Variation, 5...Ne4",
+          "eco": "C45",
+          "games": 1,
+          "win": 0,
+          "draw": 1,
+          "loss": 0,
+          "score_pct": 50.0,
+          "moves": "1.e4 Nc6 2.Nf3 e5 3.d4 exd4 4.Bc4 Nf6 5.e5 Ne4"
+        },
+        {
+          "name": "Scotch Game: Scotch Gambit, Dubois-R\u00e9ti Advance Variation",
+          "eco": "C45",
+          "games": 1,
+          "win": 1,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.e4 Nc6 2.Nf3 e5 3.d4 exd4 4.Bc4 Nf6 5.e5 Nxe5"
+        },
+        {
+          "name": "Scotch Game: Scotch Gambit, Dubois-R\u00e9ti Advance Variation, 5...Ne4 6.O O",
+          "eco": "C55",
+          "games": 1,
+          "win": 1,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Bc4 Nf6 5.e5 Ne4"
+        }
+      ]
+    },
+    {
+      "name": "Birds Opening: Froms Gambit",
+      "variation": null,
+      "eco": "A02",
+      "eco_url": "https://www.chess.com/openings/Birds-Opening-Froms-Gambit",
+      "colour": "black",
+      "moves": "1.f4 e5 2.Nf3 exf4 3.e3 Nc6 4.exf4 Qf6 5.d4 Nxd4",
+      "games": 2,
+      "win": 1,
+      "draw": 0,
+      "loss": 1,
+      "score_pct": 50.0,
+      "example_games": [
+        {
+          "id": "188839105242",
+          "url": "https://www.chess.com/game/live/188839105242",
+          "result": "win",
+          "date": "2026-12-06T13:17:47+11:00"
+        },
+        {
+          "id": "188263836806",
+          "url": "https://www.chess.com/game/live/188263836806",
+          "result": "loss",
+          "date": "2026-11-29T13:48:25+11:00"
+        }
+      ],
+      "explanation": "The Birds Opening: Froms Gambit (ECO A02) is the name Chess.com gives this opening. It showed up in your games after 1.f4 e5 2.Nf3 exf4 3.e3 Nc6 4.exf4 Qf6 5.d4 Nxd4. Develop your pieces, castle early, and watch the f2 and f7 pawns \u2014 those are the usual soft spots in this kind of position.",
+      "variations": [
+        {
+          "name": "Birds Opening: Froms Gambit",
+          "eco": "A02",
+          "games": 2,
+          "win": 1,
+          "draw": 0,
+          "loss": 1,
+          "score_pct": 50.0,
+          "moves": "1.f4 e5 2.Nf3 exf4 3.e3 Nc6 4.exf4 Qf6 5.d4 Nxd4"
         }
       ]
     },
@@ -3769,6 +3965,46 @@
       ]
     },
     {
+      "name": "Italian Game: Two Knights, Modern Bishop's Opening",
+      "variation": null,
+      "eco": "C55",
+      "eco_url": "https://www.chess.com/openings/Italian-Game-Two-Knights-Modern-Bishops-Opening",
+      "colour": "black",
+      "moves": "1.e4 Nc6 2.Nf3 e5 3.Bc4 Nf6 4.d3 d6 5.c3 Bg4",
+      "games": 2,
+      "win": 2,
+      "draw": 0,
+      "loss": 0,
+      "score_pct": 100.0,
+      "example_games": [
+        {
+          "id": "188765750776",
+          "url": "https://www.chess.com/game/live/188765750776",
+          "result": "win",
+          "date": "2026-12-05T17:30:37+11:00"
+        },
+        {
+          "id": "185199618698",
+          "url": "https://www.chess.com/game/live/185199618698",
+          "result": "win",
+          "date": "2026-10-12T19:48:50+11:00"
+        }
+      ],
+      "explanation": "A Two Knights line where White plays a quieter bishop/d3 setup instead of the immediate Ng5 raid. Both sides develop, castle, and the fight usually turns on d4 or a later kingside pawn storm.",
+      "variations": [
+        {
+          "name": "Italian Game: Two Knights, Modern Bishop's Opening",
+          "eco": "C55",
+          "games": 2,
+          "win": 2,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.e4 Nc6 2.Nf3 e5 3.Bc4 Nf6 4.d3 d6 5.c3 Bg4"
+        }
+      ]
+    },
+    {
       "name": "Nimzowitsch Defense",
       "variation": null,
       "eco": "B00",
@@ -3805,6 +4041,46 @@
           "loss": 1,
           "score_pct": 50.0,
           "moves": "1.e4 Nc6 2.Qf3 e5 3.Bc4 Nh6 4.d3 Qe7 5.Bxh6 Nd4"
+        }
+      ]
+    },
+    {
+      "name": "Nimzowitsch Defense: French Connection Variation",
+      "variation": null,
+      "eco": "B00",
+      "eco_url": "https://www.chess.com/openings/Nimzowitsch-Defense-French-Connection-Variation",
+      "colour": "black",
+      "moves": "1.e4 e6 2.Nc3 Nc6 3.Nf3 Nf6",
+      "games": 2,
+      "win": 2,
+      "draw": 0,
+      "loss": 0,
+      "score_pct": 100.0,
+      "example_games": [
+        {
+          "id": "188670988866",
+          "url": "https://www.chess.com/game/live/188670988866",
+          "result": "win",
+          "date": "2026-12-04T14:18:15+11:00"
+        },
+        {
+          "id": "188274693098",
+          "url": "https://www.chess.com/game/live/188274693098",
+          "result": "win",
+          "date": "2026-11-29T18:21:54+11:00"
+        }
+      ],
+      "explanation": "Black answers 1.e4 with 1\u2026Nc6. It is a lesser-seen defence that can transpose into a Scotch or a 1.e4 e5 game after a later \u2026e5, or stay original if Black plays \u2026d5. The knight puts early pressure on e5 and d4.",
+      "variations": [
+        {
+          "name": "Nimzowitsch Defense: French Connection Variation",
+          "eco": "B00",
+          "games": 2,
+          "win": 2,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.e4 e6 2.Nc3 Nc6 3.Nf3 Nf6"
         }
       ]
     },
@@ -4025,90 +4301,6 @@
           "loss": 1,
           "score_pct": 0.0,
           "moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Nf6 5.Nxc6 dxc6"
-        }
-      ]
-    },
-    {
-      "name": "Scotch Game: Scotch Gambit, Dubois-R\u00e9ti Advance Variation",
-      "variation": "Scotch Game: Scotch Gambit, Dubois-R\u00e9ti Advance Variation, 5...Ne4",
-      "eco": "C45",
-      "eco_url": "https://www.chess.com/openings/Scotch-Game-Scotch-Gambit-Dubois-Reti-Advance-Variation-5...Ne4",
-      "colour": "black",
-      "moves": "1.e4 Nc6 2.Nf3 e5 3.d4 exd4 4.Bc4 Nf6 5.e5",
-      "games": 2,
-      "win": 1,
-      "draw": 1,
-      "loss": 0,
-      "score_pct": 75.0,
-      "example_games": [
-        {
-          "id": "185807958132",
-          "url": "https://www.chess.com/game/live/185807958132",
-          "result": "win",
-          "date": "2026-10-24T00:20:08+11:00"
-        },
-        {
-          "id": "185522179644",
-          "url": "https://www.chess.com/game/live/185522179644",
-          "result": "draw",
-          "date": "2026-10-18T22:02:18+11:00"
-        }
-      ],
-      "explanation": "The Scotch is 1.e4 e5 2.Nf3 Nc6 3.d4. White opens the centre immediately. After 3\u2026exd4 4.Nxd4 the position is open and both sides' pieces get active early. Black can trade on d4 or keep the knight and play \u2026Nf6 / \u2026Bc5.",
-      "variations": [
-        {
-          "name": "Scotch Game: Scotch Gambit, Dubois-R\u00e9ti Advance Variation, 5...Ne4",
-          "eco": "C45",
-          "games": 1,
-          "win": 0,
-          "draw": 1,
-          "loss": 0,
-          "score_pct": 50.0,
-          "moves": "1.e4 Nc6 2.Nf3 e5 3.d4 exd4 4.Bc4 Nf6 5.e5 Ne4"
-        },
-        {
-          "name": "Scotch Game: Scotch Gambit, Dubois-R\u00e9ti Advance Variation",
-          "eco": "C45",
-          "games": 1,
-          "win": 1,
-          "draw": 0,
-          "loss": 0,
-          "score_pct": 100.0,
-          "moves": "1.e4 Nc6 2.Nf3 e5 3.d4 exd4 4.Bc4 Nf6 5.e5 Nxe5"
-        }
-      ]
-    },
-    {
-      "name": "Birds Opening: Froms Gambit",
-      "variation": null,
-      "eco": "A02",
-      "eco_url": "https://www.chess.com/openings/Birds-Opening-Froms-Gambit",
-      "colour": "black",
-      "moves": "1.f4 e5 2.Nf3 exf4 3.e3 Nc6 4.exf4 Qf6 5.d4 Nxd4",
-      "games": 1,
-      "win": 0,
-      "draw": 0,
-      "loss": 1,
-      "score_pct": 0.0,
-      "example_games": [
-        {
-          "id": "188263836806",
-          "url": "https://www.chess.com/game/live/188263836806",
-          "result": "loss",
-          "date": "2026-11-29T13:48:25+11:00"
-        }
-      ],
-      "explanation": "The Birds Opening: Froms Gambit (ECO A02) is the name Chess.com gives this opening. It showed up in your games after 1.f4 e5 2.Nf3 exf4 3.e3 Nc6 4.exf4 Qf6 5.d4 Nxd4. Develop your pieces, castle early, and watch the f2 and f7 pawns \u2014 those are the usual soft spots in this kind of position.",
-      "variations": [
-        {
-          "name": "Birds Opening: Froms Gambit",
-          "eco": "A02",
-          "games": 1,
-          "win": 0,
-          "draw": 0,
-          "loss": 1,
-          "score_pct": 0.0,
-          "moves": "1.f4 e5 2.Nf3 exf4 3.e3 Nc6 4.exf4 Qf6 5.d4 Nxd4"
         }
       ]
     },
@@ -4453,6 +4645,40 @@
       ]
     },
     {
+      "name": "Four Knights Game: Scotch Variation, Accepted",
+      "variation": "Four Knights Game: Scotch Variation, Accepted, 5.Nxd4 Bb4 6.Nxc6",
+      "eco": "C47",
+      "eco_url": "https://www.chess.com/openings/Four-Knights-Game-Scotch-Variation-Accepted-5.Nxd4-Bb4-6.Nxc6",
+      "colour": "black",
+      "moves": "1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6 4.d4 exd4 5.Nxd4 Bb4",
+      "games": 1,
+      "win": 1,
+      "draw": 0,
+      "loss": 0,
+      "score_pct": 100.0,
+      "example_games": [
+        {
+          "id": "188513205122",
+          "url": "https://www.chess.com/game/live/188513205122",
+          "result": "win",
+          "date": "2026-12-02T18:16:00+11:00"
+        }
+      ],
+      "explanation": "White punches the centre with d4 in a Four Knights, the same idea as the Scotch Game. Pieces come off, the position opens, and accuracy with the queen and knights matters once the d-file opens.",
+      "variations": [
+        {
+          "name": "Four Knights Game: Scotch Variation, Accepted, 5.Nxd4 Bb4 6.Nxc6",
+          "eco": "C47",
+          "games": 1,
+          "win": 1,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6 4.d4 exd4 5.Nxd4 Bb4"
+        }
+      ]
+    },
+    {
       "name": "Four Knights Game: Spanish Variation, Ranken Variation",
       "variation": null,
       "eco": "C48",
@@ -4657,40 +4883,6 @@
       ]
     },
     {
-      "name": "Italian Game: Two Knights, Modern Bishop's Opening",
-      "variation": null,
-      "eco": "C55",
-      "eco_url": "https://www.chess.com/openings/Italian-Game-Two-Knights-Modern-Bishops-Opening",
-      "colour": "black",
-      "moves": "1.e4 Nc6 2.Nf3 e5 3.Bc4 Nf6 4.d3 d6 5.c3 Bg4",
-      "games": 1,
-      "win": 1,
-      "draw": 0,
-      "loss": 0,
-      "score_pct": 100.0,
-      "example_games": [
-        {
-          "id": "185199618698",
-          "url": "https://www.chess.com/game/live/185199618698",
-          "result": "win",
-          "date": "2026-10-12T19:48:50+11:00"
-        }
-      ],
-      "explanation": "A Two Knights line where White plays a quieter bishop/d3 setup instead of the immediate Ng5 raid. Both sides develop, castle, and the fight usually turns on d4 or a later kingside pawn storm.",
-      "variations": [
-        {
-          "name": "Italian Game: Two Knights, Modern Bishop's Opening",
-          "eco": "C55",
-          "games": 1,
-          "win": 1,
-          "draw": 0,
-          "loss": 0,
-          "score_pct": 100.0,
-          "moves": "1.e4 Nc6 2.Nf3 e5 3.Bc4 Nf6 4.d3 d6 5.c3 Bg4"
-        }
-      ]
-    },
-    {
       "name": "King's Pawn Opening: King's Knight Elephant Gambit",
       "variation": "King's Pawn Opening: King's Knight Elephant Gambit, 3.Nxe5 Bd6 4.d4 dxe4",
       "eco": "C40",
@@ -4759,36 +4951,36 @@
       ]
     },
     {
-      "name": "Nimzowitsch Defense: French Connection Variation",
+      "name": "Nimzowitsch Defense: Scandinavian Advance Variation",
       "variation": null,
       "eco": "B00",
-      "eco_url": "https://www.chess.com/openings/Nimzowitsch-Defense-French-Connection-Variation",
+      "eco_url": "https://www.chess.com/openings/Nimzowitsch-Defense-Scandinavian-Advance-Variation",
       "colour": "black",
-      "moves": "1.e4 e6 2.Nc3 Nc6 3.Nf3 Nf6 4.Bb5 d6 5.d4 Qd7",
+      "moves": "1.d4 d5 2.e4 Nc6 3.e5 Nxd4 4.Nf3 Nxf3+ 5.Qxf3 e6",
       "games": 1,
-      "win": 1,
+      "win": 0,
       "draw": 0,
-      "loss": 0,
-      "score_pct": 100.0,
+      "loss": 1,
+      "score_pct": 0.0,
       "example_games": [
         {
-          "id": "188274693098",
-          "url": "https://www.chess.com/game/live/188274693098",
-          "result": "win",
-          "date": "2026-11-29T18:21:54+11:00"
+          "id": "188671062688",
+          "url": "https://www.chess.com/game/live/188671062688",
+          "result": "loss",
+          "date": "2026-12-04T14:20:05+11:00"
         }
       ],
       "explanation": "Black answers 1.e4 with 1\u2026Nc6. It is a lesser-seen defence that can transpose into a Scotch or a 1.e4 e5 game after a later \u2026e5, or stay original if Black plays \u2026d5. The knight puts early pressure on e5 and d4.",
       "variations": [
         {
-          "name": "Nimzowitsch Defense: French Connection Variation",
+          "name": "Nimzowitsch Defense: Scandinavian Advance Variation",
           "eco": "B00",
           "games": 1,
-          "win": 1,
+          "win": 0,
           "draw": 0,
-          "loss": 0,
-          "score_pct": 100.0,
-          "moves": "1.e4 e6 2.Nc3 Nc6 3.Nf3 Nf6 4.Bb5 d6 5.d4 Qd7"
+          "loss": 1,
+          "score_pct": 0.0,
+          "moves": "1.d4 d5 2.e4 Nc6 3.e5 Nxd4 4.Nf3 Nxf3+ 5.Qxf3 e6"
         }
       ]
     },
@@ -4861,6 +5053,74 @@
       ]
     },
     {
+      "name": "Queen's Gambit Declined: Chigorin Defense",
+      "variation": "Queen's Gambit Declined: Chigorin Defense, 3.Nc3 dxc4",
+      "eco": "D07",
+      "eco_url": "https://www.chess.com/openings/Queens-Gambit-Declined-Chigorin-Defense-3.Nc3-dxc4",
+      "colour": "black",
+      "moves": "1.d4 d5 2.c4 Nc6 3.Nc3 dxc4 4.e4 e5 5.Bxc4 exd4",
+      "games": 1,
+      "win": 1,
+      "draw": 0,
+      "loss": 0,
+      "score_pct": 100.0,
+      "example_games": [
+        {
+          "id": "188665056370",
+          "url": "https://www.chess.com/game/live/188665056370",
+          "result": "win",
+          "date": "2026-12-04T11:53:06+11:00"
+        }
+      ],
+      "explanation": "Black meets the Queen's Gambit with \u2026Nc6, putting pieces on the centre instead of reinforcing d5 with a pawn. It leads to an open, tactical fight rather than the usual solid QGD structures.",
+      "variations": [
+        {
+          "name": "Queen's Gambit Declined: Chigorin Defense, 3.Nc3 dxc4",
+          "eco": "D07",
+          "games": 1,
+          "win": 1,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.d4 d5 2.c4 Nc6 3.Nc3 dxc4 4.e4 e5 5.Bxc4 exd4"
+        }
+      ]
+    },
+    {
+      "name": "Queen's Pawn Opening: Blackmar Gambit",
+      "variation": "Queen's Pawn Opening: Blackmar Gambit, 2...dxe4",
+      "eco": "D00",
+      "eco_url": "https://www.chess.com/openings/Queens-Pawn-Opening-Blackmar-Gambit-2...dxe4",
+      "colour": "black",
+      "moves": "1.d4 d5 2.e4 dxe4 3.Bc4 Nf6 4.Bxf7+ Kxf7 5.f3 exf3",
+      "games": 1,
+      "win": 0,
+      "draw": 0,
+      "loss": 1,
+      "score_pct": 0.0,
+      "example_games": [
+        {
+          "id": "188753600330",
+          "url": "https://www.chess.com/game/live/188753600330",
+          "result": "loss",
+          "date": "2026-12-05T12:39:26+11:00"
+        }
+      ],
+      "explanation": "White offers a pawn (typically 1.d4 d5 2.e4) to open lines and get rapid development. If Black takes and holds the pawn, White has to prove the compensation with active pieces and threats against f7.",
+      "variations": [
+        {
+          "name": "Queen's Pawn Opening: Blackmar Gambit, 2...dxe4",
+          "eco": "D00",
+          "games": 1,
+          "win": 0,
+          "draw": 0,
+          "loss": 1,
+          "score_pct": 0.0,
+          "moves": "1.d4 d5 2.e4 dxe4 3.Bc4 Nf6 4.Bxf7+ Kxf7 5.f3 exf3"
+        }
+      ]
+    },
+    {
       "name": "Queen's Pawn Opening: Symmetrical Variation",
       "variation": null,
       "eco": "D02",
@@ -4895,6 +5155,40 @@
       ]
     },
     {
+      "name": "Ruy Lopez Opening",
+      "variation": null,
+      "eco": "C60",
+      "eco_url": "https://www.chess.com/openings/Ruy-Lopez-Opening",
+      "colour": "black",
+      "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 Qf6 4.Nc3 d6 5.Nd5 Be6",
+      "games": 1,
+      "win": 0,
+      "draw": 0,
+      "loss": 1,
+      "score_pct": 0.0,
+      "example_games": [
+        {
+          "id": "188856362548",
+          "url": "https://www.chess.com/game/live/188856362548",
+          "result": "loss",
+          "date": "2026-12-06T19:45:14+11:00"
+        }
+      ],
+      "explanation": "The Ruy Lopez (Spanish Game) is 1.e4 e5 2.Nf3 Nc6 3.Bb5, pinning the knight that defends e5. It is one of the oldest and richest openings in chess. White pressures e5; Black usually plays 3\u2026a6 (Morphy Defense) or 3\u2026Nf6 (Berlin).",
+      "variations": [
+        {
+          "name": "Ruy Lopez Opening",
+          "eco": "C60",
+          "games": 1,
+          "win": 0,
+          "draw": 0,
+          "loss": 1,
+          "score_pct": 0.0,
+          "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 Qf6 4.Nc3 d6 5.Nd5 Be6"
+        }
+      ]
+    },
+    {
       "name": "Ruy Lopez Opening: Morphy Defense, Caro-Norwegian Variation",
       "variation": null,
       "eco": "C70",
@@ -4925,6 +5219,40 @@
           "loss": 1,
           "score_pct": 0.0,
           "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 b5 5.Bb3 Na5"
+        }
+      ]
+    },
+    {
+      "name": "Ruy Lopez Opening: Morphy Defense, Columbus Variation",
+      "variation": "Ruy Lopez Opening: Morphy Defense, Columbus Variation, 4...Nf6 5.O O b5 6.Bb3",
+      "eco": "C78",
+      "eco_url": "https://www.chess.com/openings/Ruy-Lopez-Opening-Morphy-Defense-Columbus-Variation-4...Nf6-5.O-O-b5-6.Bb3",
+      "colour": "black",
+      "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6 4.O-O a6 5.Ba4 b5",
+      "games": 1,
+      "win": 1,
+      "draw": 0,
+      "loss": 0,
+      "score_pct": 100.0,
+      "example_games": [
+        {
+          "id": "188838918682",
+          "url": "https://www.chess.com/game/live/188838918682",
+          "result": "win",
+          "date": "2026-12-06T13:13:17+11:00"
+        }
+      ],
+      "explanation": "Black kicks the bishop with 3\u2026a6 in the Ruy Lopez. If White takes on c6 (Exchange Variation) Black gets the bishop pair and doubled c-pawns; if the bishop drops back to a4, the usual Spanish manoeuvring game begins.",
+      "variations": [
+        {
+          "name": "Ruy Lopez Opening: Morphy Defense, Columbus Variation, 4...Nf6 5.O O b5 6.Bb3",
+          "eco": "C78",
+          "games": 1,
+          "win": 1,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6 4.O-O a6 5.Ba4 b5"
         }
       ]
     },

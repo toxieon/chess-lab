@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-05T20:55:40+11:00",
+  "generated_melbourne": "2026-12-06T21:00:30+11:00",
   "player": "brandonneillthegreat",
   "count": 10,
   "recurring_count": 10,
@@ -9,7 +9,7 @@
       "theme": "mate-in-1",
       "title": "Missed mate in one",
       "description": "You had a mate in one and played something else. Before you move, scan every check \u2014 if they can't stop it, that's the game.",
-      "count": 46,
+      "count": 54,
       "recurring": true,
       "puzzle_ids": [
         "p-184699983008-63",
@@ -57,7 +57,15 @@
         "p-188405565118-44",
         "p-188405565118-46",
         "p-188405565118-48",
-        "p-188405565118-50"
+        "p-188405565118-50",
+        "p-188438371678-97",
+        "p-188438371678-99",
+        "p-188497699396-46",
+        "p-188497699396-48",
+        "p-188665056370-62",
+        "p-188665056370-68",
+        "p-188754349824-90",
+        "p-188839279434-33"
       ]
     },
     {
@@ -65,7 +73,7 @@
       "theme": "mate-in-2",
       "title": "Missed mate in two",
       "description": "You had a forced mate in two and let it go. Look for a check that leaves them only bad replies, then deliver the mate.",
-      "count": 26,
+      "count": 32,
       "recurring": true,
       "puzzle_ids": [
         "p-184699877176-88",
@@ -93,7 +101,13 @@
         "p-188271961776-78",
         "p-188271961776-80",
         "p-188271961776-82",
-        "p-188271961776-84"
+        "p-188271961776-84",
+        "p-188438371678-93",
+        "p-188438371678-95",
+        "p-188580393416-45",
+        "p-188754349824-78",
+        "p-188754349824-96",
+        "p-188856489768-46"
       ]
     },
     {
@@ -101,7 +115,7 @@
       "theme": "mate-in-3",
       "title": "Missed mate in three",
       "description": "You had a forced mate in three. When the king is boxed in, keep looking at checks until the mate is actually on the board.",
-      "count": 10,
+      "count": 12,
       "recurring": true,
       "puzzle_ids": [
         "p-184840260408-79",
@@ -113,7 +127,9 @@
         "p-186074032768-64",
         "p-187677857006-82",
         "p-187946119074-61",
-        "p-187958787258-57"
+        "p-187958787258-57",
+        "p-188497699396-50",
+        "p-188838807628-34"
       ]
     },
     {
@@ -121,7 +137,7 @@
       "theme": "mate-in-4",
       "title": "Missed mate in four",
       "description": "You had a forced mate in four and played something else. The line is short enough to calculate: check, check, and finish.",
-      "count": 11,
+      "count": 12,
       "recurring": true,
       "puzzle_ids": [
         "p-184880104876-85",
@@ -134,7 +150,8 @@
         "p-186083702784-56",
         "p-186083702784-66",
         "p-186887710508-57",
-        "p-187745267996-31"
+        "p-187745267996-31",
+        "p-188684576004-65"
       ]
     },
     {
@@ -166,7 +183,7 @@
       "theme": "f2/f7-weakness",
       "title": "f2/f7 left weak",
       "description": "The f-pawn in front of the king (f2 for White, f7 for Black) was the tactical weak spot \u2014 a capture there won material or led the attack. That pawn is often only guarded by the king. Always check captures on f2 and f7.",
-      "count": 6,
+      "count": 7,
       "recurring": true,
       "puzzle_ids": [
         "p-184830813132-31",
@@ -174,7 +191,8 @@
         "p-185358363030-22",
         "p-185893963010-52",
         "p-186017719176-59",
-        "p-187745383728-27"
+        "p-187745383728-27",
+        "p-188839193304-35"
       ]
     },
     {
@@ -182,7 +200,7 @@
       "theme": "fork",
       "title": "Forks",
       "description": "You missed a fork: one move attacked two valuable targets at once (often the king and a piece) and won one of them.",
-      "count": 24,
+      "count": 26,
       "recurring": true,
       "puzzle_ids": [
         "p-184884786508-57",
@@ -208,7 +226,9 @@
         "p-188264024984-35",
         "p-188264155748-44",
         "p-188272938852-28",
-        "p-188406318418-6"
+        "p-188406318418-6",
+        "p-188839015734-17",
+        "p-188839015734-19"
       ]
     },
     {
@@ -216,7 +236,7 @@
       "theme": "loose-piece",
       "title": "Loose / unprotected piece",
       "description": "A piece that wasn't the queen was left unguarded and could be taken, or you missed taking one of theirs. Do a quick 'unprotected pieces' scan before every move.",
-      "count": 126,
+      "count": 144,
       "recurring": true,
       "puzzle_ids": [
         "p-184699877176-42",
@@ -344,7 +364,25 @@
         "p-188271961776-54",
         "p-188272100768-27",
         "p-188272100768-35",
-        "p-188274693098-16"
+        "p-188274693098-16",
+        "p-188438371678-19",
+        "p-188438787450-14",
+        "p-188580393416-17",
+        "p-188580393416-25",
+        "p-188580487420-39",
+        "p-188580487420-57",
+        "p-188665056370-22",
+        "p-188686042418-40",
+        "p-188686042418-78",
+        "p-188748037186-43",
+        "p-188765652192-77",
+        "p-188838807628-50",
+        "p-188838918682-26",
+        "p-188839015734-21",
+        "p-188839015734-23",
+        "p-188839193304-5",
+        "p-188839193304-39",
+        "p-188839437038-79"
       ]
     },
     {
@@ -374,7 +412,7 @@
       "theme": "winning-tactic",
       "title": "Winning tactic",
       "description": "There was a short, unique tactic that wins material, but it didn't fall into a narrower box like a fork or a hanging queen. Look at every capture and every check.",
-      "count": 9,
+      "count": 12,
       "recurring": true,
       "puzzle_ids": [
         "p-184799356992-57",
@@ -385,7 +423,10 @@
         "p-186271900518-29",
         "p-187674306214-18",
         "p-187677761540-37",
-        "p-188413629428-35"
+        "p-188413629428-35",
+        "p-188684804920-42",
+        "p-188839105242-32",
+        "p-188839193304-25"
       ]
     }
   ]
