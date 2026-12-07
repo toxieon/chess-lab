@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-06T21:00:30+11:00",
+  "generated_melbourne": "2026-12-07T21:05:18+11:00",
   "player": "brandonneillthegreat",
   "count": 10,
   "recurring_count": 10,
@@ -9,7 +9,7 @@
       "theme": "mate-in-1",
       "title": "Missed mate in one",
       "description": "You had a mate in one and played something else. Before you move, scan every check \u2014 if they can't stop it, that's the game.",
-      "count": 54,
+      "count": 55,
       "recurring": true,
       "puzzle_ids": [
         "p-184699983008-63",
@@ -65,7 +65,8 @@
         "p-188665056370-62",
         "p-188665056370-68",
         "p-188754349824-90",
-        "p-188839279434-33"
+        "p-188839279434-33",
+        "p-188925287044-37"
       ]
     },
     {
@@ -159,7 +160,7 @@
       "theme": "hanging-queen",
       "title": "Queen left hanging",
       "description": "After the move you played, your queen could be taken and was not properly defended. Check whether she is safe before you let go of the piece.",
-      "count": 14,
+      "count": 15,
       "recurring": true,
       "puzzle_ids": [
         "p-184728914822-41",
@@ -175,7 +176,8 @@
         "p-188189374024-16",
         "p-188200560420-10",
         "p-188205101964-15",
-        "p-188404684734-27"
+        "p-188404684734-27",
+        "p-188930662390-17"
       ]
     },
     {
@@ -200,7 +202,7 @@
       "theme": "fork",
       "title": "Forks",
       "description": "You missed a fork: one move attacked two valuable targets at once (often the king and a piece) and won one of them.",
-      "count": 26,
+      "count": 27,
       "recurring": true,
       "puzzle_ids": [
         "p-184884786508-57",
@@ -228,7 +230,8 @@
         "p-188272938852-28",
         "p-188406318418-6",
         "p-188839015734-17",
-        "p-188839015734-19"
+        "p-188839015734-19",
+        "p-188925287044-73"
       ]
     },
     {
@@ -236,7 +239,7 @@
       "theme": "loose-piece",
       "title": "Loose / unprotected piece",
       "description": "A piece that wasn't the queen was left unguarded and could be taken, or you missed taking one of theirs. Do a quick 'unprotected pieces' scan before every move.",
-      "count": 144,
+      "count": 145,
       "recurring": true,
       "puzzle_ids": [
         "p-184699877176-42",
@@ -382,7 +385,8 @@
         "p-188839015734-23",
         "p-188839193304-5",
         "p-188839193304-39",
-        "p-188839437038-79"
+        "p-188839437038-79",
+        "p-188925287044-55"
       ]
     },
     {

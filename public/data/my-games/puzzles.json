@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-06T21:00:30+11:00",
+  "generated_melbourne": "2026-12-07T21:05:18+11:00",
   "player": "brandonneillthegreat",
   "engine": {
     "name": "Stockfish 17.1",
@@ -7,7 +7,7 @@
     "multipv": 2,
     "notes": "Puzzle solutions at depth 16. Mate puzzles are forced mates in 1\u20134 with a complete line to checkmate, unique at each of the player's moves (MultiPV 2). Non-mate puzzles stop when the material gain is on the board (max 5 plies), and each of his moves in the line is the only clearly-best move (gap \u2265 150cp). Evals and PVs are engine output only."
   },
-  "count": 325,
+  "count": 329,
   "puzzles": [
     {
       "id": "p-184699877176-42",
@@ -14337,6 +14337,182 @@
       "hint": "You have a forced mate in two. Look for a check they can't step out of.",
       "goal": "Mate in 2 on the back rank",
       "mate_in": 2,
+      "depth": 16
+    },
+    {
+      "id": "p-188925287044-37",
+      "source": {
+        "game_id": "188925287044",
+        "url": "https://www.chess.com/game/live/188925287044",
+        "move_number": 19,
+        "ply": 37,
+        "colour": "white",
+        "opponent": "MANI109677",
+        "date": "2026-12-07T14:12:33+11:00"
+      },
+      "fen": "2r2k1r/p2Q2pp/1p2p3/1bb1N2n/8/8/PPP1NPPP/2KR3R w - - 5 19",
+      "side_to_move": "white",
+      "played": {
+        "san": "Qxb5",
+        "uci": "d7b5"
+      },
+      "solution": {
+        "san": [
+          "Qf7#"
+        ],
+        "uci": [
+          "d7f7"
+        ]
+      },
+      "eval_before": {
+        "mate": 1
+      },
+      "eval_after": {
+        "cp": 920
+      },
+      "eval_best": {
+        "mate": 1
+      },
+      "loss_cp": 580,
+      "gap_cp": 0,
+      "theme": "mate-in-1",
+      "hint": "You have a mate in one. Look at every check before you move.",
+      "goal": "Mate in 1 on the back rank",
+      "mate_in": 1,
+      "depth": 16
+    },
+    {
+      "id": "p-188925287044-55",
+      "source": {
+        "game_id": "188925287044",
+        "url": "https://www.chess.com/game/live/188925287044",
+        "move_number": 28,
+        "ply": 55,
+        "colour": "white",
+        "opponent": "MANI109677",
+        "date": "2026-12-07T14:12:33+11:00"
+      },
+      "fen": "8/p5pp/1p2Nnk1/8/3b4/8/PPP3PP/2K2R2 w - - 2 28",
+      "side_to_move": "white",
+      "played": {
+        "san": "Nf4+",
+        "uci": "e6f4"
+      },
+      "solution": {
+        "san": [
+          "Nxd4"
+        ],
+        "uci": [
+          "e6d4"
+        ]
+      },
+      "eval_before": {
+        "cp": 697
+      },
+      "eval_after": {
+        "cp": 503
+      },
+      "eval_best": {
+        "cp": 697
+      },
+      "loss_cp": 194,
+      "gap_cp": 183,
+      "theme": "loose-piece",
+      "hint": "A piece is left unprotected. Look for a capture, or move the loose piece to safety.",
+      "goal": "Win a piece",
+      "mate_in": null,
+      "depth": 16
+    },
+    {
+      "id": "p-188925287044-73",
+      "source": {
+        "game_id": "188925287044",
+        "url": "https://www.chess.com/game/live/188925287044",
+        "move_number": 37,
+        "ply": 73,
+        "colour": "white",
+        "opponent": "MANI109677",
+        "date": "2026-12-07T14:12:33+11:00"
+      },
+      "fen": "8/6pp/4k3/pp1N4/4n3/8/PPP3PP/2K5 w - - 2 37",
+      "side_to_move": "white",
+      "played": {
+        "san": "Nc3",
+        "uci": "d5c3"
+      },
+      "solution": {
+        "san": [
+          "Nc7+",
+          "Ke5",
+          "Nxb5"
+        ],
+        "uci": [
+          "d5c7",
+          "e6e5",
+          "c7b5"
+        ]
+      },
+      "eval_before": {
+        "cp": 334
+      },
+      "eval_after": {
+        "cp": 0
+      },
+      "eval_best": {
+        "cp": 334
+      },
+      "loss_cp": 334,
+      "gap_cp": 217,
+      "theme": "fork",
+      "hint": "A fork is in the position: one move can hit two targets at once, and you can win one of them.",
+      "goal": "Win a pawn with a fork",
+      "mate_in": null,
+      "depth": 16
+    },
+    {
+      "id": "p-188930662390-17",
+      "source": {
+        "game_id": "188930662390",
+        "url": "https://www.chess.com/game/live/188930662390",
+        "move_number": 9,
+        "ply": 17,
+        "colour": "white",
+        "opponent": "Shubham_Jaipurkar",
+        "date": "2026-12-07T16:24:41+11:00"
+      },
+      "fen": "r1b1k2r/ppp1bppp/2n2n2/3q4/4N3/5N2/PP3PPP/R1BQKB1R w KQkq - 0 9",
+      "side_to_move": "white",
+      "played": {
+        "san": "Qxd5",
+        "uci": "d1d5"
+      },
+      "solution": {
+        "san": [
+          "Nxf6+",
+          "gxf6",
+          "Qxd5"
+        ],
+        "uci": [
+          "e4f6",
+          "g7f6",
+          "d1d5"
+        ]
+      },
+      "eval_before": {
+        "cp": 541
+      },
+      "eval_after": {
+        "cp": -189
+      },
+      "eval_best": {
+        "cp": 541
+      },
+      "loss_cp": 730,
+      "gap_cp": 721,
+      "theme": "hanging-queen",
+      "hint": "Your queen is about to be left hanging. Find the move that doesn't give her away.",
+      "goal": "Win the queen",
+      "mate_in": null,
       "depth": 16
     }
   ]
