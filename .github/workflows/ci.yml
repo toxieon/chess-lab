@@ -18,3 +18,18 @@ jobs:
       - run: npm test
       - run: npm run build
       - run: npm run check:dist
+
+  render-clip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: System deps
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg libcairo2
+      - name: Install render_clip
+        run: pip install -e "./tools/render_clip[dev]"
+      - name: pytest
+        working-directory: tools/render_clip
+        run: pytest -q
