@@ -81,13 +81,16 @@ class AssetCache:
         return self._font_sm
 
 
-def _layout_board(flip: bool) -> tuple[int, int, int]:
+def _layout_board(flip: bool, show_eval: bool = True) -> tuple[int, int, int]:
     usable_w = WIDTH - 2 * BOARD_MARGIN_X
     max_h = HEIGHT - TOP_SAFE - BOTTOM_SAFE
     board_outer = min(usable_w - BAR_WIDTH - BAR_GAP, max_h)
     board_outer = board_outer // 8 * 8
     sq = board_outer // 8
-    total_w = board_outer + BAR_GAP + BAR_WIDTH
+    if show_eval:
+        total_w = board_outer + BAR_GAP + BAR_WIDTH
+    else:
+        total_w = board_outer
     start_x = (WIDTH - total_w) // 2
     start_y = TOP_SAFE + (max_h - board_outer) // 2
     return start_x, start_y, sq
@@ -126,7 +129,7 @@ def _draw_board(
             x, y = _square_xy(
                 file, rank, start_x=start_x, start_y=start_y, sq=sq, flip=flip
             )
-            is_light = (file + rank) % 2 == 0
+            is_light = (file + rank) % 2 == 1  # a1 (file 0, rank 0) is dark
             fill = LIGHT_SQ if is_light else DARK_SQ
             draw.rectangle([x, y, x + sq - 1, y + sq - 1], fill=fill)
 
@@ -167,6 +170,8 @@ def _draw_eval_bar(
     sq: int,
     white_cp: int | None,
 ) -> None:
+    if white_cp is None:
+        return
     board_outer = sq * 8
     bar_x = start_x + board_outer + BAR_GAP
     bar_top = start_y
@@ -176,30 +181,22 @@ def _draw_eval_bar(
         radius=8,
         fill=(40, 44, 52),
     )
-    if white_cp is None:
-        return
 
+    # White's share grows from the bottom (White's side of the bar).
     t = max(-1.0, min(1.0, white_cp / 800.0))
-    mid = (bar_top + bar_bottom) // 2
-    half = (bar_bottom - bar_top) // 2
-    if t >= 0:
-        white_top = mid - int(half * t)
+    inner_top = bar_top + 4
+    inner_bottom = bar_bottom - 4
+    white_share = (t + 1.0) / 2.0
+    split = inner_bottom - int(round((inner_bottom - inner_top) * white_share))
+    split = max(inner_top, min(inner_bottom, split))
+    if split > inner_top:
         draw.rectangle(
-            [bar_x + 4, white_top, bar_x + BAR_WIDTH - 4, bar_bottom - 4],
-            fill=(245, 245, 245),
-        )
-        draw.rectangle(
-            [bar_x + 4, bar_top + 4, bar_x + BAR_WIDTH - 4, white_top],
+            [bar_x + 4, inner_top, bar_x + BAR_WIDTH - 4, split],
             fill=(30, 30, 30),
         )
-    else:
-        black_bottom = mid - int(half * t)
+    if inner_bottom > split:
         draw.rectangle(
-            [bar_x + 4, bar_top + 4, bar_x + BAR_WIDTH - 4, black_bottom],
-            fill=(30, 30, 30),
-        )
-        draw.rectangle(
-            [bar_x + 4, black_bottom, bar_x + BAR_WIDTH - 4, bar_bottom - 4],
+            [bar_x + 4, split, bar_x + BAR_WIDTH - 4, inner_bottom],
             fill=(245, 245, 245),
         )
 
@@ -285,10 +282,11 @@ def render_frame(
     hook_text: str | None,
     end_card: tuple[str, str] | None,
     cache: AssetCache,
+    show_eval: bool = True,
 ) -> Image.Image:
     base = Image.new("RGBA", (WIDTH, HEIGHT), (18, 20, 28, 255))
     draw = ImageDraw.Draw(base)
-    start_x, start_y, sq = _layout_board(flip)
+    start_x, start_y, sq = _layout_board(flip, show_eval=show_eval)
 
     _draw_board(
         draw,

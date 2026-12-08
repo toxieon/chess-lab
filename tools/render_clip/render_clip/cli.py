@@ -107,6 +107,7 @@ def _frame_generator(args: argparse.Namespace) -> Iterator[Image.Image]:
                         hook_text=hook,
                         end_card=None,
                         cache=cache,
+                        show_eval=ev.available,
                     )
                 elif kind == "ply":
                     assert ply is not None
@@ -121,6 +122,7 @@ def _frame_generator(args: argparse.Namespace) -> Iterator[Image.Image]:
                         hook_text=None,
                         end_card=None,
                         cache=cache,
+                        show_eval=ev.available,
                     )
                 elif kind == "end":
                     if states:
@@ -139,6 +141,7 @@ def _frame_generator(args: argparse.Namespace) -> Iterator[Image.Image]:
                         hook_text=None,
                         end_card=end_lines,
                         cache=cache,
+                        show_eval=ev.available,
                     )
 
     total = total_duration_seconds(num_plies, commentary_plies, has_hook=hook is not None)

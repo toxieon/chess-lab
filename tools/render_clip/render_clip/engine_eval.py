@@ -42,6 +42,7 @@ class EvalProvider:
                 "Stockfish not on PATH; eval bar omitted. "
                 "Install stockfish or pass --stockfish."
             )
+        self._cache: dict[str, int | None] = {}
 
     def close(self) -> None:
         if self._engine is not None:
@@ -61,18 +62,28 @@ class EvalProvider:
     def eval_white_cp(self, board: chess.Board) -> int | None:
         if self._engine is None:
             return None
+        key = board.board_fen() + (" w" if board.turn else " b")
+        if key in self._cache:
+            return self._cache[key]
+        cp = self._compute_white_cp(board)
+        self._cache[key] = cp
+        return cp
+
+    def _compute_white_cp(self, board: chess.Board) -> int | None:
         if board.is_checkmate():
             if board.turn == chess.WHITE:
                 return -30000
             return 30000
-        if (
-            board.is_stalemate()
-            or board.is_insufficient_material()
-            or board.can_claim_threefold_repetition()
-        ):
+        if board.is_stalemate() or board.is_insufficient_material():
             return 0
+        # Ply states are stored without a move stack, so check repetition safely.
         try:
-            info = self._engine.analyse(board, TIME_LIMIT, chess.engine.Info.WHITEPOV)
+            if board.can_claim_threefold_repetition():
+                return 0
+        except (IndexError, ValueError):
+            pass
+        try:
+            info = self._engine.analyse(board, TIME_LIMIT, info=chess.engine.INFO_SCORE)
         except chess.engine.EngineError:
             return None
         score = info.get("score")
