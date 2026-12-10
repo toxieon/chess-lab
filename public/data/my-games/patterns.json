@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-09T21:03:34+11:00",
+  "generated_melbourne": "2026-12-10T21:03:45+11:00",
   "player": "brandonneillthegreat",
   "count": 10,
   "recurring_count": 10,
@@ -9,7 +9,7 @@
       "theme": "mate-in-1",
       "title": "Missed mate in one",
       "description": "You had a mate in one and played something else. Before you move, scan every check \u2014 if they can't stop it, that's the game.",
-      "count": 58,
+      "count": 59,
       "recurring": true,
       "puzzle_ids": [
         "p-184699983008-63",
@@ -69,7 +69,8 @@
         "p-188925287044-37",
         "p-189098697122-77",
         "p-189098697122-79",
-        "p-189098697122-87"
+        "p-189098697122-87",
+        "p-189214558568-56"
       ]
     },
     {
@@ -167,7 +168,7 @@
       "theme": "hanging-queen",
       "title": "Queen left hanging",
       "description": "After the move you played, your queen could be taken and was not properly defended. Check whether she is safe before you let go of the piece.",
-      "count": 15,
+      "count": 19,
       "recurring": true,
       "puzzle_ids": [
         "p-184728914822-41",
@@ -184,7 +185,11 @@
         "p-188200560420-10",
         "p-188205101964-15",
         "p-188404684734-27",
-        "p-188930662390-17"
+        "p-188930662390-17",
+        "p-189214978980-57",
+        "p-189215266652-11",
+        "p-189215377542-30",
+        "p-189215673392-22"
       ]
     },
     {
@@ -192,7 +197,7 @@
       "theme": "f2/f7-weakness",
       "title": "f2/f7 left weak",
       "description": "The f-pawn in front of the king (f2 for White, f7 for Black) was the tactical weak spot \u2014 a capture there won material or led the attack. That pawn is often only guarded by the king. Always check captures on f2 and f7.",
-      "count": 9,
+      "count": 13,
       "recurring": true,
       "puzzle_ids": [
         "p-184830813132-31",
@@ -203,7 +208,11 @@
         "p-187745383728-27",
         "p-188839193304-35",
         "p-189119640568-71",
-        "p-189121835626-34"
+        "p-189121835626-34",
+        "p-189214502000-25",
+        "p-189214502000-29",
+        "p-189214684490-30",
+        "p-189215313154-29"
       ]
     },
     {
@@ -211,7 +220,7 @@
       "theme": "fork",
       "title": "Forks",
       "description": "You missed a fork: one move attacked two valuable targets at once (often the king and a piece) and won one of them.",
-      "count": 29,
+      "count": 31,
       "recurring": true,
       "puzzle_ids": [
         "p-184884786508-57",
@@ -242,7 +251,9 @@
         "p-188839015734-19",
         "p-188925287044-73",
         "p-189119640568-11",
-        "p-189121583320-25"
+        "p-189121583320-25",
+        "p-189214978980-15",
+        "p-189215805146-65"
       ]
     },
     {
@@ -250,7 +261,7 @@
       "theme": "loose-piece",
       "title": "Loose / unprotected piece",
       "description": "A piece that wasn't the queen was left unguarded and could be taken, or you missed taking one of theirs. Do a quick 'unprotected pieces' scan before every move.",
-      "count": 153,
+      "count": 159,
       "recurring": true,
       "puzzle_ids": [
         "p-184699877176-42",
@@ -405,7 +416,13 @@
         "p-189085460876-23",
         "p-189119763200-54",
         "p-189119873410-18",
-        "p-189119873410-30"
+        "p-189119873410-30",
+        "p-189214558568-46",
+        "p-189214558568-58",
+        "p-189215673392-12",
+        "p-189215673392-68",
+        "p-189215805146-9",
+        "p-189215805146-71"
       ]
     },
     {
