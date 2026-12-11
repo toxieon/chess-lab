@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-10T21:03:45+11:00",
+  "generated_melbourne": "2026-12-11T21:01:36+11:00",
   "player": "brandonneillthegreat",
   "count": 10,
   "recurring_count": 10,
@@ -220,7 +220,7 @@
       "theme": "fork",
       "title": "Forks",
       "description": "You missed a fork: one move attacked two valuable targets at once (often the king and a piece) and won one of them.",
-      "count": 31,
+      "count": 32,
       "recurring": true,
       "puzzle_ids": [
         "p-184884786508-57",
@@ -253,7 +253,8 @@
         "p-189119640568-11",
         "p-189121583320-25",
         "p-189214978980-15",
-        "p-189215805146-65"
+        "p-189215805146-65",
+        "p-189309558966-35"
       ]
     },
     {
@@ -261,7 +262,7 @@
       "theme": "loose-piece",
       "title": "Loose / unprotected piece",
       "description": "A piece that wasn't the queen was left unguarded and could be taken, or you missed taking one of theirs. Do a quick 'unprotected pieces' scan before every move.",
-      "count": 159,
+      "count": 161,
       "recurring": true,
       "puzzle_ids": [
         "p-184699877176-42",
@@ -422,7 +423,9 @@
         "p-189215673392-12",
         "p-189215673392-68",
         "p-189215805146-9",
-        "p-189215805146-71"
+        "p-189215805146-71",
+        "p-189297477954-24",
+        "p-189309558966-59"
       ]
     },
     {

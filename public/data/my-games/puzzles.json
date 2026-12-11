@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-10T21:03:45+11:00",
+  "generated_melbourne": "2026-12-11T21:01:36+11:00",
   "player": "brandonneillthegreat",
   "engine": {
     "name": "Stockfish 17.1",
@@ -7,7 +7,7 @@
     "multipv": 2,
     "notes": "Puzzle solutions at depth 16. Mate puzzles are forced mates in 1\u20134 with a complete line to checkmate, unique at each of the player's moves (MultiPV 2). Non-mate puzzles stop when the material gain is on the board (max 5 plies), and each of his moves in the line is the only clearly-best move (gap \u2265 150cp). Evals and PVs are engine output only."
   },
-  "count": 365,
+  "count": 368,
   "puzzles": [
     {
       "id": "p-184699877176-42",
@@ -16087,6 +16087,138 @@
       },
       "loss_cp": 677,
       "gap_cp": 287,
+      "theme": "loose-piece",
+      "hint": "A piece is left unprotected. Look for a capture, or move the loose piece to safety.",
+      "goal": "Win a piece",
+      "mate_in": null,
+      "depth": 16
+    },
+    {
+      "id": "p-189297477954-24",
+      "source": {
+        "game_id": "189297477954",
+        "url": "https://www.chess.com/game/live/189297477954",
+        "move_number": 12,
+        "ply": 24,
+        "colour": "black",
+        "opponent": "Hemal0415",
+        "date": "2026-12-11T16:42:13+11:00"
+      },
+      "fen": "2kr3r/pppb1pbp/3qp3/3p4/P2nnPPB/4RN1P/1PP1P3/1N1QKB1R b K - 1 12",
+      "side_to_move": "black",
+      "played": {
+        "san": "Nxf3+",
+        "uci": "d4f3"
+      },
+      "solution": {
+        "san": [
+          "Qxf4",
+          "Bf2"
+        ],
+        "uci": [
+          "d6f4",
+          "h4f2"
+        ]
+      },
+      "eval_before": {
+        "cp": 565
+      },
+      "eval_after": {
+        "cp": 401
+      },
+      "eval_best": {
+        "cp": 565
+      },
+      "loss_cp": 164,
+      "gap_cp": 157,
+      "theme": "loose-piece",
+      "hint": "A piece is left unprotected. Look for a capture, or move the loose piece to safety.",
+      "goal": "Win a pawn",
+      "mate_in": null,
+      "depth": 16
+    },
+    {
+      "id": "p-189309558966-35",
+      "source": {
+        "game_id": "189309558966",
+        "url": "https://www.chess.com/game/live/189309558966",
+        "move_number": 18,
+        "ply": 35,
+        "colour": "white",
+        "opponent": "blacknight200722",
+        "date": "2026-12-11T20:23:34+11:00"
+      },
+      "fen": "r3k1nr/5ppp/p1p1p3/8/3pqP2/4B2P/N1P2PP1/R2QK2R w KQkq - 0 18",
+      "side_to_move": "white",
+      "played": {
+        "san": "Qd3",
+        "uci": "d1d3"
+      },
+      "solution": {
+        "san": [
+          "Qxd4",
+          "Qxd4",
+          "Bxd4"
+        ],
+        "uci": [
+          "d1d4",
+          "e4d4",
+          "e3d4"
+        ]
+      },
+      "eval_before": {
+        "cp": 476
+      },
+      "eval_after": {
+        "cp": -31
+      },
+      "eval_best": {
+        "cp": 476
+      },
+      "loss_cp": 507,
+      "gap_cp": 497,
+      "theme": "fork",
+      "hint": "A fork is in the position: one move can hit two targets at once, and you can win one of them.",
+      "goal": "Win a pawn with a fork",
+      "mate_in": null,
+      "depth": 16
+    },
+    {
+      "id": "p-189309558966-59",
+      "source": {
+        "game_id": "189309558966",
+        "url": "https://www.chess.com/game/live/189309558966",
+        "move_number": 30,
+        "ply": 59,
+        "colour": "white",
+        "opponent": "blacknight200722",
+        "date": "2026-12-11T20:23:34+11:00"
+      },
+      "fen": "3r1r2/5p1k/pNp4p/4n3/8/3PR2P/5P2/2KR4 w - - 2 30",
+      "side_to_move": "white",
+      "played": {
+        "san": "d4",
+        "uci": "d3d4"
+      },
+      "solution": {
+        "san": [
+          "Rxe5"
+        ],
+        "uci": [
+          "e3e5"
+        ]
+      },
+      "eval_before": {
+        "cp": 430
+      },
+      "eval_after": {
+        "cp": -44
+      },
+      "eval_best": {
+        "cp": 430
+      },
+      "loss_cp": 474,
+      "gap_cp": 447,
       "theme": "loose-piece",
       "hint": "A piece is left unprotected. Look for a capture, or move the loose piece to safety.",
       "goal": "Win a piece",
