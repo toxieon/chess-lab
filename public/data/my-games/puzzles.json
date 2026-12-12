@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-11T21:01:36+11:00",
+  "generated_melbourne": "2026-12-12T21:04:21+11:00",
   "player": "brandonneillthegreat",
   "engine": {
     "name": "Stockfish 17.1",
@@ -7,7 +7,7 @@
     "multipv": 2,
     "notes": "Puzzle solutions at depth 16. Mate puzzles are forced mates in 1\u20134 with a complete line to checkmate, unique at each of the player's moves (MultiPV 2). Non-mate puzzles stop when the material gain is on the board (max 5 plies), and each of his moves in the line is the only clearly-best move (gap \u2265 150cp). Evals and PVs are engine output only."
   },
-  "count": 368,
+  "count": 373,
   "puzzles": [
     {
       "id": "p-184699877176-42",
@@ -16222,6 +16222,226 @@
       "theme": "loose-piece",
       "hint": "A piece is left unprotected. Look for a capture, or move the loose piece to safety.",
       "goal": "Win a piece",
+      "mate_in": null,
+      "depth": 16
+    },
+    {
+      "id": "p-189372991004-30",
+      "source": {
+        "game_id": "189372991004",
+        "url": "https://www.chess.com/game/live/189372991004",
+        "move_number": 15,
+        "ply": 30,
+        "colour": "black",
+        "opponent": "MieTekTekkk",
+        "date": "2026-12-12T09:02:11+11:00"
+      },
+      "fen": "2kr3r/p1pbqp2/2n1pnp1/1B1pN1b1/1p1P3P/2P1P3/PPQN1P2/2KR3R b - - 1 15",
+      "side_to_move": "black",
+      "played": {
+        "san": "Rxh4",
+        "uci": "h8h4"
+      },
+      "solution": {
+        "san": [
+          "Nxe5",
+          "Ba6+"
+        ],
+        "uci": [
+          "c6e5",
+          "b5a6"
+        ]
+      },
+      "eval_before": {
+        "cp": 186
+      },
+      "eval_after": {
+        "cp": -332
+      },
+      "eval_best": {
+        "cp": 186
+      },
+      "loss_cp": 518,
+      "gap_cp": 230,
+      "theme": "winning-tactic",
+      "hint": "There's a tactic that wins material. Look at every capture and every check.",
+      "goal": "Win a piece",
+      "mate_in": null,
+      "depth": 16
+    },
+    {
+      "id": "p-189390690160-59",
+      "source": {
+        "game_id": "189390690160",
+        "url": "https://www.chess.com/game/live/189390690160",
+        "move_number": 30,
+        "ply": 59,
+        "colour": "white",
+        "opponent": "najae27sj38",
+        "date": "2026-12-12T14:51:33+11:00"
+      },
+      "fen": "8/ppp4N/2n2Qp1/5b2/6k1/8/P1P2PPP/2K2B1R w - - 1 30",
+      "side_to_move": "white",
+      "played": {
+        "san": "Qg7",
+        "uci": "f6g7"
+      },
+      "solution": {
+        "san": [
+          "Qg5#"
+        ],
+        "uci": [
+          "f6g5"
+        ]
+      },
+      "eval_before": {
+        "mate": 1
+      },
+      "eval_after": {
+        "mate": 6
+      },
+      "eval_best": {
+        "mate": 1
+      },
+      "loss_cp": 0,
+      "gap_cp": 0,
+      "theme": "mate-in-1",
+      "hint": "You have a mate in one. Look at every check before you move.",
+      "goal": "Mate in 1",
+      "mate_in": 1,
+      "depth": 16
+    },
+    {
+      "id": "p-189395698672-48",
+      "source": {
+        "game_id": "189395698672",
+        "url": "https://www.chess.com/game/live/189395698672",
+        "move_number": 24,
+        "ply": 48,
+        "colour": "black",
+        "opponent": "CONTRAFAMOSOS",
+        "date": "2026-12-12T16:37:25+11:00"
+      },
+      "fen": "7r/ppq3kp/5pp1/2bQ4/8/6P1/PP3P1P/2R3K1 b - - 2 24",
+      "side_to_move": "black",
+      "played": {
+        "san": "Rd8",
+        "uci": "h8d8"
+      },
+      "solution": {
+        "san": [
+          "Bxf2+",
+          "Kxf2",
+          "Qxc1"
+        ],
+        "uci": [
+          "c5f2",
+          "g1f2",
+          "c7c1"
+        ]
+      },
+      "eval_before": {
+        "cp": 643
+      },
+      "eval_after": {
+        "cp": 0
+      },
+      "eval_best": {
+        "cp": 643
+      },
+      "loss_cp": 643,
+      "gap_cp": 173,
+      "theme": "f2/f7-weakness",
+      "hint": "The pawn in front of the king is the soft spot. Look at captures on f7 and f2 \u2014 especially checks.",
+      "goal": "Win the rook",
+      "mate_in": null,
+      "depth": 16
+    },
+    {
+      "id": "p-189395698672-50",
+      "source": {
+        "game_id": "189395698672",
+        "url": "https://www.chess.com/game/live/189395698672",
+        "move_number": 25,
+        "ply": 50,
+        "colour": "black",
+        "opponent": "CONTRAFAMOSOS",
+        "date": "2026-12-12T16:37:25+11:00"
+      },
+      "fen": "3r4/ppq3kp/5pp1/2Q5/8/6P1/PP3P1P/2R3K1 b - - 0 25",
+      "side_to_move": "black",
+      "played": {
+        "san": "Qxc5",
+        "uci": "c7c5"
+      },
+      "solution": {
+        "san": [
+          "Rd1+",
+          "Rxd1",
+          "Qxc5"
+        ],
+        "uci": [
+          "d8d1",
+          "c1d1",
+          "c7c5"
+        ]
+      },
+      "eval_before": {
+        "cp": 554
+      },
+      "eval_after": {
+        "cp": 0
+      },
+      "eval_best": {
+        "cp": 554
+      },
+      "loss_cp": 554,
+      "gap_cp": 557,
+      "theme": "hanging-queen",
+      "hint": "Your queen is about to be left hanging. Find the move that doesn't give her away.",
+      "goal": "Win the queen",
+      "mate_in": null,
+      "depth": 16
+    },
+    {
+      "id": "p-189396277086-28",
+      "source": {
+        "game_id": "189396277086",
+        "url": "https://www.chess.com/game/live/189396277086",
+        "move_number": 14,
+        "ply": 28,
+        "colour": "black",
+        "opponent": "Ostrobogulous11",
+        "date": "2026-12-12T16:49:28+11:00"
+      },
+      "fen": "2kr1bnr/pp4pp/2P2q2/4pN2/4P3/2N5/PP3PPP/R2QK2R b KQ - 0 14",
+      "side_to_move": "black",
+      "played": {
+        "san": "bxc6",
+        "uci": "b7c6"
+      },
+      "solution": {
+        "san": [
+          "Rxd1+"
+        ],
+        "uci": [
+          "d8d1"
+        ]
+      },
+      "eval_before": {
+        "cp": 311
+      },
+      "eval_after": {
+        "cp": -316
+      },
+      "eval_best": {
+        "cp": 311
+      },
+      "loss_cp": 627,
+      "gap_cp": 479,
+      "theme": "loose-piece",
+      "hint": "A piece is left unprotected. Look for a capture, or move the loose piece to safety.",
+      "goal": "Win the queen",
       "mate_in": null,
       "depth": 16
     }
