@@ -1,53 +1,7 @@
 {
-  "generated_melbourne": "2026-12-12T21:04:20+11:00",
+  "generated_melbourne": "2026-12-14T21:03:48+11:00",
   "player": "brandonneillthegreat",
   "as_white": [
-    {
-      "name": "R\u00e9ti Opening",
-      "variation": null,
-      "eco": "A04",
-      "eco_url": "https://www.chess.com/openings/Reti-Opening",
-      "colour": "white",
-      "moves": "1.Nf3 e5 2.Nxe5 Nc6 3.Nxc6 bxc6 4.d4 Nf6 5.Nc3 d5",
-      "games": 44,
-      "win": 19,
-      "draw": 0,
-      "loss": 25,
-      "score_pct": 43.2,
-      "example_games": [
-        {
-          "id": "189395385994",
-          "url": "https://www.chess.com/game/live/189395385994",
-          "result": "loss",
-          "date": "2026-12-12T16:30:53+11:00"
-        },
-        {
-          "id": "189390690160",
-          "url": "https://www.chess.com/game/live/189390690160",
-          "result": "win",
-          "date": "2026-12-12T14:51:33+11:00"
-        },
-        {
-          "id": "189121583320",
-          "url": "https://www.chess.com/game/live/189121583320",
-          "result": "loss",
-          "date": "2026-12-09T20:21:48+11:00"
-        }
-      ],
-      "explanation": "The R\u00e9ti Opening starts with 1.Nf3. White develops a knight first instead of pushing a centre pawn, keeps options open, and often follows with g3, Bg2 and castling \u2014 a King's Indian Attack setup \u2014 or transposes into a Queen's Pawn game with a later d4. The idea is to pressure the centre from the flank rather than occupy it immediately.",
-      "variations": [
-        {
-          "name": "R\u00e9ti Opening",
-          "eco": "A04",
-          "games": 44,
-          "win": 19,
-          "draw": 0,
-          "loss": 25,
-          "score_pct": 43.2,
-          "moves": "1.Nf3 e5 2.Nxe5 Nc6 3.Nxc6 bxc6 4.d4 Nf6 5.Nc3 d5"
-        }
-      ]
-    },
     {
       "name": "Queen's Pawn Opening: Zukertort Variation",
       "variation": "Queen's Pawn Opening: Zukertort Variation, 2...e6",
@@ -55,12 +9,18 @@
       "eco_url": "https://www.chess.com/openings/Queens-Pawn-Opening-Zukertort-Variation-2...e6",
       "colour": "white",
       "moves": "1.Nf3 e6 2.d4 d5 3.Nc3 c5 4.Bf4 Nc6 5.dxc5 Bxc5",
-      "games": 43,
+      "games": 44,
       "win": 21,
       "draw": 2,
-      "loss": 20,
-      "score_pct": 51.2,
+      "loss": 21,
+      "score_pct": 50.0,
       "example_games": [
+        {
+          "id": "189506699454",
+          "url": "https://www.chess.com/game/live/189506699454",
+          "result": "loss",
+          "date": "2026-12-13T21:15:23+11:00"
+        },
         {
           "id": "189396427902",
           "url": "https://www.chess.com/game/live/189396427902",
@@ -72,12 +32,6 @@
           "url": "https://www.chess.com/game/live/189215313154",
           "result": "loss",
           "date": "2026-12-10T20:40:14+11:00"
-        },
-        {
-          "id": "189215266652",
-          "url": "https://www.chess.com/game/live/189215266652",
-          "result": "loss",
-          "date": "2026-12-10T20:39:28+11:00"
         },
         {
           "id": "189214978980",
@@ -107,11 +61,11 @@
         {
           "name": "Queen's Pawn Opening: Zukertort Variation, 2...c6",
           "eco": "D02",
-          "games": 11,
+          "games": 12,
           "win": 6,
           "draw": 1,
-          "loss": 4,
-          "score_pct": 59.1,
+          "loss": 5,
+          "score_pct": 54.2,
           "moves": "1.Nf3 c6 2.d4 d5 3.Nc3 Bg4"
         },
         {
@@ -163,6 +117,52 @@
           "loss": 0,
           "score_pct": 100.0,
           "moves": "1.Nf3 d5 2.d4 e6 3.e3 c5 4.Qe2 Nc6 5.dxc5 Bxc5"
+        }
+      ]
+    },
+    {
+      "name": "R\u00e9ti Opening",
+      "variation": null,
+      "eco": "A04",
+      "eco_url": "https://www.chess.com/openings/Reti-Opening",
+      "colour": "white",
+      "moves": "1.Nf3 e5 2.Nxe5 Nc6 3.Nxc6 bxc6 4.d4 Nf6 5.Nc3 d5",
+      "games": 44,
+      "win": 19,
+      "draw": 0,
+      "loss": 25,
+      "score_pct": 43.2,
+      "example_games": [
+        {
+          "id": "189395385994",
+          "url": "https://www.chess.com/game/live/189395385994",
+          "result": "loss",
+          "date": "2026-12-12T16:30:53+11:00"
+        },
+        {
+          "id": "189390690160",
+          "url": "https://www.chess.com/game/live/189390690160",
+          "result": "win",
+          "date": "2026-12-12T14:51:33+11:00"
+        },
+        {
+          "id": "189121583320",
+          "url": "https://www.chess.com/game/live/189121583320",
+          "result": "loss",
+          "date": "2026-12-09T20:21:48+11:00"
+        }
+      ],
+      "explanation": "The R\u00e9ti Opening starts with 1.Nf3. White develops a knight first instead of pushing a centre pawn, keeps options open, and often follows with g3, Bg2 and castling \u2014 a King's Indian Attack setup \u2014 or transposes into a Queen's Pawn game with a later d4. The idea is to pressure the centre from the flank rather than occupy it immediately.",
+      "variations": [
+        {
+          "name": "R\u00e9ti Opening",
+          "eco": "A04",
+          "games": 44,
+          "win": 19,
+          "draw": 0,
+          "loss": 25,
+          "score_pct": 43.2,
+          "moves": "1.Nf3 e5 2.Nxe5 Nc6 3.Nxc6 bxc6 4.d4 Nf6 5.Nc3 d5"
         }
       ]
     },
@@ -3821,6 +3821,72 @@
       ]
     },
     {
+      "name": "Ponziani Opening: Jaenisch Counterattack",
+      "variation": null,
+      "eco": "C44",
+      "eco_url": "https://www.chess.com/openings/Ponziani-Opening-Jaenisch-Counterattack",
+      "colour": "black",
+      "moves": "1.e4 e5 2.Nf3 Nc6 3.c3 Nf6",
+      "games": 4,
+      "win": 2,
+      "draw": 0,
+      "loss": 2,
+      "score_pct": 50.0,
+      "example_games": [
+        {
+          "id": "189506420428",
+          "url": "https://www.chess.com/game/live/189506420428",
+          "result": "loss",
+          "date": "2026-12-13T21:11:15+11:00"
+        },
+        {
+          "id": "187898659050",
+          "url": "https://www.chess.com/game/live/187898659050",
+          "result": "loss",
+          "date": "2026-11-24T20:41:24+11:00"
+        },
+        {
+          "id": "187693781186",
+          "url": "https://www.chess.com/game/live/187693781186",
+          "result": "win",
+          "date": "2026-11-22T00:14:03+11:00"
+        }
+      ],
+      "explanation": "White plays 1.e4 e5 2.Nf3 Nc6 3.c3, preparing d4. The idea is a strong pawn centre, but c3 takes the best square from the queen's knight. Black can challenge it immediately with \u2026Nf6 or \u2026d5.",
+      "variations": [
+        {
+          "name": "Ponziani Opening: Jaenisch Counterattack",
+          "eco": "C44",
+          "games": 2,
+          "win": 1,
+          "draw": 0,
+          "loss": 1,
+          "score_pct": 50.0,
+          "moves": "1.c3 e5 2.e4 Nc6 3.Nf3 Nf6 4.Bd3 Bc5 5.O-O d6"
+        },
+        {
+          "name": "Ponziani Opening: Jaenisch Counterattack, 4.d4 exd4",
+          "eco": "C44",
+          "games": 1,
+          "win": 1,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.e4 e5 2.d4 Nc6 3.c3 exd4 4.Nf3 Nf6 5.Bc4 dxc3"
+        },
+        {
+          "name": "Ponziani Opening: Jaenisch Counterattack, 4.d4 exd4 5.e5 Nd5 6.cxd4",
+          "eco": "C44",
+          "games": 1,
+          "win": 0,
+          "draw": 0,
+          "loss": 1,
+          "score_pct": 0.0,
+          "moves": "1.e4 e5 2.Nf3 Nc6 3.c3 Nf6 4.d4 exd4 5.e5 Nd5"
+        }
+      ]
+    },
+    {
       "name": "R\u00e9ti Opening",
       "variation": null,
       "eco": "A04",
@@ -3919,6 +3985,72 @@
           "loss": 1,
           "score_pct": 0.0,
           "moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Nf6 5.Bg5 h6"
+        }
+      ]
+    },
+    {
+      "name": "Four Knights Game: Double Spanish Variation",
+      "variation": "Four Knights Game: Double Spanish Variation, 5.O O",
+      "eco": "C49",
+      "eco_url": "https://www.chess.com/openings/Four-Knights-Game-Double-Spanish-Variation-5.O-O",
+      "colour": "black",
+      "moves": "1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6 4.Bb5 Bb4",
+      "games": 3,
+      "win": 1,
+      "draw": 0,
+      "loss": 2,
+      "score_pct": 33.3,
+      "example_games": [
+        {
+          "id": "189506566872",
+          "url": "https://www.chess.com/game/live/189506566872",
+          "result": "loss",
+          "date": "2026-12-13T21:13:26+11:00"
+        },
+        {
+          "id": "188405565118",
+          "url": "https://www.chess.com/game/live/188405565118",
+          "result": "loss",
+          "date": "2026-12-01T08:20:47+11:00"
+        },
+        {
+          "id": "188120503800",
+          "url": "https://www.chess.com/game/live/188120503800",
+          "result": "win",
+          "date": "2026-11-27T18:39:44+11:00"
+        }
+      ],
+      "explanation": "Both sides develop both knights: 1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6. It is classical and symmetrical. White can head for a Spanish-style Bb5, a Scotch-style d4, or the quiet d3. Games often stay equal until someone breaks the symmetry.",
+      "variations": [
+        {
+          "name": "Four Knights Game: Double Spanish Variation, 5.O O",
+          "eco": "C49",
+          "games": 1,
+          "win": 1,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.e4 e5 2.Nc3 Nc6 3.Nf3 Nf6 4.Bb5 Bb4 5.O-O Bxc3"
+        },
+        {
+          "name": "Four Knights Game: Double Spanish Variation, 5.d3",
+          "eco": "C49",
+          "games": 1,
+          "win": 0,
+          "draw": 0,
+          "loss": 1,
+          "score_pct": 0.0,
+          "moves": "1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6 4.Bb5 Bb4 5.d3 Bxc3+"
+        },
+        {
+          "name": "Four Knights Game: Double Spanish Variation",
+          "eco": "C49",
+          "games": 1,
+          "win": 0,
+          "draw": 0,
+          "loss": 1,
+          "score_pct": 0.0,
+          "moves": "1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6 4.Bb5 Bb4 5.Bxc6 dxc6"
         }
       ]
     },
@@ -4067,72 +4199,6 @@
           "loss": 1,
           "score_pct": 0.0,
           "moves": "1.e4 e5 2.f4 Nc6 3.Nf3 exf4 4.d4 Nf6 5.Bxf4 Nxe4"
-        }
-      ]
-    },
-    {
-      "name": "Ponziani Opening: Jaenisch Counterattack",
-      "variation": "Ponziani Opening: Jaenisch Counterattack, 4.d4 exd4",
-      "eco": "C44",
-      "eco_url": "https://www.chess.com/openings/Ponziani-Opening-Jaenisch-Counterattack-4.d4-exd4",
-      "colour": "black",
-      "moves": "1.e4 e5 2.d4 Nc6 3.c3 exd4 4.Nf3 Nf6 5.Bc4 dxc3",
-      "games": 3,
-      "win": 2,
-      "draw": 0,
-      "loss": 1,
-      "score_pct": 66.7,
-      "example_games": [
-        {
-          "id": "187898659050",
-          "url": "https://www.chess.com/game/live/187898659050",
-          "result": "loss",
-          "date": "2026-11-24T20:41:24+11:00"
-        },
-        {
-          "id": "187693781186",
-          "url": "https://www.chess.com/game/live/187693781186",
-          "result": "win",
-          "date": "2026-11-22T00:14:03+11:00"
-        },
-        {
-          "id": "186384254362",
-          "url": "https://www.chess.com/game/live/186384254362",
-          "result": "win",
-          "date": "2026-11-02T19:12:10+11:00"
-        }
-      ],
-      "explanation": "White plays 1.e4 e5 2.Nf3 Nc6 3.c3, preparing d4. The idea is a strong pawn centre, but c3 takes the best square from the queen's knight. Black can challenge it immediately with \u2026Nf6 or \u2026d5.",
-      "variations": [
-        {
-          "name": "Ponziani Opening: Jaenisch Counterattack, 4.d4 exd4",
-          "eco": "C44",
-          "games": 1,
-          "win": 1,
-          "draw": 0,
-          "loss": 0,
-          "score_pct": 100.0,
-          "moves": "1.e4 e5 2.d4 Nc6 3.c3 exd4 4.Nf3 Nf6 5.Bc4 dxc3"
-        },
-        {
-          "name": "Ponziani Opening: Jaenisch Counterattack",
-          "eco": "C44",
-          "games": 1,
-          "win": 1,
-          "draw": 0,
-          "loss": 0,
-          "score_pct": 100.0,
-          "moves": "1.c3 e5 2.e4 Nc6 3.Nf3 Nf6 4.Bd3 Bc5 5.O-O d6"
-        },
-        {
-          "name": "Ponziani Opening: Jaenisch Counterattack, 4.d4 exd4 5.e5 Nd5 6.cxd4",
-          "eco": "C44",
-          "games": 1,
-          "win": 0,
-          "draw": 0,
-          "loss": 1,
-          "score_pct": 0.0,
-          "moves": "1.e4 e5 2.Nf3 Nc6 3.c3 Nf6 4.d4 exd4 5.e5 Nd5"
         }
       ]
     },
@@ -4295,56 +4361,6 @@
           "loss": 1,
           "score_pct": 50.0,
           "moves": "1.f4 e5 2.Nf3 exf4 3.e3 Nc6 4.exf4 Qf6 5.d4 Nxd4"
-        }
-      ]
-    },
-    {
-      "name": "Four Knights Game: Double Spanish Variation",
-      "variation": "Four Knights Game: Double Spanish Variation, 5.O O",
-      "eco": "C49",
-      "eco_url": "https://www.chess.com/openings/Four-Knights-Game-Double-Spanish-Variation-5.O-O",
-      "colour": "black",
-      "moves": "1.e4 e5 2.Nc3 Nc6 3.Nf3 Nf6 4.Bb5 Bb4 5.O-O Bxc3",
-      "games": 2,
-      "win": 1,
-      "draw": 0,
-      "loss": 1,
-      "score_pct": 50.0,
-      "example_games": [
-        {
-          "id": "188405565118",
-          "url": "https://www.chess.com/game/live/188405565118",
-          "result": "loss",
-          "date": "2026-12-01T08:20:47+11:00"
-        },
-        {
-          "id": "188120503800",
-          "url": "https://www.chess.com/game/live/188120503800",
-          "result": "win",
-          "date": "2026-11-27T18:39:44+11:00"
-        }
-      ],
-      "explanation": "Both sides develop both knights: 1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6. It is classical and symmetrical. White can head for a Spanish-style Bb5, a Scotch-style d4, or the quiet d3. Games often stay equal until someone breaks the symmetry.",
-      "variations": [
-        {
-          "name": "Four Knights Game: Double Spanish Variation, 5.O O",
-          "eco": "C49",
-          "games": 1,
-          "win": 1,
-          "draw": 0,
-          "loss": 0,
-          "score_pct": 100.0,
-          "moves": "1.e4 e5 2.Nc3 Nc6 3.Nf3 Nf6 4.Bb5 Bb4 5.O-O Bxc3"
-        },
-        {
-          "name": "Four Knights Game: Double Spanish Variation, 5.d3",
-          "eco": "C49",
-          "games": 1,
-          "win": 0,
-          "draw": 0,
-          "loss": 1,
-          "score_pct": 0.0,
-          "moves": "1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6 4.Bb5 Bb4 5.d3 Bxc3+"
         }
       ]
     },
