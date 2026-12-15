@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-14T21:03:48+11:00",
+  "generated_melbourne": "2026-12-15T21:00:57+11:00",
   "player": "brandonneillthegreat",
   "as_white": [
     {
@@ -505,6 +505,84 @@
       ]
     },
     {
+      "name": "Queen's Pawn Opening: Tartakower Variation",
+      "variation": null,
+      "eco": "A41",
+      "eco_url": "https://www.chess.com/openings/Queens-Pawn-Opening-Tartakower-Variation",
+      "colour": "white",
+      "moves": "1.Nf3 d6 2.d4 e5 3.dxe5 dxe5 4.Nxe5",
+      "games": 8,
+      "win": 5,
+      "draw": 1,
+      "loss": 2,
+      "score_pct": 68.8,
+      "example_games": [
+        {
+          "id": "189694298352",
+          "url": "https://www.chess.com/game/live/189694298352",
+          "result": "win",
+          "date": "2026-12-15T18:29:15+11:00"
+        },
+        {
+          "id": "189119640568",
+          "url": "https://www.chess.com/game/live/189119640568",
+          "result": "win",
+          "date": "2026-12-09T19:47:44+11:00"
+        },
+        {
+          "id": "188413629428",
+          "url": "https://www.chess.com/game/live/188413629428",
+          "result": "win",
+          "date": "2026-12-01T11:01:58+11:00"
+        },
+        {
+          "id": "187677761540",
+          "url": "https://www.chess.com/game/live/187677761540",
+          "result": "loss",
+          "date": "2026-11-21T19:02:46+11:00"
+        },
+        {
+          "id": "184884840962",
+          "url": "https://www.chess.com/game/live/184884840962",
+          "result": "draw",
+          "date": "2026-10-06T14:45:53+11:00"
+        }
+      ],
+      "explanation": "A queen's pawn system associated with \u2026d6 / a restrained centre for Black. White takes space with d4 and develops pieces behind the pawn centre; Black looks to strike later with \u2026e5 or \u2026c5.",
+      "variations": [
+        {
+          "name": "Queen's Pawn Opening: Tartakower Variation",
+          "eco": "A41",
+          "games": 6,
+          "win": 3,
+          "draw": 1,
+          "loss": 2,
+          "score_pct": 58.3,
+          "moves": "1.Nf3 d6 2.d4 e5 3.dxe5 dxe5 4.Nxe5 f6 5.Qxd8+ Kxd8"
+        },
+        {
+          "name": "Queen's Pawn Opening: Tartakower Variation, 2...Nd7",
+          "eco": "A41",
+          "games": 1,
+          "win": 1,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.Nf3 d6 2.d4 Nd7 3.Qd3 Ngf6 4.Qf5 g6 5.Qg5 Bg7"
+        },
+        {
+          "name": "Queen's Pawn Opening: Tartakower Variation, 2...f5 3.Nc3",
+          "eco": "A41",
+          "games": 1,
+          "win": 1,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.Nf3 f5 2.d4 d6 3.Nc3 e5 4.dxe5 dxe5 5.Nxe5 Qxd1+"
+        }
+      ]
+    },
+    {
       "name": "Indian Game: Knights Variation",
       "variation": "Indian Game: Knights Variation, 2...e6 3.Nc3 d5",
       "eco": "A46",
@@ -625,74 +703,6 @@
           "loss": 0,
           "score_pct": 100.0,
           "moves": "1.Nf3 Nc6 2.d4 d6 3.Nc3 Nf6 4.Qd3 g6 5.Bg5 Bf5"
-        }
-      ]
-    },
-    {
-      "name": "Queen's Pawn Opening: Tartakower Variation",
-      "variation": null,
-      "eco": "A41",
-      "eco_url": "https://www.chess.com/openings/Queens-Pawn-Opening-Tartakower-Variation",
-      "colour": "white",
-      "moves": "1.Nf3 d6 2.d4 e5 3.dxe5 dxe5 4.Nxe5 f6 5.Qxd8+ Kxd8",
-      "games": 7,
-      "win": 4,
-      "draw": 1,
-      "loss": 2,
-      "score_pct": 64.3,
-      "example_games": [
-        {
-          "id": "189119640568",
-          "url": "https://www.chess.com/game/live/189119640568",
-          "result": "win",
-          "date": "2026-12-09T19:47:44+11:00"
-        },
-        {
-          "id": "188413629428",
-          "url": "https://www.chess.com/game/live/188413629428",
-          "result": "win",
-          "date": "2026-12-01T11:01:58+11:00"
-        },
-        {
-          "id": "188182943258",
-          "url": "https://www.chess.com/game/live/188182943258",
-          "result": "win",
-          "date": "2026-11-28T12:18:55+11:00"
-        },
-        {
-          "id": "187677761540",
-          "url": "https://www.chess.com/game/live/187677761540",
-          "result": "loss",
-          "date": "2026-11-21T19:02:46+11:00"
-        },
-        {
-          "id": "184884840962",
-          "url": "https://www.chess.com/game/live/184884840962",
-          "result": "draw",
-          "date": "2026-10-06T14:45:53+11:00"
-        }
-      ],
-      "explanation": "A queen's pawn system associated with \u2026d6 / a restrained centre for Black. White takes space with d4 and develops pieces behind the pawn centre; Black looks to strike later with \u2026e5 or \u2026c5.",
-      "variations": [
-        {
-          "name": "Queen's Pawn Opening: Tartakower Variation",
-          "eco": "A41",
-          "games": 6,
-          "win": 3,
-          "draw": 1,
-          "loss": 2,
-          "score_pct": 58.3,
-          "moves": "1.Nf3 d6 2.d4 e5 3.dxe5 dxe5 4.Nxe5 f6 5.Qxd8+ Kxd8"
-        },
-        {
-          "name": "Queen's Pawn Opening: Tartakower Variation, 2...Nd7",
-          "eco": "A41",
-          "games": 1,
-          "win": 1,
-          "draw": 0,
-          "loss": 0,
-          "score_pct": 100.0,
-          "moves": "1.Nf3 d6 2.d4 Nd7 3.Qd3 Ngf6 4.Qf5 g6 5.Qg5 Bg7"
         }
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-14T21:03:48+11:00",
+  "generated_melbourne": "2026-12-15T21:00:58+11:00",
   "player": "brandonneillthegreat",
   "count": 10,
   "recurring_count": 10,
@@ -79,7 +79,7 @@
       "theme": "mate-in-2",
       "title": "Missed mate in two",
       "description": "You had a forced mate in two and let it go. Look for a check that leaves them only bad replies, then deliver the mate.",
-      "count": 34,
+      "count": 35,
       "recurring": true,
       "puzzle_ids": [
         "p-184699877176-88",
@@ -115,7 +115,8 @@
         "p-188754349824-96",
         "p-188856489768-46",
         "p-189098697122-75",
-        "p-189098697122-81"
+        "p-189098697122-81",
+        "p-189694298352-45"
       ]
     },
     {

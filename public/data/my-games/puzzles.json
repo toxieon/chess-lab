@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-14T21:03:48+11:00",
+  "generated_melbourne": "2026-12-15T21:00:58+11:00",
   "player": "brandonneillthegreat",
   "engine": {
     "name": "Stockfish 17.1",
@@ -7,7 +7,7 @@
     "multipv": 2,
     "notes": "Puzzle solutions at depth 16. Mate puzzles are forced mates in 1\u20134 with a complete line to checkmate, unique at each of the player's moves (MultiPV 2). Non-mate puzzles stop when the material gain is on the board (max 5 plies), and each of his moves in the line is the only clearly-best move (gap \u2265 150cp). Evals and PVs are engine output only."
   },
-  "count": 374,
+  "count": 375,
   "puzzles": [
     {
       "id": "p-184699877176-42",
@@ -16487,6 +16487,52 @@
       "hint": "A piece is left unprotected. Look for a capture, or move the loose piece to safety.",
       "goal": "Win a pawn",
       "mate_in": null,
+      "depth": 16
+    },
+    {
+      "id": "p-189694298352-45",
+      "source": {
+        "game_id": "189694298352",
+        "url": "https://www.chess.com/game/live/189694298352",
+        "move_number": 23,
+        "ply": 45,
+        "colour": "white",
+        "opponent": "moichoivuiqua",
+        "date": "2026-12-15T18:29:15+11:00"
+      },
+      "fen": "2rk3r/p6R/7n/1Bb5/8/2P5/PPK3PP/5R2 w - - 1 23",
+      "side_to_move": "white",
+      "played": {
+        "san": "Rxh8+",
+        "uci": "h7h8"
+      },
+      "solution": {
+        "san": [
+          "Rd1+",
+          "Bd6",
+          "Rxd6#"
+        ],
+        "uci": [
+          "f1d1",
+          "c5d6",
+          "d1d6"
+        ]
+      },
+      "eval_before": {
+        "mate": 2
+      },
+      "eval_after": {
+        "cp": 814
+      },
+      "eval_best": {
+        "mate": 2
+      },
+      "loss_cp": 686,
+      "gap_cp": 0,
+      "theme": "mate-in-2",
+      "hint": "You have a forced mate in two. Look for a check they can't step out of.",
+      "goal": "Mate in 2 on the back rank",
+      "mate_in": 2,
       "depth": 16
     }
   ]
