@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-15T21:00:58+11:00",
+  "generated_melbourne": "2026-12-17T21:01:31+11:00",
   "player": "brandonneillthegreat",
   "count": 10,
   "recurring_count": 10,
@@ -9,7 +9,7 @@
       "theme": "mate-in-1",
       "title": "Missed mate in one",
       "description": "You had a mate in one and played something else. Before you move, scan every check \u2014 if they can't stop it, that's the game.",
-      "count": 60,
+      "count": 62,
       "recurring": true,
       "puzzle_ids": [
         "p-184699983008-63",
@@ -71,7 +71,9 @@
         "p-189098697122-79",
         "p-189098697122-87",
         "p-189214558568-56",
-        "p-189390690160-59"
+        "p-189390690160-59",
+        "p-189895894070-41",
+        "p-189909899890-86"
       ]
     },
     {
@@ -79,7 +81,7 @@
       "theme": "mate-in-2",
       "title": "Missed mate in two",
       "description": "You had a forced mate in two and let it go. Look for a check that leaves them only bad replies, then deliver the mate.",
-      "count": 35,
+      "count": 39,
       "recurring": true,
       "puzzle_ids": [
         "p-184699877176-88",
@@ -116,7 +118,11 @@
         "p-188856489768-46",
         "p-189098697122-75",
         "p-189098697122-81",
-        "p-189694298352-45"
+        "p-189694298352-45",
+        "p-189895521826-57",
+        "p-189895521826-69",
+        "p-189895894070-37",
+        "p-189909899890-82"
       ]
     },
     {
@@ -170,7 +176,7 @@
       "theme": "hanging-queen",
       "title": "Queen left hanging",
       "description": "After the move you played, your queen could be taken and was not properly defended. Check whether she is safe before you let go of the piece.",
-      "count": 20,
+      "count": 22,
       "recurring": true,
       "puzzle_ids": [
         "p-184728914822-41",
@@ -192,7 +198,9 @@
         "p-189215266652-11",
         "p-189215377542-30",
         "p-189215673392-22",
-        "p-189395698672-50"
+        "p-189395698672-50",
+        "p-189895442280-24",
+        "p-189909899890-46"
       ]
     },
     {
@@ -224,7 +232,7 @@
       "theme": "fork",
       "title": "Forks",
       "description": "You missed a fork: one move attacked two valuable targets at once (often the king and a piece) and won one of them.",
-      "count": 32,
+      "count": 35,
       "recurring": true,
       "puzzle_ids": [
         "p-184884786508-57",
@@ -258,7 +266,10 @@
         "p-189121583320-25",
         "p-189214978980-15",
         "p-189215805146-65",
-        "p-189309558966-35"
+        "p-189309558966-35",
+        "p-189895651636-59",
+        "p-189906608406-49",
+        "p-189909899890-42"
       ]
     },
     {
@@ -266,7 +277,7 @@
       "theme": "loose-piece",
       "title": "Loose / unprotected piece",
       "description": "A piece that wasn't the queen was left unguarded and could be taken, or you missed taking one of theirs. Do a quick 'unprotected pieces' scan before every move.",
-      "count": 163,
+      "count": 169,
       "recurring": true,
       "puzzle_ids": [
         "p-184699877176-42",
@@ -431,7 +442,13 @@
         "p-189297477954-24",
         "p-189309558966-59",
         "p-189396277086-28",
-        "p-189506566872-46"
+        "p-189506566872-46",
+        "p-189896582600-22",
+        "p-189896582600-24",
+        "p-189906464134-47",
+        "p-189909680196-40",
+        "p-189909899890-22",
+        "p-189910489848-63"
       ]
     },
     {
@@ -461,7 +478,7 @@
       "theme": "winning-tactic",
       "title": "Winning tactic",
       "description": "There was a short, unique tactic that wins material, but it didn't fall into a narrower box like a fork or a hanging queen. Look at every capture and every check.",
-      "count": 13,
+      "count": 14,
       "recurring": true,
       "puzzle_ids": [
         "p-184799356992-57",
@@ -476,7 +493,8 @@
         "p-188684804920-42",
         "p-188839105242-32",
         "p-188839193304-25",
-        "p-189372991004-30"
+        "p-189372991004-30",
+        "p-189910489848-15"
       ]
     }
   ]
