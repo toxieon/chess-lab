@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-17T21:01:31+11:00",
+  "generated_melbourne": "2026-12-18T20:59:02+11:00",
   "player": "brandonneillthegreat",
   "as_white": [
     {
@@ -5563,6 +5563,40 @@
           "loss": 1,
           "score_pct": 0.0,
           "moves": "1.e4 e5 2.f4 exf4 3.Nf3 d6 4.Bc4 Nc6 5.Nc3 Qf6"
+        }
+      ]
+    },
+    {
+      "name": "King's Indian Attack",
+      "variation": "King's Indian Attack: 3.Bg2 e5 4.d3 Nf6 5.O O",
+      "eco": "A07",
+      "eco_url": "https://www.chess.com/openings/Kings-Indian-Attack...3.Bg2-e5-4.d3-Nf6-5.O-O",
+      "colour": "black",
+      "moves": "1.d3 e5 2.Nf3 Nc6 3.g3 Nf6 4.Bg2 d5 5.O-O e4",
+      "games": 1,
+      "win": 1,
+      "draw": 0,
+      "loss": 0,
+      "score_pct": 100.0,
+      "example_games": [
+        {
+          "id": "189913837356",
+          "url": "https://www.chess.com/game/live/189913837356",
+          "result": "win",
+          "date": "2026-12-17T21:12:32+11:00"
+        }
+      ],
+      "explanation": "The King's Indian Attack (ECO A07) is the name Chess.com gives this opening. It showed up in your games after 1.d3 e5 2.Nf3 Nc6 3.g3 Nf6 4.Bg2 d5 5.O-O e4. Develop your pieces, castle early, and watch the f2 and f7 pawns \u2014 those are the usual soft spots in this kind of position.",
+      "variations": [
+        {
+          "name": "King's Indian Attack: 3.Bg2 e5 4.d3 Nf6 5.O O",
+          "eco": "A07",
+          "games": 1,
+          "win": 1,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.d3 e5 2.Nf3 Nc6 3.g3 Nf6 4.Bg2 d5 5.O-O e4"
         }
       ]
     },
