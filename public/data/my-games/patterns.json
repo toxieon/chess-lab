@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-18T20:59:03+11:00",
+  "generated_melbourne": "2026-12-19T21:03:13+11:00",
   "player": "brandonneillthegreat",
   "count": 10,
   "recurring_count": 10,
@@ -9,7 +9,7 @@
       "theme": "mate-in-1",
       "title": "Missed mate in one",
       "description": "You had a mate in one and played something else. Before you move, scan every check \u2014 if they can't stop it, that's the game.",
-      "count": 62,
+      "count": 64,
       "recurring": true,
       "puzzle_ids": [
         "p-184699983008-63",
@@ -73,7 +73,9 @@
         "p-189214558568-56",
         "p-189390690160-59",
         "p-189895894070-41",
-        "p-189909899890-86"
+        "p-189909899890-86",
+        "p-190109519848-67",
+        "p-190109519848-69"
       ]
     },
     {
@@ -81,7 +83,7 @@
       "theme": "mate-in-2",
       "title": "Missed mate in two",
       "description": "You had a forced mate in two and let it go. Look for a check that leaves them only bad replies, then deliver the mate.",
-      "count": 39,
+      "count": 41,
       "recurring": true,
       "puzzle_ids": [
         "p-184699877176-88",
@@ -122,7 +124,9 @@
         "p-189895521826-57",
         "p-189895521826-69",
         "p-189895894070-37",
-        "p-189909899890-82"
+        "p-189909899890-82",
+        "p-190109519848-47",
+        "p-190109519848-65"
       ]
     },
     {
@@ -130,7 +134,7 @@
       "theme": "mate-in-3",
       "title": "Missed mate in three",
       "description": "You had a forced mate in three. When the king is boxed in, keep looking at checks until the mate is actually on the board.",
-      "count": 14,
+      "count": 15,
       "recurring": true,
       "puzzle_ids": [
         "p-184840260408-79",
@@ -146,7 +150,8 @@
         "p-188497699396-50",
         "p-188838807628-34",
         "p-189098697122-93",
-        "p-189098697122-97"
+        "p-189098697122-97",
+        "p-190109519848-59"
       ]
     },
     {
@@ -208,7 +213,7 @@
       "theme": "f2/f7-weakness",
       "title": "f2/f7 left weak",
       "description": "The f-pawn in front of the king (f2 for White, f7 for Black) was the tactical weak spot \u2014 a capture there won material or led the attack. That pawn is often only guarded by the king. Always check captures on f2 and f7.",
-      "count": 14,
+      "count": 15,
       "recurring": true,
       "puzzle_ids": [
         "p-184830813132-31",
@@ -224,7 +229,8 @@
         "p-189214502000-29",
         "p-189214684490-30",
         "p-189215313154-29",
-        "p-189395698672-48"
+        "p-189395698672-48",
+        "p-190102371966-25"
       ]
     },
     {

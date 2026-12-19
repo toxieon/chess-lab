@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-18T20:59:02+11:00",
+  "generated_melbourne": "2026-12-19T21:03:12+11:00",
   "player": "brandonneillthegreat",
   "as_white": [
     {
@@ -9,29 +9,29 @@
       "eco_url": "https://www.chess.com/openings/Queens-Pawn-Opening-Zukertort-Variation-2...e6",
       "colour": "white",
       "moves": "1.Nf3 e6 2.d4 d5 3.Nc3 c5 4.Bf4 Nc6 5.dxc5 Bxc5",
-      "games": 48,
-      "win": 22,
+      "games": 50,
+      "win": 24,
       "draw": 3,
       "loss": 23,
-      "score_pct": 49.0,
+      "score_pct": 51.0,
       "example_games": [
+        {
+          "id": "190109519848",
+          "url": "https://www.chess.com/game/live/190109519848",
+          "result": "win",
+          "date": "2026-12-19T18:16:57+11:00"
+        },
+        {
+          "id": "190102371966",
+          "url": "https://www.chess.com/game/live/190102371966",
+          "result": "win",
+          "date": "2026-12-19T15:58:45+11:00"
+        },
         {
           "id": "189910766548",
           "url": "https://www.chess.com/game/live/189910766548",
           "result": "loss",
           "date": "2026-12-17T20:27:39+11:00"
-        },
-        {
-          "id": "189910489848",
-          "url": "https://www.chess.com/game/live/189910489848",
-          "result": "loss",
-          "date": "2026-12-17T20:23:30+11:00"
-        },
-        {
-          "id": "189906608406",
-          "url": "https://www.chess.com/game/live/189906608406",
-          "result": "win",
-          "date": "2026-12-17T19:22:49+11:00"
         },
         {
           "id": "189895651636",
@@ -65,12 +65,12 @@
         {
           "name": "Queen's Pawn Opening: Zukertort Variation",
           "eco": "D02",
-          "games": 7,
-          "win": 3,
+          "games": 9,
+          "win": 5,
           "draw": 0,
           "loss": 4,
-          "score_pct": 42.9,
-          "moves": "1.Nf3 d5 2.d4 f6 3.Nc3"
+          "score_pct": 55.6,
+          "moves": "1.d4 d5 2.Nf3 e5 3.dxe5 Bg4 4.h3 Bxf3 5.exf3 Nc6"
         },
         {
           "name": "Queen's Pawn Opening: Zukertort Variation, 2...e6 3.Bf4 Nf6",
@@ -167,12 +167,18 @@
       "eco_url": "https://www.chess.com/openings/Queens-Pawn-Opening-Zukertort-Chigorin-Variation",
       "colour": "white",
       "moves": "1.Nf3 d5 2.d4 Nc6 3.Nc3",
-      "games": 29,
-      "win": 18,
+      "games": 30,
+      "win": 19,
       "draw": 2,
       "loss": 9,
-      "score_pct": 65.5,
+      "score_pct": 66.7,
       "example_games": [
+        {
+          "id": "190103469286",
+          "url": "https://www.chess.com/game/live/190103469286",
+          "result": "win",
+          "date": "2026-12-19T16:20:44+11:00"
+        },
         {
           "id": "189910087452",
           "url": "https://www.chess.com/game/live/189910087452",
@@ -184,12 +190,6 @@
           "url": "https://www.chess.com/game/live/189394931626",
           "result": "loss",
           "date": "2026-12-12T16:21:22+11:00"
-        },
-        {
-          "id": "189309558966",
-          "url": "https://www.chess.com/game/live/189309558966",
-          "result": "win",
-          "date": "2026-12-11T20:23:34+11:00"
         }
       ],
       "explanation": "This is the Zukertort (1.d4 d5 2.Nf3) meeting the Chigorin idea \u2026Nc6. Black puts pressure on d4 with the knight instead of supporting the centre with \u2026c6 or \u2026e6. The position gets piece-oriented and can turn tactical if the d-pawn is challenged.",
@@ -197,11 +197,11 @@
         {
           "name": "Queen's Pawn Opening: Zukertort-Chigorin Variation",
           "eco": "D02",
-          "games": 27,
-          "win": 18,
+          "games": 28,
+          "win": 19,
           "draw": 1,
           "loss": 8,
-          "score_pct": 68.5,
+          "score_pct": 69.6,
           "moves": "1.Nf3 d5 2.d4 Nc6 3.Nc3"
         },
         {
@@ -2537,12 +2537,18 @@
       "eco_url": "https://www.chess.com/openings/Scotch-Game-3...exd4-4.Nxd4-Nxd4-5.Qxd4",
       "colour": "black",
       "moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Nxd4 5.Qxd4 Nf6",
-      "games": 14,
+      "games": 15,
       "win": 7,
       "draw": 0,
-      "loss": 7,
-      "score_pct": 50.0,
+      "loss": 8,
+      "score_pct": 46.7,
       "example_games": [
+        {
+          "id": "190109389088",
+          "url": "https://www.chess.com/game/live/190109389088",
+          "result": "loss",
+          "date": "2026-12-19T18:14:35+11:00"
+        },
         {
           "id": "189909535982",
           "url": "https://www.chess.com/game/live/189909535982",
@@ -2554,12 +2560,6 @@
           "url": "https://www.chess.com/game/live/188816627394",
           "result": "win",
           "date": "2026-12-06T06:25:17+11:00"
-        },
-        {
-          "id": "188497699396",
-          "url": "https://www.chess.com/game/live/188497699396",
-          "result": "win",
-          "date": "2026-12-02T11:51:27+11:00"
         }
       ],
       "explanation": "The Scotch is 1.e4 e5 2.Nf3 Nc6 3.d4. White opens the centre immediately. After 3\u2026exd4 4.Nxd4 the position is open and both sides' pieces get active early. Black can trade on d4 or keep the knight and play \u2026Nf6 / \u2026Bc5.",
@@ -2567,11 +2567,11 @@
         {
           "name": "Scotch Game: 3...exd4 4.Nxd4 Nxd4 5.Qxd4",
           "eco": "C45",
-          "games": 9,
+          "games": 10,
           "win": 4,
           "draw": 0,
-          "loss": 5,
-          "score_pct": 44.4,
+          "loss": 6,
+          "score_pct": 40.0,
           "moves": "1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Nxd4 5.Qxd4 Nf6"
         },
         {
@@ -6039,6 +6039,40 @@
           "loss": 1,
           "score_pct": 0.0,
           "moves": "1.e4 e5 2.Nf3 Nc6 3.d4 Nf6 4.Bc4 exd4 5.O-O Bc5"
+        }
+      ]
+    },
+    {
+      "name": "Scotch Game: Scotch Gambit",
+      "variation": "Scotch Game: Scotch Gambit, 4...d6 5.Nxd4",
+      "eco": "C45",
+      "eco_url": "https://www.chess.com/openings/Scotch-Game-Scotch-Gambit-4...d6-5.Nxd4",
+      "colour": "black",
+      "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 d6 4.d4 exd4 5.Nxd4 Nxd4",
+      "games": 1,
+      "win": 0,
+      "draw": 0,
+      "loss": 1,
+      "score_pct": 0.0,
+      "example_games": [
+        {
+          "id": "190100670234",
+          "url": "https://www.chess.com/game/live/190100670234",
+          "result": "loss",
+          "date": "2026-12-19T15:24:30+11:00"
+        }
+      ],
+      "explanation": "The Scotch is 1.e4 e5 2.Nf3 Nc6 3.d4. White opens the centre immediately. After 3\u2026exd4 4.Nxd4 the position is open and both sides' pieces get active early. Black can trade on d4 or keep the knight and play \u2026Nf6 / \u2026Bc5.",
+      "variations": [
+        {
+          "name": "Scotch Game: Scotch Gambit, 4...d6 5.Nxd4",
+          "eco": "C45",
+          "games": 1,
+          "win": 0,
+          "draw": 0,
+          "loss": 1,
+          "score_pct": 0.0,
+          "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 d6 4.d4 exd4 5.Nxd4 Nxd4"
         }
       ]
     },
