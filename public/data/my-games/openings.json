@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-19T21:03:12+11:00",
+  "generated_melbourne": "2026-12-21T20:56:19+11:00",
   "player": "brandonneillthegreat",
   "as_white": [
     {
@@ -2995,6 +2995,52 @@
       ]
     },
     {
+      "name": "Italian Game: Knight Attack",
+      "variation": null,
+      "eco": "C57",
+      "eco_url": "https://www.chess.com/openings/Italian-Game-Knight-Attack",
+      "colour": "black",
+      "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Qe7",
+      "games": 9,
+      "win": 6,
+      "draw": 0,
+      "loss": 3,
+      "score_pct": 66.7,
+      "example_games": [
+        {
+          "id": "190316970882",
+          "url": "https://www.chess.com/game/live/190316970882",
+          "result": "loss",
+          "date": "2026-12-21T19:26:23+11:00"
+        },
+        {
+          "id": "189215673392",
+          "url": "https://www.chess.com/game/live/189215673392",
+          "result": "win",
+          "date": "2026-12-10T20:46:03+11:00"
+        },
+        {
+          "id": "188838807628",
+          "url": "https://www.chess.com/game/live/188838807628",
+          "result": "win",
+          "date": "2026-12-06T13:10:35+11:00"
+        }
+      ],
+      "explanation": "This is the Italian with 4.Ng5, going straight after f7 (the famous Fried Liver / Knight Attack). After 3\u2026Nf6 4.Ng5, the standard reply is 4\u2026d5 5.exd5 Na5, not 5\u2026Nxd5, which can get crushed. If you wander away from that, f7 usually collapses.",
+      "variations": [
+        {
+          "name": "Italian Game: Knight Attack",
+          "eco": "C57",
+          "games": 9,
+          "win": 6,
+          "draw": 0,
+          "loss": 3,
+          "score_pct": 66.7,
+          "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Qe7"
+        }
+      ]
+    },
+    {
       "name": "Englund Gambit",
       "variation": null,
       "eco": "A40",
@@ -3105,58 +3151,6 @@
           "loss": 6,
           "score_pct": 25.0,
           "moves": "1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6 4.Nxe5 Nxe5 5.d4"
-        }
-      ]
-    },
-    {
-      "name": "Italian Game: Knight Attack",
-      "variation": null,
-      "eco": "C57",
-      "eco_url": "https://www.chess.com/openings/Italian-Game-Knight-Attack",
-      "colour": "black",
-      "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Qe7",
-      "games": 8,
-      "win": 6,
-      "draw": 0,
-      "loss": 2,
-      "score_pct": 75.0,
-      "example_games": [
-        {
-          "id": "189215673392",
-          "url": "https://www.chess.com/game/live/189215673392",
-          "result": "win",
-          "date": "2026-12-10T20:46:03+11:00"
-        },
-        {
-          "id": "188838807628",
-          "url": "https://www.chess.com/game/live/188838807628",
-          "result": "win",
-          "date": "2026-12-06T13:10:35+11:00"
-        },
-        {
-          "id": "188188978438",
-          "url": "https://www.chess.com/game/live/188188978438",
-          "result": "win",
-          "date": "2026-11-28T14:59:59+11:00"
-        },
-        {
-          "id": "185470594882",
-          "url": "https://www.chess.com/game/live/185470594882",
-          "result": "loss",
-          "date": "2026-10-17T22:21:07+11:00"
-        }
-      ],
-      "explanation": "This is the Italian with 4.Ng5, going straight after f7 (the famous Fried Liver / Knight Attack). After 3\u2026Nf6 4.Ng5, the standard reply is 4\u2026d5 5.exd5 Na5, not 5\u2026Nxd5, which can get crushed. If you wander away from that, f7 usually collapses.",
-      "variations": [
-        {
-          "name": "Italian Game: Knight Attack",
-          "eco": "C57",
-          "games": 8,
-          "win": 6,
-          "draw": 0,
-          "loss": 2,
-          "score_pct": 75.0,
-          "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Qe7"
         }
       ]
     },

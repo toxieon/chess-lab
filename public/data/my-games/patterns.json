@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-19T21:03:13+11:00",
+  "generated_melbourne": "2026-12-21T20:56:20+11:00",
   "player": "brandonneillthegreat",
   "count": 10,
   "recurring_count": 10,
@@ -283,7 +283,7 @@
       "theme": "loose-piece",
       "title": "Loose / unprotected piece",
       "description": "A piece that wasn't the queen was left unguarded and could be taken, or you missed taking one of theirs. Do a quick 'unprotected pieces' scan before every move.",
-      "count": 169,
+      "count": 170,
       "recurring": true,
       "puzzle_ids": [
         "p-184699877176-42",
@@ -454,7 +454,8 @@
         "p-189906464134-47",
         "p-189909680196-40",
         "p-189909899890-22",
-        "p-189910489848-63"
+        "p-189910489848-63",
+        "p-190316970882-44"
       ]
     },
     {
