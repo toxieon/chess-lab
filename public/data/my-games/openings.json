@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-24T21:02:02+11:00",
+  "generated_melbourne": "2026-12-25T21:04:13+11:00",
   "player": "brandonneillthegreat",
   "as_white": [
     {
@@ -121,29 +121,29 @@
       "eco_url": "https://www.chess.com/openings/Reti-Opening",
       "colour": "white",
       "moves": "1.Nf3 e5 2.Nxe5 Nc6 3.Nxc6 bxc6 4.d4 Nf6 5.Nc3 d5",
-      "games": 50,
-      "win": 24,
+      "games": 52,
+      "win": 25,
       "draw": 0,
-      "loss": 26,
-      "score_pct": 48.0,
+      "loss": 27,
+      "score_pct": 48.1,
       "example_games": [
+        {
+          "id": "190744031114",
+          "url": "https://www.chess.com/game/live/190744031114",
+          "result": "loss",
+          "date": "2026-12-25T20:32:21+11:00"
+        },
+        {
+          "id": "190742874582",
+          "url": "https://www.chess.com/game/live/190742874582",
+          "result": "win",
+          "date": "2026-12-25T20:14:49+11:00"
+        },
         {
           "id": "190624288628",
           "url": "https://www.chess.com/game/live/190624288628",
           "result": "win",
           "date": "2026-12-24T16:36:58+11:00"
-        },
-        {
-          "id": "190609227876",
-          "url": "https://www.chess.com/game/live/190609227876",
-          "result": "win",
-          "date": "2026-12-24T11:53:23+11:00"
-        },
-        {
-          "id": "190607100896",
-          "url": "https://www.chess.com/game/live/190607100896",
-          "result": "loss",
-          "date": "2026-12-24T11:15:00+11:00"
         }
       ],
       "explanation": "The R\u00e9ti Opening starts with 1.Nf3. White develops a knight first instead of pushing a centre pawn, keeps options open, and often follows with g3, Bg2 and castling \u2014 a King's Indian Attack setup \u2014 or transposes into a Queen's Pawn game with a later d4. The idea is to pressure the centre from the flank rather than occupy it immediately.",
@@ -151,11 +151,11 @@
         {
           "name": "R\u00e9ti Opening",
           "eco": "A04",
-          "games": 50,
-          "win": 24,
+          "games": 52,
+          "win": 25,
           "draw": 0,
-          "loss": 26,
-          "score_pct": 48.0,
+          "loss": 27,
+          "score_pct": 48.1,
           "moves": "1.Nf3 e5 2.Nxe5 Nc6 3.Nxc6 bxc6 4.d4 Nf6 5.Nc3 d5"
         }
       ]
@@ -167,12 +167,18 @@
       "eco_url": "https://www.chess.com/openings/Queens-Pawn-Opening-Zukertort-Chigorin-Variation",
       "colour": "white",
       "moves": "1.Nf3 d5 2.d4 Nc6 3.Nc3",
-      "games": 34,
+      "games": 35,
       "win": 21,
       "draw": 2,
-      "loss": 11,
-      "score_pct": 64.7,
+      "loss": 12,
+      "score_pct": 62.9,
       "example_games": [
+        {
+          "id": "190742982174",
+          "url": "https://www.chess.com/game/live/190742982174",
+          "result": "loss",
+          "date": "2026-12-25T20:16:29+11:00"
+        },
         {
           "id": "190623230816",
           "url": "https://www.chess.com/game/live/190623230816",
@@ -186,12 +192,6 @@
           "date": "2026-12-23T18:34:52+11:00"
         },
         {
-          "id": "190439456596",
-          "url": "https://www.chess.com/game/live/190439456596",
-          "result": "loss",
-          "date": "2026-12-22T23:25:41+11:00"
-        },
-        {
           "id": "189910087452",
           "url": "https://www.chess.com/game/live/189910087452",
           "result": "draw",
@@ -203,11 +203,11 @@
         {
           "name": "Queen's Pawn Opening: Zukertort-Chigorin Variation",
           "eco": "D02",
-          "games": 31,
+          "games": 32,
           "win": 20,
           "draw": 1,
-          "loss": 10,
-          "score_pct": 66.1,
+          "loss": 11,
+          "score_pct": 64.1,
           "moves": "1.Nf3 d5 2.d4 Nc6 3.Nc3"
         },
         {
@@ -4077,6 +4077,62 @@
       ]
     },
     {
+      "name": "Ruy Lopez Opening: Morphy Defense, Exchange Variation",
+      "variation": "Ruy Lopez Opening: Morphy Defense, Exchange Variation, 4...dxc6",
+      "eco": "C68",
+      "eco_url": "https://www.chess.com/openings/Ruy-Lopez-Opening-Morphy-Defense-Exchange-Variation-4...dxc6",
+      "colour": "black",
+      "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Bxc6 dxc6 5.Nxe5 Qd4",
+      "games": 4,
+      "win": 3,
+      "draw": 0,
+      "loss": 1,
+      "score_pct": 75.0,
+      "example_games": [
+        {
+          "id": "190736498464",
+          "url": "https://www.chess.com/game/live/190736498464",
+          "result": "win",
+          "date": "2026-12-25T18:28:56+11:00"
+        },
+        {
+          "id": "190623105714",
+          "url": "https://www.chess.com/game/live/190623105714",
+          "result": "loss",
+          "date": "2026-12-24T16:15:32+11:00"
+        },
+        {
+          "id": "187887726602",
+          "url": "https://www.chess.com/game/live/187887726602",
+          "result": "win",
+          "date": "2026-11-24T16:38:34+11:00"
+        }
+      ],
+      "explanation": "White captures on c6 in the Ruy Lopez after 3\u2026a6. Black's pawn structure is damaged but Black keeps two bishops. The game often revolves around whether White can exploit the doubled pawns before those bishops become strong.",
+      "variations": [
+        {
+          "name": "Ruy Lopez Opening: Morphy Defense, Exchange Variation, 4...dxc6",
+          "eco": "C68",
+          "games": 3,
+          "win": 2,
+          "draw": 0,
+          "loss": 1,
+          "score_pct": 66.7,
+          "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Bxc6 dxc6 5.Nxe5 Qd4"
+        },
+        {
+          "name": "Ruy Lopez Opening: Morphy Defense, Exchange Variation, 4...dxc6 5.d3",
+          "eco": "C68",
+          "games": 1,
+          "win": 1,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Bxc6 dxc6 5.d3 c5"
+        }
+      ]
+    },
+    {
       "name": "R\u00e9ti Opening",
       "variation": null,
       "eco": "A04",
@@ -4379,52 +4435,6 @@
           "loss": 0,
           "score_pct": 100.0,
           "moves": "1.d4 d5 2.c4 dxc4 3.e3 Nc6 4.Bxc4 Nf6 5.Nc3 e5"
-        }
-      ]
-    },
-    {
-      "name": "Ruy Lopez Opening: Morphy Defense, Exchange Variation",
-      "variation": "Ruy Lopez Opening: Morphy Defense, Exchange Variation, 4...dxc6",
-      "eco": "C68",
-      "eco_url": "https://www.chess.com/openings/Ruy-Lopez-Opening-Morphy-Defense-Exchange-Variation-4...dxc6",
-      "colour": "black",
-      "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Bxc6 dxc6 5.Nxe5 Qd4",
-      "games": 3,
-      "win": 2,
-      "draw": 0,
-      "loss": 1,
-      "score_pct": 66.7,
-      "example_games": [
-        {
-          "id": "190623105714",
-          "url": "https://www.chess.com/game/live/190623105714",
-          "result": "loss",
-          "date": "2026-12-24T16:15:32+11:00"
-        },
-        {
-          "id": "187887726602",
-          "url": "https://www.chess.com/game/live/187887726602",
-          "result": "win",
-          "date": "2026-11-24T16:38:34+11:00"
-        },
-        {
-          "id": "186084645170",
-          "url": "https://www.chess.com/game/live/186084645170",
-          "result": "win",
-          "date": "2026-10-28T20:19:41+11:00"
-        }
-      ],
-      "explanation": "White captures on c6 in the Ruy Lopez after 3\u2026a6. Black's pawn structure is damaged but Black keeps two bishops. The game often revolves around whether White can exploit the doubled pawns before those bishops become strong.",
-      "variations": [
-        {
-          "name": "Ruy Lopez Opening: Morphy Defense, Exchange Variation, 4...dxc6",
-          "eco": "C68",
-          "games": 3,
-          "win": 2,
-          "draw": 0,
-          "loss": 1,
-          "score_pct": 66.7,
-          "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Bxc6 dxc6 5.Nxe5 Qd4"
         }
       ]
     },
@@ -4841,6 +4851,46 @@
           "loss": 1,
           "score_pct": 50.0,
           "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5"
+        }
+      ]
+    },
+    {
+      "name": "R\u00e9ti Opening: Black Mustang Defense",
+      "variation": "R\u00e9ti Opening: Black Mustang Defense, 2.g3 e5",
+      "eco": "A04",
+      "eco_url": "https://www.chess.com/openings/Reti-Opening-Black-Mustang-Defense-2.g3-e5",
+      "colour": "black",
+      "moves": "1.Nf3 e5 2.g3 Nc6",
+      "games": 2,
+      "win": 1,
+      "draw": 0,
+      "loss": 1,
+      "score_pct": 50.0,
+      "example_games": [
+        {
+          "id": "190744171792",
+          "url": "https://www.chess.com/game/live/190744171792",
+          "result": "loss",
+          "date": "2026-12-25T20:34:28+11:00"
+        },
+        {
+          "id": "190624083090",
+          "url": "https://www.chess.com/game/live/190624083090",
+          "result": "win",
+          "date": "2026-12-24T16:33:15+11:00"
+        }
+      ],
+      "explanation": "Black develops the queen's knight early (\u2026Nc6) against 1.Nf3. It is a flexible, slightly offbeat reply that can steer the game into a Chigorin-style fight if White later plays d4.",
+      "variations": [
+        {
+          "name": "R\u00e9ti Opening: Black Mustang Defense, 2.g3 e5",
+          "eco": "A04",
+          "games": 2,
+          "win": 1,
+          "draw": 0,
+          "loss": 1,
+          "score_pct": 50.0,
+          "moves": "1.Nf3 e5 2.g3 Nc6"
         }
       ]
     },
@@ -5717,6 +5767,40 @@
       ]
     },
     {
+      "name": "King's Pawn Opening: Latvian Gambit, Accepted",
+      "variation": null,
+      "eco": "C40",
+      "eco_url": "https://www.chess.com/openings/Kings-Pawn-Opening-Latvian-Gambit-Accepted",
+      "colour": "black",
+      "moves": "1.e4 e5 2.Nf3 f5 3.exf5 d6 4.d4 Bxf5 5.Bc4 d5",
+      "games": 1,
+      "win": 1,
+      "draw": 0,
+      "loss": 0,
+      "score_pct": 100.0,
+      "example_games": [
+        {
+          "id": "190743067948",
+          "url": "https://www.chess.com/game/live/190743067948",
+          "result": "win",
+          "date": "2026-12-25T20:17:47+11:00"
+        }
+      ],
+      "explanation": "White opened 1.e4 and Black answered 1\u2026e5, but the game left the main named highways (Italian, Ruy Lopez, Scotch) early \u2014 for example an unusual second move like 2.Qh5, 2.Qg4 or 2.d3. The same rules still apply: develop, castle, and do not leave f2/f7 only guarded by the king.",
+      "variations": [
+        {
+          "name": "King's Pawn Opening: Latvian Gambit, Accepted",
+          "eco": "C40",
+          "games": 1,
+          "win": 1,
+          "draw": 0,
+          "loss": 0,
+          "score_pct": 100.0,
+          "moves": "1.e4 e5 2.Nf3 f5 3.exf5 d6 4.d4 Bxf5 5.Bc4 d5"
+        }
+      ]
+    },
+    {
       "name": "King's Pawn Opening: Tayler Opening",
       "variation": null,
       "eco": "C44",
@@ -6019,40 +6103,6 @@
           "loss": 0,
           "score_pct": 100.0,
           "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6 4.O-O a6 5.Ba4 b5"
-        }
-      ]
-    },
-    {
-      "name": "R\u00e9ti Opening: Black Mustang Defense",
-      "variation": "R\u00e9ti Opening: Black Mustang Defense, 2.g3 e5",
-      "eco": "A04",
-      "eco_url": "https://www.chess.com/openings/Reti-Opening-Black-Mustang-Defense-2.g3-e5",
-      "colour": "black",
-      "moves": "1.Nf3 e5 2.g3 Nc6 3.e3 Qe7 4.Bg2 Nf6 5.O-O d5",
-      "games": 1,
-      "win": 1,
-      "draw": 0,
-      "loss": 0,
-      "score_pct": 100.0,
-      "example_games": [
-        {
-          "id": "190624083090",
-          "url": "https://www.chess.com/game/live/190624083090",
-          "result": "win",
-          "date": "2026-12-24T16:33:15+11:00"
-        }
-      ],
-      "explanation": "Black develops the queen's knight early (\u2026Nc6) against 1.Nf3. It is a flexible, slightly offbeat reply that can steer the game into a Chigorin-style fight if White later plays d4.",
-      "variations": [
-        {
-          "name": "R\u00e9ti Opening: Black Mustang Defense, 2.g3 e5",
-          "eco": "A04",
-          "games": 1,
-          "win": 1,
-          "draw": 0,
-          "loss": 0,
-          "score_pct": 100.0,
-          "moves": "1.Nf3 e5 2.g3 Nc6 3.e3 Qe7 4.Bg2 Nf6 5.O-O d5"
         }
       ]
     },

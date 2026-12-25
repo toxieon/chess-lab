@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-24T21:02:02+11:00",
+  "generated_melbourne": "2026-12-25T21:04:14+11:00",
   "player": "brandonneillthegreat",
   "engine": {
     "name": "Stockfish 17.1",
@@ -7,7 +7,7 @@
     "multipv": 2,
     "notes": "Puzzle solutions at depth 16. Mate puzzles are forced mates in 1\u20134 with a complete line to checkmate, unique at each of the player's moves (MultiPV 2). Non-mate puzzles stop when the material gain is on the board (max 5 plies), and each of his moves in the line is the only clearly-best move (gap \u2265 150cp). Evals and PVs are engine output only."
   },
-  "count": 424,
+  "count": 426,
   "puzzles": [
     {
       "id": "p-184699877176-42",
@@ -18700,6 +18700,92 @@
       "theme": "loose-piece",
       "hint": "A piece is left unprotected. Look for a capture, or move the loose piece to safety.",
       "goal": "Win the rook",
+      "mate_in": null,
+      "depth": 16
+    },
+    {
+      "id": "p-190742874582-29",
+      "source": {
+        "game_id": "190742874582",
+        "url": "https://www.chess.com/game/live/190742874582",
+        "move_number": 15,
+        "ply": 29,
+        "colour": "white",
+        "opponent": "chessDesteroyer",
+        "date": "2026-12-25T20:14:49+11:00"
+      },
+      "fen": "3r3r/ppp1kp1p/7b/5p2/4PPB1/2P3P1/P1P4P/R3K2R w KQ - 0 15",
+      "side_to_move": "white",
+      "played": {
+        "san": "exf5",
+        "uci": "e4f5"
+      },
+      "solution": {
+        "san": [
+          "Bxf5",
+          "Bg7"
+        ],
+        "uci": [
+          "g4f5",
+          "h6g7"
+        ]
+      },
+      "eval_before": {
+        "cp": 292
+      },
+      "eval_after": {
+        "cp": 63
+      },
+      "eval_best": {
+        "cp": 292
+      },
+      "loss_cp": 229,
+      "gap_cp": 218,
+      "theme": "loose-piece",
+      "hint": "A piece is left unprotected. Look for a capture, or move the loose piece to safety.",
+      "goal": "Win a pawn",
+      "mate_in": null,
+      "depth": 16
+    },
+    {
+      "id": "p-190744171792-20",
+      "source": {
+        "game_id": "190744171792",
+        "url": "https://www.chess.com/game/live/190744171792",
+        "move_number": 10,
+        "ply": 20,
+        "colour": "black",
+        "opponent": "lxfrdlndnio",
+        "date": "2026-12-25T20:34:28+11:00"
+      },
+      "fen": "2kr1bnr/ppp1qppp/2n5/4p3/4P3/1P3NP1/P1P2PBP/R1BQ1RK1 b - - 0 10",
+      "side_to_move": "black",
+      "played": {
+        "san": "Nd4",
+        "uci": "c6d4"
+      },
+      "solution": {
+        "san": [
+          "Rxd1"
+        ],
+        "uci": [
+          "d8d1"
+        ]
+      },
+      "eval_before": {
+        "cp": 340
+      },
+      "eval_after": {
+        "cp": -194
+      },
+      "eval_best": {
+        "cp": 340
+      },
+      "loss_cp": 534,
+      "gap_cp": 452,
+      "theme": "loose-piece",
+      "hint": "A piece is left unprotected. Look for a capture, or move the loose piece to safety.",
+      "goal": "Win the queen",
       "mate_in": null,
       "depth": 16
     }
