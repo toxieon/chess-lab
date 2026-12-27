@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-25T21:04:14+11:00",
+  "generated_melbourne": "2026-12-27T21:04:04+11:00",
   "player": "brandonneillthegreat",
   "engine": {
     "name": "Stockfish 17.1",
@@ -7,7 +7,7 @@
     "multipv": 2,
     "notes": "Puzzle solutions at depth 16. Mate puzzles are forced mates in 1\u20134 with a complete line to checkmate, unique at each of the player's moves (MultiPV 2). Non-mate puzzles stop when the material gain is on the board (max 5 plies), and each of his moves in the line is the only clearly-best move (gap \u2265 150cp). Evals and PVs are engine output only."
   },
-  "count": 426,
+  "count": 429,
   "puzzles": [
     {
       "id": "p-184699877176-42",
@@ -18786,6 +18786,134 @@
       "theme": "loose-piece",
       "hint": "A piece is left unprotected. Look for a capture, or move the loose piece to safety.",
       "goal": "Win the queen",
+      "mate_in": null,
+      "depth": 16
+    },
+    {
+      "id": "p-190861100880-41",
+      "source": {
+        "game_id": "190861100880",
+        "url": "https://www.chess.com/game/live/190861100880",
+        "move_number": 21,
+        "ply": 41,
+        "colour": "white",
+        "opponent": "phuocnd98",
+        "date": "2026-12-26T23:44:47+11:00"
+      },
+      "fen": "6k1/p1p2ppp/8/1Q6/4P3/8/P1K2qPP/b2r1B1R w - - 0 21",
+      "side_to_move": "white",
+      "played": {
+        "san": "Kb3",
+        "uci": "c2b3"
+      },
+      "solution": {
+        "san": [
+          "Kxd1"
+        ],
+        "uci": [
+          "c2d1"
+        ]
+      },
+      "eval_before": {
+        "cp": 413
+      },
+      "eval_after": {
+        "mate": -16
+      },
+      "eval_best": {
+        "cp": 413
+      },
+      "loss_cp": 1913,
+      "gap_cp": 241,
+      "theme": "loose-piece",
+      "hint": "A piece is left unprotected. Look for a capture, or move the loose piece to safety.",
+      "goal": "Win the rook",
+      "mate_in": null,
+      "depth": 16
+    },
+    {
+      "id": "p-190861100880-53",
+      "source": {
+        "game_id": "190861100880",
+        "url": "https://www.chess.com/game/live/190861100880",
+        "move_number": 27,
+        "ply": 53,
+        "colour": "white",
+        "opponent": "phuocnd98",
+        "date": "2026-12-26T23:44:47+11:00"
+      },
+      "fen": "6k1/p1K2ppp/3r1q2/1Q6/2B1P3/2b5/P5PP/7R w - - 1 27",
+      "side_to_move": "white",
+      "played": {
+        "san": "Qb8+",
+        "uci": "b5b8"
+      },
+      "solution": {
+        "san": [
+          "Qe8#"
+        ],
+        "uci": [
+          "b5e8"
+        ]
+      },
+      "eval_before": {
+        "mate": 1
+      },
+      "eval_after": {
+        "cp": 721
+      },
+      "eval_best": {
+        "mate": 1
+      },
+      "loss_cp": 779,
+      "gap_cp": 784,
+      "theme": "mate-in-1",
+      "hint": "You have a mate in one. Look at every check before you move.",
+      "goal": "Mate in 1 on the back rank",
+      "mate_in": 1,
+      "depth": 16
+    },
+    {
+      "id": "p-190862185544-14",
+      "source": {
+        "game_id": "190862185544",
+        "url": "https://www.chess.com/game/live/190862185544",
+        "move_number": 7,
+        "ply": 14,
+        "colour": "black",
+        "opponent": "Skibidi_toilet_61",
+        "date": "2026-12-26T23:57:24+11:00"
+      },
+      "fen": "r3kbnr/ppp1pppp/2n5/3p4/3P1Bq1/2PQPN2/PP3PPP/RN2K2R b KQkq - 0 7",
+      "side_to_move": "black",
+      "played": {
+        "san": "Nxd4",
+        "uci": "c6d4"
+      },
+      "solution": {
+        "san": [
+          "Qxg2",
+          "Ke2"
+        ],
+        "uci": [
+          "g4g2",
+          "e1e2"
+        ]
+      },
+      "eval_before": {
+        "cp": 367
+      },
+      "eval_after": {
+        "cp": -545
+      },
+      "eval_best": {
+        "cp": 367
+      },
+      "loss_cp": 912,
+      "gap_cp": 387,
+      "theme": "loose-piece",
+      "hint": "A piece is left unprotected. Look for a capture, or move the loose piece to safety.",
+      "goal": "Win a pawn",
       "mate_in": null,
       "depth": 16
     }

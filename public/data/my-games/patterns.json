@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-25T21:04:14+11:00",
+  "generated_melbourne": "2026-12-27T21:04:04+11:00",
   "player": "brandonneillthegreat",
   "count": 10,
   "recurring_count": 10,
@@ -9,7 +9,7 @@
       "theme": "mate-in-1",
       "title": "Missed mate in one",
       "description": "You had a mate in one and played something else. Before you move, scan every check \u2014 if they can't stop it, that's the game.",
-      "count": 65,
+      "count": 66,
       "recurring": true,
       "puzzle_ids": [
         "p-184699983008-63",
@@ -76,7 +76,8 @@
         "p-189909899890-86",
         "p-190109519848-67",
         "p-190109519848-69",
-        "p-190611943824-73"
+        "p-190611943824-73",
+        "p-190861100880-53"
       ]
     },
     {
@@ -294,7 +295,7 @@
       "theme": "loose-piece",
       "title": "Loose / unprotected piece",
       "description": "A piece that wasn't the queen was left unguarded and could be taken, or you missed taking one of theirs. Do a quick 'unprotected pieces' scan before every move.",
-      "count": 185,
+      "count": 187,
       "recurring": true,
       "puzzle_ids": [
         "p-184699877176-42",
@@ -481,7 +482,9 @@
         "p-190624398860-85",
         "p-190624398860-89",
         "p-190742874582-29",
-        "p-190744171792-20"
+        "p-190744171792-20",
+        "p-190861100880-41",
+        "p-190862185544-14"
       ]
     },
     {
