@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-27T21:04:04+11:00",
+  "generated_melbourne": "2026-12-28T21:02:53+11:00",
   "player": "brandonneillthegreat",
   "as_white": [
     {
@@ -9,12 +9,18 @@
       "eco_url": "https://www.chess.com/openings/Reti-Opening",
       "colour": "white",
       "moves": "1.Nf3 e5 2.Nxe5 Nc6 3.Nxc6 bxc6 4.d4 Nf6 5.Nc3 d5",
-      "games": 53,
-      "win": 26,
+      "games": 54,
+      "win": 27,
       "draw": 0,
       "loss": 27,
-      "score_pct": 49.1,
+      "score_pct": 50.0,
       "example_games": [
+        {
+          "id": "190967449300",
+          "url": "https://www.chess.com/game/live/190967449300",
+          "result": "win",
+          "date": "2026-12-28T00:01:00+11:00"
+        },
         {
           "id": "190860717480",
           "url": "https://www.chess.com/game/live/190860717480",
@@ -26,12 +32,6 @@
           "url": "https://www.chess.com/game/live/190744031114",
           "result": "loss",
           "date": "2026-12-25T20:32:21+11:00"
-        },
-        {
-          "id": "190742874582",
-          "url": "https://www.chess.com/game/live/190742874582",
-          "result": "win",
-          "date": "2026-12-25T20:14:49+11:00"
         }
       ],
       "explanation": "The R\u00e9ti Opening starts with 1.Nf3. White develops a knight first instead of pushing a centre pawn, keeps options open, and often follows with g3, Bg2 and castling \u2014 a King's Indian Attack setup \u2014 or transposes into a Queen's Pawn game with a later d4. The idea is to pressure the centre from the flank rather than occupy it immediately.",
@@ -39,11 +39,11 @@
         {
           "name": "R\u00e9ti Opening",
           "eco": "A04",
-          "games": 53,
-          "win": 26,
+          "games": 54,
+          "win": 27,
           "draw": 0,
           "loss": 27,
-          "score_pct": 49.1,
+          "score_pct": 50.0,
           "moves": "1.Nf3 e5 2.Nxe5 Nc6 3.Nxc6 bxc6 4.d4 Nf6 5.Nc3 d5"
         }
       ]
