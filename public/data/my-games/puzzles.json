@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-28T21:02:53+11:00",
+  "generated_melbourne": "2026-12-29T21:04:39+11:00",
   "player": "brandonneillthegreat",
   "engine": {
     "name": "Stockfish 17.1",
@@ -7,7 +7,7 @@
     "multipv": 2,
     "notes": "Puzzle solutions at depth 16. Mate puzzles are forced mates in 1\u20134 with a complete line to checkmate, unique at each of the player's moves (MultiPV 2). Non-mate puzzles stop when the material gain is on the board (max 5 plies), and each of his moves in the line is the only clearly-best move (gap \u2265 150cp). Evals and PVs are engine output only."
   },
-  "count": 430,
+  "count": 433,
   "puzzles": [
     {
       "id": "p-184699877176-42",
@@ -16453,7 +16453,7 @@
         "move_number": 23,
         "ply": 46,
         "colour": "black",
-        "opponent": "rega231206",
+        "opponent": "civictown",
         "date": "2026-12-13T21:13:26+11:00"
       },
       "fen": "2k5/p1p4R/6p1/2p5/1p6/P2b4/3P1PPP/6K1 b - - 0 23",
@@ -18953,6 +18953,136 @@
       },
       "loss_cp": 1532,
       "gap_cp": 470,
+      "theme": "loose-piece",
+      "hint": "A piece is left unprotected. Look for a capture, or move the loose piece to safety.",
+      "goal": "Win the rook",
+      "mate_in": null,
+      "depth": 16
+    },
+    {
+      "id": "p-191121478482-22",
+      "source": {
+        "game_id": "191121478482",
+        "url": "https://www.chess.com/game/live/191121478482",
+        "move_number": 11,
+        "ply": 22,
+        "colour": "black",
+        "opponent": "m4dtya",
+        "date": "2026-12-29T08:33:50+11:00"
+      },
+      "fen": "2kr3r/pppq1ppp/2n2n2/3Pp3/P5b1/RP1P1N2/2P1BPPP/1N2QRK1 b - - 0 11",
+      "side_to_move": "black",
+      "played": {
+        "san": "Qxd5",
+        "uci": "d7d5"
+      },
+      "solution": {
+        "san": [
+          "Nxd5",
+          "Bd1"
+        ],
+        "uci": [
+          "f6d5",
+          "e2d1"
+        ]
+      },
+      "eval_before": {
+        "cp": 258
+      },
+      "eval_after": {
+        "cp": 104
+      },
+      "eval_best": {
+        "cp": 258
+      },
+      "loss_cp": 154,
+      "gap_cp": 159,
+      "theme": "loose-piece",
+      "hint": "A piece is left unprotected. Look for a capture, or move the loose piece to safety.",
+      "goal": "Win a pawn",
+      "mate_in": null,
+      "depth": 16
+    },
+    {
+      "id": "p-191121478482-32",
+      "source": {
+        "game_id": "191121478482",
+        "url": "https://www.chess.com/game/live/191121478482",
+        "move_number": 16,
+        "ply": 32,
+        "colour": "black",
+        "opponent": "m4dtya",
+        "date": "2026-12-29T08:33:50+11:00"
+      },
+      "fen": "2kr3r/ppp2ppp/2n2n2/4p3/PPP5/R2P1B2/5PPP/1NR3K1 b - - 0 16",
+      "side_to_move": "black",
+      "played": {
+        "san": "Rxd3",
+        "uci": "d8d3"
+      },
+      "solution": {
+        "san": [
+          "Nxb4",
+          "Be2"
+        ],
+        "uci": [
+          "c6b4",
+          "f3e2"
+        ]
+      },
+      "eval_before": {
+        "cp": 267
+      },
+      "eval_after": {
+        "cp": -365
+      },
+      "eval_best": {
+        "cp": 267
+      },
+      "loss_cp": 632,
+      "gap_cp": 163,
+      "theme": "loose-piece",
+      "hint": "A piece is left unprotected. Look for a capture, or move the loose piece to safety.",
+      "goal": "Win a pawn",
+      "mate_in": null,
+      "depth": 16
+    },
+    {
+      "id": "p-191134793480-29",
+      "source": {
+        "game_id": "191134793480",
+        "url": "https://www.chess.com/game/live/191134793480",
+        "move_number": 15,
+        "ply": 29,
+        "colour": "white",
+        "opponent": "fushiguraorr",
+        "date": "2026-12-29T11:45:21+11:00"
+      },
+      "fen": "1r3rk1/p2n1ppp/Q3pn2/3p4/5B2/2P1P3/PP1K1bPP/R6R w - - 1 15",
+      "side_to_move": "white",
+      "played": {
+        "san": "Qxa7",
+        "uci": "a6a7"
+      },
+      "solution": {
+        "san": [
+          "Bxb8"
+        ],
+        "uci": [
+          "f4b8"
+        ]
+      },
+      "eval_before": {
+        "cp": 422
+      },
+      "eval_after": {
+        "cp": 38
+      },
+      "eval_best": {
+        "cp": 422
+      },
+      "loss_cp": 384,
+      "gap_cp": 213,
       "theme": "loose-piece",
       "hint": "A piece is left unprotected. Look for a capture, or move the loose piece to safety.",
       "goal": "Win the rook",
