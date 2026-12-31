@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-29T21:04:38+11:00",
+  "generated_melbourne": "2026-12-31T21:01:22+11:00",
   "player": "brandonneillthegreat",
   "as_white": [
     {
@@ -2631,12 +2631,18 @@
       "eco_url": "https://www.chess.com/openings/Italian-Game",
       "colour": "black",
       "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4",
-      "games": 16,
+      "games": 17,
       "win": 5,
       "draw": 0,
-      "loss": 11,
-      "score_pct": 31.2,
+      "loss": 12,
+      "score_pct": 29.4,
       "example_games": [
+        {
+          "id": "191355482344",
+          "url": "https://www.chess.com/game/live/191355482344",
+          "result": "loss",
+          "date": "2026-12-31T11:48:44+11:00"
+        },
         {
           "id": "190938129464",
           "url": "https://www.chess.com/game/live/190938129464",
@@ -2650,12 +2656,6 @@
           "date": "2026-12-26T23:55:28+11:00"
         },
         {
-          "id": "190412519944",
-          "url": "https://www.chess.com/game/live/190412519944",
-          "result": "loss",
-          "date": "2026-12-22T16:45:17+11:00"
-        },
-        {
           "id": "188200560420",
           "url": "https://www.chess.com/game/live/188200560420",
           "result": "win",
@@ -2667,11 +2667,11 @@
         {
           "name": "Italian Game",
           "eco": "C50",
-          "games": 15,
+          "games": 16,
           "win": 5,
           "draw": 0,
-          "loss": 10,
-          "score_pct": 33.3,
+          "loss": 11,
+          "score_pct": 31.2,
           "moves": "1.e4 e5 2.Nf3 Nc6 3.Bc4"
         },
         {
@@ -6415,6 +6415,40 @@
           "loss": 1,
           "score_pct": 0.0,
           "moves": "1.f3 e5 2.c3 Nc6 3.e4 Nf6 4.d3 Bd6 5.g3 O-O"
+        }
+      ]
+    },
+    {
+      "name": "Van Geet Opening",
+      "variation": null,
+      "eco": "A00",
+      "eco_url": "https://www.chess.com/openings/Van-Geet-Opening",
+      "colour": "black",
+      "moves": "1.Nc3 Nc6 2.g4 e5 3.Bg2 Qg5 4.f3 e4 5.Nxe4 Qf4",
+      "games": 1,
+      "win": 0,
+      "draw": 0,
+      "loss": 1,
+      "score_pct": 0.0,
+      "example_games": [
+        {
+          "id": "191373275524",
+          "url": "https://www.chess.com/game/live/191373275524",
+          "result": "loss",
+          "date": "2026-12-31T17:00:18+11:00"
+        }
+      ],
+      "explanation": "The Van Geet Opening (ECO A00) is the name Chess.com gives this opening. It showed up in your games after 1.Nc3 Nc6 2.g4 e5 3.Bg2 Qg5 4.f3 e4 5.Nxe4 Qf4. Develop your pieces, castle early, and watch the f2 and f7 pawns \u2014 those are the usual soft spots in this kind of position.",
+      "variations": [
+        {
+          "name": "Van Geet Opening",
+          "eco": "A00",
+          "games": 1,
+          "win": 0,
+          "draw": 0,
+          "loss": 1,
+          "score_pct": 0.0,
+          "moves": "1.Nc3 Nc6 2.g4 e5 3.Bg2 Qg5 4.f3 e4 5.Nxe4 Qf4"
         }
       ]
     },
