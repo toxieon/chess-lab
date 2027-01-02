@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-31T21:01:22+11:00",
+  "generated_melbourne": "2027-01-02T21:00:09+11:00",
   "player": "brandonneillthegreat",
   "as_white": [
     {
@@ -9,12 +9,18 @@
       "eco_url": "https://www.chess.com/openings/Reti-Opening",
       "colour": "white",
       "moves": "1.Nf3 e5 2.Nxe5 Nc6 3.Nxc6 bxc6 4.d4 Nf6 5.Nc3 d5",
-      "games": 54,
-      "win": 27,
+      "games": 55,
+      "win": 28,
       "draw": 0,
       "loss": 27,
-      "score_pct": 50.0,
+      "score_pct": 50.9,
       "example_games": [
+        {
+          "id": "191589048180",
+          "url": "https://www.chess.com/game/live/191589048180",
+          "result": "win",
+          "date": "2027-01-02T16:00:44+11:00"
+        },
         {
           "id": "190967449300",
           "url": "https://www.chess.com/game/live/190967449300",
@@ -39,11 +45,11 @@
         {
           "name": "R\u00e9ti Opening",
           "eco": "A04",
-          "games": 54,
-          "win": 27,
+          "games": 55,
+          "win": 28,
           "draw": 0,
           "loss": 27,
-          "score_pct": 50.0,
+          "score_pct": 50.9,
           "moves": "1.Nf3 e5 2.Nxe5 Nc6 3.Nxc6 bxc6 4.d4 Nf6 5.Nc3 d5"
         }
       ]

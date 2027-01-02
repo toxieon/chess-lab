@@ -1,5 +1,5 @@
 {
-  "generated_melbourne": "2026-12-31T21:01:23+11:00",
+  "generated_melbourne": "2027-01-02T21:00:09+11:00",
   "player": "brandonneillthegreat",
   "engine": {
     "name": "Stockfish 17.1",
@@ -7,7 +7,7 @@
     "multipv": 2,
     "notes": "Puzzle solutions at depth 16. Mate puzzles are forced mates in 1\u20134 with a complete line to checkmate, unique at each of the player's moves (MultiPV 2). Non-mate puzzles stop when the material gain is on the board (max 5 plies), and each of his moves in the line is the only clearly-best move (gap \u2265 150cp). Evals and PVs are engine output only."
   },
-  "count": 433,
+  "count": 435,
   "puzzles": [
     {
       "id": "p-184699877176-42",
@@ -19087,6 +19087,94 @@
       "hint": "A piece is left unprotected. Look for a capture, or move the loose piece to safety.",
       "goal": "Win the rook",
       "mate_in": null,
+      "depth": 16
+    },
+    {
+      "id": "p-191589048180-61",
+      "source": {
+        "game_id": "191589048180",
+        "url": "https://www.chess.com/game/live/191589048180",
+        "move_number": 31,
+        "ply": 61,
+        "colour": "white",
+        "opponent": "CommandingVent",
+        "date": "2027-01-02T16:00:44+11:00"
+      },
+      "fen": "2Q5/8/rp1k4/p1p5/8/2NP4/PPPR1P1P/2K4R w - - 7 31",
+      "side_to_move": "white",
+      "played": {
+        "san": "Qxa6",
+        "uci": "c8a6"
+      },
+      "solution": {
+        "san": [
+          "Re1",
+          "a4",
+          "Re6#"
+        ],
+        "uci": [
+          "h1e1",
+          "a5a4",
+          "e1e6"
+        ]
+      },
+      "eval_before": {
+        "mate": 2
+      },
+      "eval_after": {
+        "mate": 6
+      },
+      "eval_best": {
+        "mate": 2
+      },
+      "loss_cp": 0,
+      "gap_cp": 0,
+      "theme": "mate-in-2",
+      "hint": "You have a forced mate in two. Look for a check they can't step out of.",
+      "goal": "Mate in 2",
+      "mate_in": 2,
+      "depth": 16
+    },
+    {
+      "id": "p-191589048180-87",
+      "source": {
+        "game_id": "191589048180",
+        "url": "https://www.chess.com/game/live/191589048180",
+        "move_number": 44,
+        "ply": 87,
+        "colour": "white",
+        "opponent": "CommandingVent",
+        "date": "2027-01-02T16:00:44+11:00"
+      },
+      "fen": "8/8/5k2/3R2R1/4Q3/2NP4/PPP2P1P/2K5 w - - 19 44",
+      "side_to_move": "white",
+      "played": {
+        "san": "Rgf5+",
+        "uci": "g5f5"
+      },
+      "solution": {
+        "san": [
+          "Rdf5#"
+        ],
+        "uci": [
+          "d5f5"
+        ]
+      },
+      "eval_before": {
+        "mate": 1
+      },
+      "eval_after": {
+        "mate": 2
+      },
+      "eval_best": {
+        "mate": 1
+      },
+      "loss_cp": 0,
+      "gap_cp": 0,
+      "theme": "mate-in-1",
+      "hint": "You have a mate in one. Look at every check before you move.",
+      "goal": "Mate in 1",
+      "mate_in": 1,
       "depth": 16
     }
   ]
